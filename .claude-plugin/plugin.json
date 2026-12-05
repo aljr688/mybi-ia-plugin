@@ -7,8 +7,7 @@
     "email": "ario@intranetsistemas.com.br"
   },
   "homepage": "https://intranetsistemas.com.br",
-  "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",  
   "keywords": [
     "mybi",
     "dashboard",
