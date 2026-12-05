@@ -47,9 +47,7 @@ nunca copiá-lo automaticamente para o plano como preferência do cliente.
 Propriedades que executam código, URLs/consultas e credenciais foram excluídas do
 contrato genérico: explicar quando exigem configuração manual específica.
 
-`toolbar-inventory.json` contém as seções originais de opções por componente.
-Isso permite orientar o usuário, mas somente `catalog.json.properties` é autorizado
-para geração genérica. Não tratar toda opção documentada como serializável.
+`toolbar-inventory.json` desta distribuição pública contém apenas identificação, grupo e visibilidade. As seções detalhadas de opções foram omitidas para reduzir tamanho. Consulte `catalog.json.properties` para geração; para opções manuais não documentadas, peça referência da instalação sem inventar suporte.
 
 ## Fluxo de Caixa pronto
 
