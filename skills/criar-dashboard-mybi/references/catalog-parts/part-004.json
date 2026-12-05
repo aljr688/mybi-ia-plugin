@@ -1,0 +1,612 @@
+{
+"IAHoteisOperacional": {
+"xml": "CustomItem",
+"displayName": "Operacional & Satisfação",
+"group": "IAHoteisGroup",
+"bindings": {
+"Departamento": {
+"type": "Dimension",
+"array": false,
+"label": "Departamento"
+},
+"TipoOcorrencia": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Ocorrência"
+},
+"TipoReclamacao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Reclamação"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS (-100 a 100)"
+},
+"Satisfacao": {
+"type": "Measure",
+"array": false,
+"label": "Satisfação (1-5)"
+},
+"QtdReclamacoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Reclamações"
+},
+"QtdOcorrencias": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Ocorrências"
+},
+"TempoResolucao": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Resolução (h)"
+},
+"UHsDisponiveis": {
+"type": "Measure",
+"array": false,
+"label": "UHs Disponíveis"
+},
+"UHsEmManutencao": {
+"type": "Measure",
+"array": false,
+"label": "UHs em Manutenção"
+},
+"ChecklistConformidade": {
+"type": "Measure",
+"array": false,
+"label": "Checklist Conform. (%)"
+},
+"CustoOperacional": {
+"type": "Measure",
+"array": false,
+"label": "Custo Operacional (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 50
+},
+"MetaSatisfacao": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 4.5
+},
+"MetaChecklist": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAHoteisReceita": {
+"xml": "CustomItem",
+"displayName": "Receita Hoteleira",
+"group": "IAHoteisGroup",
+"bindings": {
+"CentroReceita": {
+"type": "Dimension",
+"array": false,
+"label": "Centro de Receita"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"TipoEvento": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Evento"
+},
+"ReceitaHospedagem": {
+"type": "Measure",
+"array": false,
+"label": "Receita Hospedagem"
+},
+"ReceitaFB": {
+"type": "Measure",
+"array": false,
+"label": "Receita F&B"
+},
+"ReceitaEventos": {
+"type": "Measure",
+"array": false,
+"label": "Receita Eventos"
+},
+"ReceitaSpa": {
+"type": "Measure",
+"array": false,
+"label": "Receita Spa/Lazer"
+},
+"ReceitaOutros": {
+"type": "Measure",
+"array": false,
+"label": "Receita Outros"
+},
+"CustoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Custo Total (R$)"
+},
+"OrcamentoReceita": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Receita (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaMargem": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 45
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAHoteisReservas": {
+"xml": "CustomItem",
+"displayName": "Reservas & Canais",
+"group": "IAHoteisGroup",
+"bindings": {
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Reserva"
+},
+"TipoCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Cliente"
+},
+"MotivoCancel": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Cancelamento"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"TotalReservas": {
+"type": "Measure",
+"array": false,
+"label": "Total de Reservas"
+},
+"ReservasConfirmadas": {
+"type": "Measure",
+"array": false,
+"label": "Confirmadas"
+},
+"Cancelamentos": {
+"type": "Measure",
+"array": false,
+"label": "Cancelamentos"
+},
+"NoShow": {
+"type": "Measure",
+"array": false,
+"label": "No-Show"
+},
+"Overbooking": {
+"type": "Measure",
+"array": false,
+"label": "Overbooking"
+},
+"AntecedenciaMedia": {
+"type": "Measure",
+"array": false,
+"label": "Antecedência Média (dias)"
+},
+"ReceitaReservas": {
+"type": "Measure",
+"array": false,
+"label": "Receita Reservas (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaCancelamento": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 10
+},
+"MetaNoShow": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b3fa0"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIncorporadorasCarteira": {
+"xml": "CustomItem",
+"displayName": "Carteira e Inadimplência",
+"group": "IAIncorporadorasGroup",
+"bindings": {
+"Empreendimento": {
+"type": "Dimension",
+"array": false,
+"label": "Empreendimento"
+},
+"Tipologia": {
+"type": "Dimension",
+"array": false,
+"label": "Tipologia"
+},
+"Banco": {
+"type": "Dimension",
+"array": false,
+"label": "Banco (Repasse)"
+},
+"MotivoDistrato": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo do Distrato"
+},
+"TipoCarteira": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Próprio/Repasse)"
+},
+"ValorCarteira": {
+"type": "Measure",
+"array": false,
+"label": "Valor Carteira (R$)"
+},
+"QtdContratos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contratos"
+},
+"Vencido1_30": {
+"type": "Measure",
+"array": false,
+"label": "Vencido 1–30d (R$)"
+},
+"Vencido31_90": {
+"type": "Measure",
+"array": false,
+"label": "Vencido 31–90d (R$)"
+},
+"VencidoMais90": {
+"type": "Measure",
+"array": false,
+"label": "Vencido >90d (R$)"
+},
+"QtdDistratos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Distratos"
+},
+"ValorDistrato": {
+"type": "Measure",
+"array": false,
+"label": "Valor Distrato (R$)"
+},
+"RecebProx30": {
+"type": "Measure",
+"array": false,
+"label": "Recebimento Próx. 30d"
+},
+"RecebProx60": {
+"type": "Measure",
+"array": false,
+"label": "Recebimento 31–60d"
+},
+"RecebProx90": {
+"type": "Measure",
+"array": false,
+"label": "Recebimento 61–90d"
+},
+"MetaInadimplencia": {
+"type": "Measure",
+"array": false,
+"label": "Meta Inadimplência % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaInadimplenciaPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"AlertaInadimplencia": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 7
+},
+"ShowAging": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowRepasse": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDistratos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowProjecao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIncorporadorasObra": {
+"xml": "CustomItem",
+"displayName": "Painel de Obras",
+"group": "IAIncorporadorasGroup",
+"bindings": {
+"Empreendimento": {
+"type": "Dimension",
+"array": false,
+"label": "Empreendimento"
+},
+"Etapa": {
+"type": "Dimension",
+"array": false,
+"label": "Etapa da Obra"
+},
+"Cidade": {
+"type": "Dimension",
+"array": false,
+"label": "Cidade/Região"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status da Obra"
+},
+"PctFisico": {
+"type": "Measure",
+"array": false,
+"label": "Evolução Física Real (%)"
+},
+"PctPlanejado": {
+"type": "Measure",
+"array": false,
+"label": "Evolução Planejada (%)"
+},
+"OrcamentoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Total (R$)"
+},
+"Desembolsado": {
+"type": "Measure",
+"array": false,
+"label": "Desembolsado (R$)"
+},
+"ADesembolsar": {
+"type": "Measure",
+"array": false,
+"label": "A Desembolsar (R$)"
+},
+"DesvioOrc": {
+"type": "Measure",
+"array": false,
+"label": "Desvio Orçamento (R$)"
+},
+"DesvioOrcPct": {
+"type": "Measure",
+"array": false,
+"label": "Desvio Orçamento (%)"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias de Atraso"
+},
+"INNCPct": {
+"type": "Measure",
+"array": false,
+"label": "INCC Acumulado (%)"
+},
+"DataPrevista": {
+"type": "Dimension",
+"array": false,
+"label": "Data Prevista Entrega"
+}
+},
+"required": [],
+"properties": {
+"AlertaDiasAtraso": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"AlertaDesvioOrcPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"AlertaINNCPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 8
+},
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowResumo": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCurvaS": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowINCC": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

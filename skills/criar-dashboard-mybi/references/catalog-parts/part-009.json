@@ -1,0 +1,658 @@
+{
+"IALogisticaFrota": {
+"xml": "CustomItem",
+"displayName": "Gestão de Frota",
+"group": "IALogisticaGroup",
+"bindings": {
+"Veiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Veículo"
+},
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Veículo"
+},
+"Motorista": {
+"type": "Dimension",
+"array": false,
+"label": "Motorista"
+},
+"Base": {
+"type": "Dimension",
+"array": false,
+"label": "Base / Filial"
+},
+"KmRodados": {
+"type": "Measure",
+"array": false,
+"label": "KM Rodados"
+},
+"KmPlanejados": {
+"type": "Measure",
+"array": false,
+"label": "KM Planejados"
+},
+"ConsumoLitros": {
+"type": "Measure",
+"array": false,
+"label": "Consumo (Litros)"
+},
+"CustoAbastecimento": {
+"type": "Measure",
+"array": false,
+"label": "Custo Abastecimento"
+},
+"CustoManutencao": {
+"type": "Measure",
+"array": false,
+"label": "Custo Manutenção"
+},
+"CustoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Custo Total Frota"
+},
+"HorasOciosas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Ociosas"
+},
+"HorasAtivas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Ativas"
+},
+"QtdViagens": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Viagens"
+},
+"Multas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Multas"
+}
+},
+"required": [],
+"properties": {
+"MetaCustoKm": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 1.8
+},
+"MetaKmLitro": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 8
+},
+"MetaOciosidade": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALogisticaOcorrencias": {
+"xml": "CustomItem",
+"displayName": "Ocorrências & Avarias",
+"group": "IALogisticaGroup",
+"bindings": {
+"TipoOcorrencia": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Ocorrência"
+},
+"Regiao": {
+"type": "Dimension",
+"array": false,
+"label": "Região"
+},
+"Transportadora": {
+"type": "Dimension",
+"array": false,
+"label": "Transportadora"
+},
+"MotivoInsucesso": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo de Insucesso"
+},
+"TotalOcorrencias": {
+"type": "Measure",
+"array": false,
+"label": "Total Ocorrências"
+},
+"Avarias": {
+"type": "Measure",
+"array": false,
+"label": "Avarias"
+},
+"Extravios": {
+"type": "Measure",
+"array": false,
+"label": "Extravios"
+},
+"Recusas": {
+"type": "Measure",
+"array": false,
+"label": "Recusas"
+},
+"Tentativas": {
+"type": "Measure",
+"array": false,
+"label": "Tentativas de Entrega"
+},
+"ValorAvarias": {
+"type": "Measure",
+"array": false,
+"label": "Valor das Avarias (R$)"
+},
+"TotalEntregas": {
+"type": "Measure",
+"array": false,
+"label": "Total Entregas"
+},
+"TempoResolucao": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Resolução (h)"
+}
+},
+"required": [],
+"properties": {
+"MetaTaxaOcorrencia": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 2
+},
+"MetaTaxaAvaria": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0.5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALogisticaRastreio": {
+"xml": "CustomItem",
+"displayName": "Rastreio & Status",
+"group": "IALogisticaGroup",
+"bindings": {
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Transportadora": {
+"type": "Dimension",
+"array": false,
+"label": "Transportadora"
+},
+"Regiao": {
+"type": "Dimension",
+"array": false,
+"label": "Região"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"EmTransito": {
+"type": "Measure",
+"array": false,
+"label": "Em Trânsito"
+},
+"AguardandoColeta": {
+"type": "Measure",
+"array": false,
+"label": "Aguardando Coleta"
+},
+"Entregues": {
+"type": "Measure",
+"array": false,
+"label": "Entregues"
+},
+"Atrasados": {
+"type": "Measure",
+"array": false,
+"label": "Atrasados"
+},
+"SaiuParaEntrega": {
+"type": "Measure",
+"array": false,
+"label": "Saiu para Entrega"
+},
+"Devolvidos": {
+"type": "Measure",
+"array": false,
+"label": "Devolvidos"
+},
+"PrazoMedio": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Médio (dias)"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS Entrega"
+}
+},
+"required": [],
+"properties": {
+"MetaAtraso": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"MetaNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 50
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoCadastro": {
+"xml": "CustomItem",
+"displayName": "Cadastro de Imóveis",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"TipoImovel": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Imóvel"
+},
+"StatusRegularizacao": {
+"type": "Dimension",
+"array": false,
+"label": "Status Regularização"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria Responsável"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade de Imóveis"
+},
+"AreaTotal": {
+"type": "Measure",
+"array": false,
+"label": "Área Total (m²)"
+},
+"ValorVenal": {
+"type": "Measure",
+"array": false,
+"label": "Valor Venal (R$)"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#6a1b9a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoDepreciacao": {
+"xml": "CustomItem",
+"displayName": "Depreciação e Valor Patrimonial",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"GrupoAtivo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo de Ativo"
+},
+"UltimoLaudo": {
+"type": "Dimension",
+"array": false,
+"label": "Ano Último Laudo"
+},
+"ValorHistorico": {
+"type": "Measure",
+"array": false,
+"label": "Valor Histórico (R$)"
+},
+"ValorAtual": {
+"type": "Measure",
+"array": false,
+"label": "Valor Atual (R$)"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Imóveis"
+}
+},
+"required": [],
+"properties": {
+"MetaAnosReavaliacao": {
+"type": "number",
+"min": 1,
+"runtimeDefault": 4
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoFornecedores": {
+"xml": "CustomItem",
+"displayName": "Gestão de Fornecedores",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"Fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "Fornecedor"
+},
+"Vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Venc. Contrato"
+},
+"Contratos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contratos"
+},
+"ValorTotal": {
+"type": "Measure",
+"array": false,
+"label": "Valor Total (R$)"
+},
+"PercPrazo": {
+"type": "Measure",
+"array": false,
+"label": "% Cumprimento Prazo"
+},
+"PercQualidade": {
+"type": "Measure",
+"array": false,
+"label": "% Qualidade"
+},
+"PercCusto": {
+"type": "Measure",
+"array": false,
+"label": "% Custo"
+},
+"Score": {
+"type": "Measure",
+"array": false,
+"label": "Score Geral"
+}
+},
+"required": [],
+"properties": {
+"MetaScore": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1565C0"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoMapa": {
+"xml": "CustomItem",
+"displayName": "Mapa Patrimonial",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"Regiao": {
+"type": "Dimension",
+"array": false,
+"label": "Região"
+},
+"TipoPredominante": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Predominante"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria Responsável"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Imóveis"
+},
+"ValorVenal": {
+"type": "Measure",
+"array": false,
+"label": "Valor Venal (R$)"
+},
+"PercRegularizados": {
+"type": "Measure",
+"array": false,
+"label": "% Regularizados"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#00838f"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoMateriais": {
+"xml": "CustomItem",
+"displayName": "Materiais e Serviços",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Material": {
+"type": "Dimension",
+"array": false,
+"label": "Material (Crítico)"
+},
+"Consumo": {
+"type": "Measure",
+"array": false,
+"label": "Consumo (R$)"
+},
+"Dotacao": {
+"type": "Measure",
+"array": false,
+"label": "Dotação (R$)"
+},
+"QtdOS": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Ordens Serviço"
+},
+"OSConcluidas": {
+"type": "Measure",
+"array": false,
+"label": "OS Concluídas"
+},
+"Estoque": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Atual"
+},
+"Minimo": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Mínimo"
+},
+"ConsumoDia": {
+"type": "Measure",
+"array": false,
+"label": "Consumo Médio/Dia"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

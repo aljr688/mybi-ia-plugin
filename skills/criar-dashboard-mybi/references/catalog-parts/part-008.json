@@ -1,0 +1,711 @@
+{
+"IAInventarioBensDepreciacao": {
+"xml": "CustomItem",
+"displayName": "Depreciacao de Bens Moveis",
+"group": "IAInventarioBensGroup",
+"bindings": {
+"GrupoAtivo": {
+"type": "Dimension",
+"array": false,
+"label": "GrupoAtivo"
+},
+"SituacaoAlienacao": {
+"type": "Dimension",
+"array": false,
+"label": "SituacaoAlienacao"
+},
+"ValorHistorico": {
+"type": "Measure",
+"array": false,
+"label": "ValorHistorico"
+},
+"ValorResidual": {
+"type": "Measure",
+"array": false,
+"label": "ValorResidual"
+},
+"PercDepreciacao": {
+"type": "Measure",
+"array": false,
+"label": "PercDepreciacao"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAInventarioBensMovimentacao": {
+"xml": "CustomItem",
+"displayName": "Movimentacao de Bens",
+"group": "IAInventarioBensGroup",
+"bindings": {
+"TipoMovimento": {
+"type": "Dimension",
+"array": false,
+"label": "TipoMovimento"
+},
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor"
+},
+"QtdMovimentos": {
+"type": "Measure",
+"array": false,
+"label": "QtdMovimentos"
+},
+"QtdIncorporacoes": {
+"type": "Measure",
+"array": false,
+"label": "QtdIncorporacoes"
+},
+"QtdBaixas": {
+"type": "Measure",
+"array": false,
+"label": "QtdBaixas"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1565C0"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAInventarioBensTI": {
+"xml": "CustomItem",
+"displayName": "Equipamentos de TI",
+"group": "IAInventarioBensGroup",
+"bindings": {
+"TipoEquipamento": {
+"type": "Dimension",
+"array": false,
+"label": "TipoEquipamento"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"ForaGarantia": {
+"type": "Measure",
+"array": false,
+"label": "ForaGarantia"
+},
+"LicencasVencendo": {
+"type": "Measure",
+"array": false,
+"label": "LicencasVencendo"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b1fa2"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAInventarioBensVeiculos": {
+"xml": "CustomItem",
+"displayName": "Frota Publica Veiculos",
+"group": "IAInventarioBensGroup",
+"bindings": {
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "TipoVeiculo"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"PercDisponivel": {
+"type": "Measure",
+"array": false,
+"label": "PercDisponivel"
+},
+"KmMedio": {
+"type": "Measure",
+"array": false,
+"label": "KmMedio"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixVendas": {
+"xml": "CustomItem",
+"displayName": "Visão Executiva de Vendas",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f766e"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixLojas": {
+"xml": "CustomItem",
+"displayName": "Performance por Loja",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0369a1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixProdutos": {
+"xml": "CustomItem",
+"displayName": "Produtos e Curva ABC",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixEstoque": {
+"xml": "CustomItem",
+"displayName": "Estoque e Ruptura",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#b45309"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixClientes": {
+"xml": "CustomItem",
+"displayName": "Clientes e Segmentação",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#be185d"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALinxMicrovixMarketing": {
+"xml": "CustomItem",
+"displayName": "Marketing e Fidelização",
+"group": "IALinxMicrovixGroup",
+"bindings": {
+"Rotulo": {
+"type": "Dimension",
+"array": false,
+"label": "Item / Loja / Cliente"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo / Categoria / Canal"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data / Período"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta / Referência"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#4f46e5"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALogisticaEntregas": {
+"xml": "CustomItem",
+"displayName": "Entregas & SLA",
+"group": "IALogisticaGroup",
+"bindings": {
+"Regiao": {
+"type": "Dimension",
+"array": false,
+"label": "Região"
+},
+"Rota": {
+"type": "Dimension",
+"array": false,
+"label": "Rota"
+},
+"TipoEntrega": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Entrega"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Transportadora": {
+"type": "Dimension",
+"array": false,
+"label": "Transportadora"
+},
+"TotalEntregas": {
+"type": "Measure",
+"array": false,
+"label": "Total de Entregas"
+},
+"EntregasOnTime": {
+"type": "Measure",
+"array": false,
+"label": "Entregas no Prazo"
+},
+"EntregasAtrasadas": {
+"type": "Measure",
+"array": false,
+"label": "Entregas Atrasadas"
+},
+"EntregasTentativa": {
+"type": "Measure",
+"array": false,
+"label": "Tentativas de Entrega"
+},
+"PrazoMedio": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Médio (dias)"
+},
+"PrazoContratado": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Contratado (dias)"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS Entrega"
+},
+"PesoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Peso Total (kg)"
+},
+"ValorMercadoria": {
+"type": "Measure",
+"array": false,
+"label": "Valor Mercadoria (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaSLA": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"MetaPrazo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 2
+},
+"MetaNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 50
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IALogisticaFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro Logístico",
+"group": "IALogisticaGroup",
+"bindings": {
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Contrato": {
+"type": "Dimension",
+"array": false,
+"label": "Contrato"
+},
+"TipoServico": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Serviço"
+},
+"Regiao": {
+"type": "Dimension",
+"array": false,
+"label": "Região"
+},
+"ReceitaFrete": {
+"type": "Measure",
+"array": false,
+"label": "Receita Frete (R$)"
+},
+"CustoFrete": {
+"type": "Measure",
+"array": false,
+"label": "Custo Frete (R$)"
+},
+"CustoVariavel": {
+"type": "Measure",
+"array": false,
+"label": "Custo Variável (R$)"
+},
+"CustoFixo": {
+"type": "Measure",
+"array": false,
+"label": "Custo Fixo (R$)"
+},
+"VolumeEntregas": {
+"type": "Measure",
+"array": false,
+"label": "Volume Entregas"
+},
+"PesoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Peso Total (kg)"
+},
+"OrcamentoReceita": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Receita"
+}
+},
+"required": [],
+"properties": {
+"MetaMargem": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

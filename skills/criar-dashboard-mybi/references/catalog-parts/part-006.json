@@ -1,0 +1,723 @@
+{
+"IAIndustriaQualidade": {
+"xml": "CustomItem",
+"displayName": "Qualidade & Refugo",
+"group": "IAIndustriaGroup",
+"bindings": {
+"Linha": {
+"type": "Dimension",
+"array": false,
+"label": "Linha / Máquina"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"TipoDefeito": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Defeito"
+},
+"CausaDefeito": {
+"type": "Dimension",
+"array": false,
+"label": "Causa Raiz do Defeito"
+},
+"VolumeProduzido": {
+"type": "Measure",
+"array": false,
+"label": "Volume Produzido"
+},
+"QtdRefugo": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Refugo"
+},
+"QtdRetrabalho": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Retrabalho"
+},
+"CustoRefugo": {
+"type": "Measure",
+"array": false,
+"label": "Custo do Refugo (R$)"
+},
+"CustoRetrabalho": {
+"type": "Measure",
+"array": false,
+"label": "Custo do Retrabalho (R$)"
+},
+"QtdInspecionada": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Inspecionada"
+},
+"QtdAprovada": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Aprovada"
+}
+},
+"required": [],
+"properties": {
+"MetaRefugo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0.5
+},
+"MetaRetrabalho": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 1
+},
+"MetaQualidade": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 99
+},
+"AlertaRefugo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 1
+},
+"ShowPareto": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowLinhas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCustos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingVendas": {
+"xml": "CustomItem",
+"displayName": "Visão Executiva de Vendas",
+"group": "IABlingGroup",
+"bindings": {
+"numero": {
+"type": "Dimension",
+"array": false,
+"label": "numero"
+},
+"data": {
+"type": "Dimension",
+"array": false,
+"label": "data"
+},
+"situacao": {
+"type": "Dimension",
+"array": false,
+"label": "situacao"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingPedidos": {
+"xml": "CustomItem",
+"displayName": "Pedidos e Situações",
+"group": "IABlingGroup",
+"bindings": {
+"numero": {
+"type": "Dimension",
+"array": false,
+"label": "numero"
+},
+"data": {
+"type": "Dimension",
+"array": false,
+"label": "data"
+},
+"situacao": {
+"type": "Dimension",
+"array": false,
+"label": "situacao"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingProdutos": {
+"xml": "CustomItem",
+"displayName": "Produtos e Curva ABC",
+"group": "IABlingGroup",
+"bindings": {
+"nome": {
+"type": "Dimension",
+"array": false,
+"label": "nome"
+},
+"codigo": {
+"type": "Dimension",
+"array": false,
+"label": "codigo"
+},
+"situacao": {
+"type": "Dimension",
+"array": false,
+"label": "situacao"
+},
+"preco": {
+"type": "Measure",
+"array": false,
+"label": "preco"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingEstoque": {
+"xml": "CustomItem",
+"displayName": "Estoque e Ruptura",
+"group": "IABlingGroup",
+"bindings": {
+"produto": {
+"type": "Dimension",
+"array": false,
+"label": "produto"
+},
+"saldoFisicoTotal": {
+"type": "Measure",
+"array": false,
+"label": "saldoFisicoTotal"
+},
+"saldoVirtualTotal": {
+"type": "Measure",
+"array": false,
+"label": "saldoVirtualTotal"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingClientes": {
+"xml": "CustomItem",
+"displayName": "Clientes e Recorrência",
+"group": "IABlingGroup",
+"bindings": {
+"nome": {
+"type": "Dimension",
+"array": false,
+"label": "nome"
+},
+"numeroDocumento": {
+"type": "Dimension",
+"array": false,
+"label": "numeroDocumento"
+},
+"tipo": {
+"type": "Dimension",
+"array": false,
+"label": "tipo"
+},
+"situacao": {
+"type": "Dimension",
+"array": false,
+"label": "situacao"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IABlingFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro e Margem",
+"group": "IABlingGroup",
+"bindings": {
+"vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "vencimento"
+},
+"situacao": {
+"type": "Dimension",
+"array": false,
+"label": "situacao"
+},
+"contato": {
+"type": "Dimension",
+"array": false,
+"label": "contato"
+},
+"valor": {
+"type": "Measure",
+"array": false,
+"label": "valor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b8f55"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieExecutivo": {
+"xml": "CustomItem",
+"displayName": "Visão Executiva",
+"group": "IAOmieGroup",
+"bindings": {
+"codigo_lancamento_omie": {
+"type": "Dimension",
+"array": false,
+"label": "codigo_lancamento_omie"
+},
+"data_vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "data_vencimento"
+},
+"status_titulo": {
+"type": "Dimension",
+"array": false,
+"label": "status_titulo"
+},
+"valor_documento": {
+"type": "Measure",
+"array": false,
+"label": "valor_documento"
+},
+"codigo_cliente_fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "codigo_cliente_fornecedor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieVendas": {
+"xml": "CustomItem",
+"displayName": "Vendas e Faturamento",
+"group": "IAOmieGroup",
+"bindings": {
+"cabecalho_numero_pedido": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_numero_pedido"
+},
+"cabecalho_data_previsao": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_data_previsao"
+},
+"cabecalho_etapa": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_etapa"
+},
+"cabecalho_valor_total_pedido": {
+"type": "Measure",
+"array": false,
+"label": "cabecalho_valor_total_pedido"
+},
+"cabecalho_quantidade_itens": {
+"type": "Measure",
+"array": false,
+"label": "cabecalho_quantidade_itens"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro e DRE",
+"group": "IAOmieGroup",
+"bindings": {
+"codigo_lancamento_omie": {
+"type": "Dimension",
+"array": false,
+"label": "codigo_lancamento_omie"
+},
+"data_vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "data_vencimento"
+},
+"status_titulo": {
+"type": "Dimension",
+"array": false,
+"label": "status_titulo"
+},
+"valor_documento": {
+"type": "Measure",
+"array": false,
+"label": "valor_documento"
+},
+"codigo_cliente_fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "codigo_cliente_fornecedor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieCRM": {
+"xml": "CustomItem",
+"displayName": "CRM e Oportunidades",
+"group": "IAOmieGroup",
+"bindings": {
+"identificacao_codigo_oportunidade": {
+"type": "Dimension",
+"array": false,
+"label": "identificacao_codigo_oportunidade"
+},
+"identificacao_descricao": {
+"type": "Dimension",
+"array": false,
+"label": "identificacao_descricao"
+},
+"identificacao_data_inclusao": {
+"type": "Dimension",
+"array": false,
+"label": "identificacao_data_inclusao"
+},
+"identificacao_status": {
+"type": "Dimension",
+"array": false,
+"label": "identificacao_status"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieEstoque": {
+"xml": "CustomItem",
+"displayName": "Estoque e Compras",
+"group": "IAOmieGroup",
+"bindings": {
+"codigo_produto": {
+"type": "Dimension",
+"array": false,
+"label": "codigo_produto"
+},
+"descricao": {
+"type": "Dimension",
+"array": false,
+"label": "descricao"
+},
+"inativo": {
+"type": "Dimension",
+"array": false,
+"label": "inativo"
+},
+"valor_unitario": {
+"type": "Measure",
+"array": false,
+"label": "valor_unitario"
+},
+"quantidade_estoque": {
+"type": "Measure",
+"array": false,
+"label": "quantidade_estoque"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOmieServicos": {
+"xml": "CustomItem",
+"displayName": "Serviços e Contratos",
+"group": "IAOmieGroup",
+"bindings": {
+"cabecalho_numero_os": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_numero_os"
+},
+"cabecalho_data_previsao": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_data_previsao"
+},
+"cabecalho_status": {
+"type": "Dimension",
+"array": false,
+"label": "cabecalho_status"
+},
+"cabecalho_valor_total": {
+"type": "Measure",
+"array": false,
+"label": "cabecalho_valor_total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAContaAzulFluxoCaixa": {
+"xml": "CustomItem",
+"displayName": "Fluxo de Caixa",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"description": {
+"type": "Dimension",
+"array": false,
+"label": "description"
+},
+"due_date": {
+"type": "Dimension",
+"array": false,
+"label": "due_date"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"type": {
+"type": "Dimension",
+"array": false,
+"label": "type"
+},
+"value": {
+"type": "Measure",
+"array": false,
+"label": "value"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAContaAzulReceber": {
+"xml": "CustomItem",
+"displayName": "Contas a Receber",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"description": {
+"type": "Dimension",
+"array": false,
+"label": "description"
+},
+"due_date": {
+"type": "Dimension",
+"array": false,
+"label": "due_date"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"type": {
+"type": "Dimension",
+"array": false,
+"label": "type"
+},
+"value": {
+"type": "Measure",
+"array": false,
+"label": "value"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAContaAzulPagar": {
+"xml": "CustomItem",
+"displayName": "Contas a Pagar",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"description": {
+"type": "Dimension",
+"array": false,
+"label": "description"
+},
+"due_date": {
+"type": "Dimension",
+"array": false,
+"label": "due_date"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"type": {
+"type": "Dimension",
+"array": false,
+"label": "type"
+},
+"value": {
+"type": "Measure",
+"array": false,
+"label": "value"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+}
+}

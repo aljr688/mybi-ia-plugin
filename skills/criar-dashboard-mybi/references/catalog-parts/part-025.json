@@ -1,0 +1,231 @@
+{
+"PieChart3D": {
+"xml": "CustomItem",
+"displayName": "Gráfico Pizza 3D",
+"group": "customItemGroup",
+"bindings": {
+"measureValue": {
+"type": "Measure",
+"array": true,
+"label": "Valor"
+},
+"dimensionValue": {
+"type": "Dimension",
+"array": true,
+"label": "Argumento"
+}
+},
+"required": [],
+"properties": {
+"labelPositionProperty": {
+"type": "string",
+"enum": [
+"Dentro",
+"Fora"
+],
+"runtimeDefault": "Inside"
+},
+"ShowLegend": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"PieHole": {
+"type": "number",
+"min": 0,
+"max": 0.8,
+"runtimeDefault": 0
+},
+"SliceOffset": {
+"type": "number",
+"min": 0,
+"max": 0.5,
+"runtimeDefault": 0
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"SeriesColors": {
+"type": "string",
+"runtimeDefault": "#5470C6,#91CC75,#EE6666,#FAC858,#73C0DE,#3BA272,#FC8452,#9A60B4,#EA7CCC"
+},
+"ShowTitle": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"TitleText": {
+"type": "string",
+"runtimeDefault": ""
+}
+},
+"contract": "runtime-metadata"
+},
+"CustomItemSimpleTable": {
+"xml": "CustomItem",
+"displayName": "Tabela Simples",
+"group": "gridGroup",
+"bindings": {
+"customDimensions": {
+"type": "Dimension",
+"array": true,
+"label": "Custom Dimensions"
+},
+"customMeasure": {
+"type": "Measure",
+"array": false,
+"label": "Custom Measure"
+}
+},
+"required": [],
+"properties": {
+"showHeaders": {
+"type": "string",
+"runtimeDefault": "Auto"
+},
+"textColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "Dark"
+}
+},
+"contract": "runtime-metadata"
+},
+"MapaCalor": {
+"xml": "CustomItem",
+"displayName": "Mapa de calor",
+"group": "",
+"bindings": {
+"Attribute": {
+"type": "Dimension",
+"array": false,
+"label": "Atributo"
+},
+"Peso": {
+"type": "Measure",
+"array": false,
+"label": "Peso"
+}
+},
+"required": [],
+"properties": {},
+"contract": "runtime-metadata"
+},
+"Nuvem de palavras": {
+"xml": "CustomItem",
+"displayName": "Nuvem de palavras",
+"group": "",
+"bindings": {
+"palavraValue": {
+"type": "Dimension",
+"array": true,
+"label": "Palavras"
+},
+"pesoValue": {
+"type": "Measure",
+"array": true,
+"label": "Peso"
+}
+},
+"required": [],
+"properties": {},
+"contract": "runtime-metadata"
+},
+"FunnelD3": {
+"xml": "CustomItem",
+"displayName": "Funnel D3",
+"group": "",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true,
+"label": "Values"
+},
+"Arguments": {
+"type": "Dimension",
+"array": true,
+"label": "Arguments"
+}
+},
+"required": [],
+"properties": {
+"FillType": {
+"type": "string",
+"runtimeDefault": "Solid"
+},
+"IsCurved": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"IsDynamicHeight": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"PinchCount": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0
+}
+},
+"contract": "runtime-metadata"
+},
+"OnlineMap": {
+"xml": "CustomItem",
+"displayName": "Online Map",
+"group": "",
+"bindings": {
+"Latitude": {
+"type": "Dimension",
+"array": false,
+"label": "Latitude"
+},
+"Longitude": {
+"type": "Dimension",
+"array": false,
+"label": "Longitude"
+},
+"Tooltip": {
+"type": "Dimension",
+"array": false,
+"label": "Tooltip"
+}
+},
+"required": [],
+"properties": {
+"Provider": {
+"type": "string",
+"runtimeDefault": "Bing"
+},
+"Type": {
+"type": "string",
+"runtimeDefault": "RoadMap"
+},
+"DisplayMode": {
+"type": "string",
+"enum": [
+"Markers",
+"Routes",
+"MarkersAndRoutes"
+],
+"runtimeDefault": "Markers"
+}
+},
+"contract": "runtime-metadata"
+}
+}

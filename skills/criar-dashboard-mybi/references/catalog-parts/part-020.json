@@ -1,0 +1,754 @@
+{
+"KPIMetasRepresentante": {
+"xml": "CustomItem",
+"displayName": "KPI Metas do Representante",
+"group": "IARepresentantesGroup",
+"bindings": {
+"Representante": {
+"type": "Dimension",
+"array": false,
+"label": "Representante"
+},
+"ValorVendas": {
+"type": "Measure",
+"array": false,
+"label": "Valor de Vendas"
+},
+"MetaValorVendas": {
+"type": "Measure",
+"array": false,
+"label": "Meta Valor de Vendas"
+},
+"QtdItens": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Itens Vendidos"
+},
+"MetaQtdItens": {
+"type": "Measure",
+"array": false,
+"label": "Meta Qtd. Itens"
+},
+"NovosClientes": {
+"type": "Measure",
+"array": false,
+"label": "Novos Clientes"
+},
+"MetaNovosClientes": {
+"type": "Measure",
+"array": false,
+"label": "Meta Novos Clientes"
+},
+"Positivacao": {
+"type": "Measure",
+"array": false,
+"label": "Positivação"
+},
+"MetaPositivacao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Positivação"
+},
+"InadimplenciaTotal": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência Total %"
+},
+"InadimplenciaRecente": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência Recente %"
+},
+"MetaInadimplencia": {
+"type": "Measure",
+"array": false,
+"label": "Meta Inadimplência %"
+}
+},
+"required": [],
+"properties": {
+"AlertaInadimplencia": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e65c00"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"MonitorCRM": {
+"xml": "CustomItem",
+"displayName": "Monitor CRM",
+"group": "IAComercialGroup",
+"bindings": {
+"DataMovimentacao": {
+"type": "Dimension",
+"array": false,
+"label": "Data Movimentação"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Representante": {
+"type": "Dimension",
+"array": false,
+"label": "Representante"
+},
+"EtapaFunil": {
+"type": "Dimension",
+"array": false,
+"label": "Etapa do Funil"
+},
+"StatusOportunidade": {
+"type": "Dimension",
+"array": false,
+"label": "Status Oportunidade"
+},
+"DataUltimoContato": {
+"type": "Dimension",
+"array": false,
+"label": "Último Contato"
+},
+"ValorOportunidade": {
+"type": "Measure",
+"array": false,
+"label": "Valor (R$)"
+},
+"DiasNaEtapa": {
+"type": "Measure",
+"array": false,
+"label": "Dias na Etapa"
+},
+"DiasUltimoContato": {
+"type": "Measure",
+"array": false,
+"label": "Dias sem Contato"
+},
+"CicloDias": {
+"type": "Measure",
+"array": false,
+"label": "Ciclo (dias)"
+}
+},
+"required": [],
+"properties": {
+"DiasInatividade": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 60
+},
+"DiasRiscoAtencao": {
+"type": "number",
+"min": 1,
+"max": 30,
+"runtimeDefault": 7
+},
+"DiasRiscoCritico": {
+"type": "number",
+"min": 1,
+"max": 60,
+"runtimeDefault": 14
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b1fa2"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"ExecucaoOrcamentaria": {
+"xml": "CustomItem",
+"displayName": "Execução Orçamentária Municipal",
+"group": "IAMunicipalGroup",
+"bindings": {
+"Exercicio": {
+"type": "Dimension",
+"array": false,
+"label": "Exercício"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria / UG"
+},
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"Dotacao": {
+"type": "Measure",
+"array": false,
+"label": "Dotação atual"
+},
+"Empenhado": {
+"type": "Measure",
+"array": false,
+"label": "Empenhado"
+},
+"Liquidado": {
+"type": "Measure",
+"array": false,
+"label": "Liquidado"
+},
+"Pago": {
+"type": "Measure",
+"array": false,
+"label": "Pago"
+},
+"RAPProcessado": {
+"type": "Measure",
+"array": false,
+"label": "RAP processados"
+},
+"RAPNaoProcess": {
+"type": "Measure",
+"array": false,
+"label": "RAP não processados"
+},
+"RAPPago": {
+"type": "Measure",
+"array": false,
+"label": "RAP pagos no ano"
+},
+"RAPCancelado": {
+"type": "Measure",
+"array": false,
+"label": "RAP cancelados"
+}
+},
+"required": [],
+"properties": {
+"ExercicioAtual": {
+"type": "number",
+"min": 2000,
+"max": 2099,
+"runtimeDefault": 2026
+},
+"MesAtual": {
+"type": "number",
+"min": 1,
+"max": 12,
+"runtimeDefault": 10
+},
+"MesesNoAno": {
+"type": "number",
+"min": 1,
+"max": 12,
+"runtimeDefault": 12
+},
+"MetaExecPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"AlertaSubExec": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#A32D2D"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#BA7517"
+}
+},
+"contract": "runtime-metadata"
+},
+"ObrasContratos": {
+"xml": "CustomItem",
+"displayName": "Obras e Contratos",
+"group": "IAMunicipalGroup",
+"bindings": {
+"NomeContrato": {
+"type": "Dimension",
+"array": false,
+"label": "Nome / Contrato"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"DataVencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Vencimento"
+},
+"DataInicio": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Início"
+},
+"MotivoParalisacao": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Paralisação"
+},
+"ValorContrato": {
+"type": "Measure",
+"array": false,
+"label": "Valor Contratado"
+},
+"ValorMedido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Medido"
+},
+"ExecFisicaPct": {
+"type": "Measure",
+"array": false,
+"label": "Exec. Física (%)"
+},
+"ExecFinanceiraPct": {
+"type": "Measure",
+"array": false,
+"label": "Exec. Financeira (%)"
+},
+"QtdAditivos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Aditivos"
+},
+"ValorAditivo": {
+"type": "Measure",
+"array": false,
+"label": "Valor Aditivos"
+}
+},
+"required": [],
+"properties": {
+"AlertaVencimentoDias": {
+"type": "number",
+"min": 0,
+"max": 365,
+"runtimeDefault": 30
+},
+"AlertaGapPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 15
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowResumo": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"ReceitasMunicipais": {
+"xml": "CustomItem",
+"displayName": "Receitas Municipais",
+"group": "IAMunicipalGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"FonteReceita": {
+"type": "Dimension",
+"array": false,
+"label": "Fonte da Receita"
+},
+"TipoReceita": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (categoria)"
+},
+"Exercicio": {
+"type": "Dimension",
+"array": false,
+"label": "Exercício (ano)"
+},
+"ValorArrecadado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Arrecadado"
+},
+"MetaAnual": {
+"type": "Measure",
+"array": false,
+"label": "Meta Anual (LOA)"
+},
+"ValorAnoAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Valor Ano Anterior"
+},
+"MetaMensal": {
+"type": "Measure",
+"array": false,
+"label": "Meta Mensal (opcional)"
+}
+},
+"required": [],
+"properties": {
+"ExercicioLabel": {
+"type": "string",
+"runtimeDefault": ""
+},
+"MetaProporcionalMes": {
+"type": "number",
+"min": 0,
+"max": 12,
+"runtimeDefault": 0
+},
+"AlertaDefasagemPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 10
+},
+"ShowEvolucao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowComposicao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowProjecao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"ServicosCidadao": {
+"xml": "CustomItem",
+"displayName": "Serviços ao Cidadão",
+"group": "IAMunicipalGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data abertura"
+},
+"Secretaria": {
+"type": "Dimension",
+"array": false,
+"label": "Secretaria"
+},
+"TipoServico": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Serviço"
+},
+"StatusProtocolo": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Abertura"
+},
+"QtdProtocolos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Protocolos"
+},
+"TempoResposta": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Resposta (dias)"
+},
+"SLACumprido": {
+"type": "Measure",
+"array": false,
+"label": "SLA Cumprido (1=sim)"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS"
+},
+"MetaSLAPct": {
+"type": "Measure",
+"array": false,
+"label": "Meta SLA % (binding)"
+},
+"MetaTempoResposta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Tempo Resp. (bind)"
+},
+"MetaNPS": {
+"type": "Measure",
+"array": false,
+"label": "Meta NPS (binding)"
+}
+},
+"required": [],
+"properties": {
+"MetaSLAPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"MetaTempoRespostaDias": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 3
+},
+"MetaNPSDefault": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 60
+},
+"AlertaSLAPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"PeriodoLabel": {
+"type": "string",
+"runtimeDefault": ""
+},
+"ShowTempoServico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowNPS": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCanais": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAProjetosCronograma": {
+"xml": "CustomItem",
+"displayName": "Cronograma & Entregas",
+"group": "IAProjetosGroup",
+"bindings": {
+"NomeProjeto": {
+"type": "Dimension",
+"array": false,
+"label": "Projeto"
+},
+"Marco": {
+"type": "Dimension",
+"array": false,
+"label": "Marco"
+},
+"Responsavel": {
+"type": "Dimension",
+"array": false,
+"label": "Responsável"
+},
+"StatusMarco": {
+"type": "Dimension",
+"array": false,
+"label": "Status Marco"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias Atraso"
+},
+"PercAvanco": {
+"type": "Measure",
+"array": false,
+"label": "Avanço %"
+},
+"PercPlanejado": {
+"type": "Measure",
+"array": false,
+"label": "Planejado %"
+},
+"DiasRestantes": {
+"type": "Measure",
+"array": false,
+"label": "Dias Restantes"
+}
+},
+"required": [],
+"properties": {
+"AlertaAtraso": {
+"type": "number",
+"min": 0,
+"max": 90,
+"runtimeDefault": 5
+},
+"AlertaProximo": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+}
+}

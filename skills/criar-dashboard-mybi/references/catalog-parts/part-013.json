@@ -1,0 +1,723 @@
+{
+"IAAgroParadas": {
+"xml": "CustomItem",
+"displayName": "Paradas Industriais",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"Motivo": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo"
+},
+"TipoParada": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Parada"
+},
+"Equipamento": {
+"type": "Dimension",
+"array": false,
+"label": "Equipamento"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"DuracaoMinutos": {
+"type": "Measure",
+"array": false,
+"label": "Duração (minutos)"
+},
+"QtdParadas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Paradas"
+}
+},
+"required": [],
+"properties": {
+"AlertaDuracao": {
+"type": "number",
+"min": 0,
+"max": 1440,
+"runtimeDefault": 60
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAAgroPlantio": {
+"xml": "CustomItem",
+"displayName": "Acompanhamento de Plantio",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Modalidade": {
+"type": "Dimension",
+"array": false,
+"label": "Modalidade"
+},
+"Fazenda": {
+"type": "Dimension",
+"array": false,
+"label": "Fazenda"
+},
+"Safra": {
+"type": "Dimension",
+"array": false,
+"label": "Safra"
+},
+"PlantioDia": {
+"type": "Measure",
+"array": false,
+"label": "Plantio Dia (ha)"
+},
+"PlantioDiaMeta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Dia"
+},
+"PlantioMes": {
+"type": "Measure",
+"array": false,
+"label": "Plantio Mês (ha)"
+},
+"PlantioMesMeta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Mês"
+},
+"PlantioAcum": {
+"type": "Measure",
+"array": false,
+"label": "Plantio Acumulado (ha)"
+},
+"PlantioAcumMeta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Acumulado"
+}
+},
+"required": [],
+"properties": {
+"MetaAcum": {
+"type": "number",
+"min": 0,
+"max": 100000,
+"runtimeDefault": 6000
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1f9d55"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAAgroQueimada": {
+"xml": "CustomItem",
+"displayName": "Áreas Queimadas",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"DataQueima": {
+"type": "Dimension",
+"array": false,
+"label": "Data Queima"
+},
+"CodigoFazenda": {
+"type": "Dimension",
+"array": false,
+"label": "Cód. Fazenda"
+},
+"NomeFazenda": {
+"type": "Dimension",
+"array": false,
+"label": "Nome Fazenda"
+},
+"AreaHa": {
+"type": "Measure",
+"array": false,
+"label": "Área (ha)"
+},
+"TonEstimada": {
+"type": "Measure",
+"array": false,
+"label": "Ton. Estimada"
+},
+"TonEntregue": {
+"type": "Measure",
+"array": false,
+"label": "Ton. Entregue"
+},
+"DiasAposQueima": {
+"type": "Measure",
+"array": false,
+"label": "Dias Após Queima"
+}
+},
+"required": [],
+"properties": {
+"AlertaDias": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ef6c32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAAgroVinhaca": {
+"xml": "CustomItem",
+"displayName": "Vinhaça Operacional",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"Frente": {
+"type": "Dimension",
+"array": false,
+"label": "Frente de Trabalho"
+},
+"TipoEquipamento": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Equipamento"
+},
+"DataHora": {
+"type": "Dimension",
+"array": false,
+"label": "Data/Hora"
+},
+"Vazao": {
+"type": "Measure",
+"array": false,
+"label": "Vazão (M³/h)"
+},
+"QtdCaminhoes": {
+"type": "Measure",
+"array": false,
+"label": "Caminhões Ativos"
+},
+"QtdTratores": {
+"type": "Measure",
+"array": false,
+"label": "Tratores Ativos"
+},
+"NivelTanqueVinhaca": {
+"type": "Measure",
+"array": false,
+"label": "Nível Tanque Vinhaça %"
+},
+"NivelTanqueAgua": {
+"type": "Measure",
+"array": false,
+"label": "Nível Tanque Água %"
+},
+"NivelTanqueVera": {
+"type": "Measure",
+"array": false,
+"label": "Nível Tanque Vera %"
+}
+},
+"required": [],
+"properties": {
+"AlertaNivel": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1f9d55"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+},
+"AnaliseEstoque": {
+"xml": "CustomItem",
+"displayName": "Análise de Estoque",
+"group": "customItemGroup",
+"bindings": {
+"Codigo": {
+"type": "Dimension",
+"array": false,
+"label": "Código"
+},
+"Descricao": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"DataUltVenda": {
+"type": "Dimension",
+"array": false,
+"label": "Data Últ. Venda"
+},
+"DiasDesejados": {
+"type": "Measure",
+"array": false,
+"label": "Dias Desejados ⚠ use MAX"
+},
+"CustoUnitario": {
+"type": "Measure",
+"array": false,
+"label": "Custo Unitário ⚠ use MAX"
+},
+"VlrVenda": {
+"type": "Measure",
+"array": false,
+"label": "Valor Venda ⚠ use MAX"
+},
+"EstoqueAtual": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Atual ⚠ use MAX"
+},
+"QtdVendida": {
+"type": "Measure",
+"array": false,
+"label": "Qtd Vendida"
+},
+"QtdCompraAberto": {
+"type": "Measure",
+"array": false,
+"label": "Qtd Compra Aberto ⚠ use MAX"
+},
+"LeadTime": {
+"type": "Measure",
+"array": false,
+"label": "Lead Time ⚠ use MAX"
+},
+"QtdMinima": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Mínimo ⚠ use MAX"
+},
+"GrupoExtra": {
+"type": "Dimension",
+"array": true,
+"label": "Agrupamento extra"
+}
+},
+"required": [],
+"properties": {
+"MargemAtencao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"MargemPerigo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"ExcessoFator": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 1.2
+},
+"MostrarDetalhes": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+},
+"PeriodoVendasDias": {
+"type": "number",
+"min": 1,
+"max": 3650,
+"runtimeDefault": 180
+}
+},
+"contract": "runtime-metadata"
+},
+"AnaliseFinanceira": {
+"xml": "CustomItem",
+"displayName": "Análise Financeira",
+"group": "customItemGroup",
+"bindings": {
+"DataEmissao": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Emissão (período)"
+},
+"DataVcto": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Vencimento"
+},
+"DataPagto": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Pagamento"
+},
+"Origem": {
+"type": "Dimension",
+"array": false,
+"label": "Origem (Receber/Pagar)"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"GrupoExtra": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensões extras (drill)"
+}
+},
+"required": [],
+"properties": {
+"LimiteAtencao": {
+"type": "number",
+"min": 0,
+"max": 90,
+"runtimeDefault": 5
+},
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+}
+},
+"contract": "runtime-metadata"
+},
+"AssistenciaTecnicaEvolucao": {
+"xml": "CustomItem",
+"displayName": "Evolução Mensal de OS/CH",
+"group": "IAAssistenciaTecnicaGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"MesNum": {
+"type": "Measure",
+"array": false,
+"label": "Nº Mês (opcional, ordenar)"
+},
+"OSAbertas": {
+"type": "Measure",
+"array": false,
+"label": "OS Abertas no Mês"
+},
+"OSConcluidas": {
+"type": "Measure",
+"array": false,
+"label": "OS Concluídas no Mês"
+},
+"OSAtrasadas": {
+"type": "Measure",
+"array": false,
+"label": "OS Atrasadas (opcional)"
+},
+"TempoMedioHoras": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Médio (h) (opcional)"
+},
+"Receita": {
+"type": "Measure",
+"array": false,
+"label": "Receita R$ (opcional)"
+}
+},
+"required": [],
+"properties": {
+"MetaConclusao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"AlertaAtrasadas": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"ExibirReceita": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"ExibirVariacao": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a5276"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1e8449"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+},
+"CardsSuperiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"CardsInferiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#4a6080"
+},
+"GridCabecalhoColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"GridMesColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8edf5"
+}
+},
+"contract": "runtime-metadata"
+},
+"AssistenciaTecnicaStatus": {
+"xml": "CustomItem",
+"displayName": "OS/CH por Status",
+"group": "IAAssistenciaTecnicaGroup",
+"bindings": {
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status da OS/CH"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcional)"
+},
+"TempoMedioHoras": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Médio (h) (opcional)"
+},
+"SLA": {
+"type": "Dimension",
+"array": false,
+"label": "SLA (opcional)"
+},
+"GrupoStatus": {
+"type": "Dimension",
+"array": false,
+"label": "GRUPO_STATUS (ABERTO/FECHADO)"
+}
+},
+"required": [],
+"properties": {
+"MetaSLA": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"AlertaAtrasado": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 20
+},
+"TituloRelatorio": {
+"type": "string",
+"runtimeDefault": "OS/CH por Status"
+},
+"FiltroGrupoStatus": {
+"type": "string",
+"enum": [
+"TODOS",
+"FECHADO",
+"ABERTO"
+],
+"runtimeDefault": "TODOS"
+},
+"MostrarSLAAtrasado": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"MostrarSLA": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"MostrarVarPct": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a5276"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1e8449"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+},
+"TextColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8edf5"
+},
+"MutedTextColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"CardsSuperiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"CardsInferiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#4a6080"
+},
+"GridCabecalhoColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"GridStatusColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8edf5"
+}
+},
+"contract": "runtime-metadata"
+}
+}

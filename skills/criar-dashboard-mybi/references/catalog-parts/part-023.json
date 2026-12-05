@@ -1,0 +1,653 @@
+{
+"SupermercadosSecoesProduticas": {
+"xml": "CustomItem",
+"displayName": "Seções Produtivas",
+"group": "IASupermercadosGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Secao": {
+"type": "Dimension",
+"array": false,
+"label": "Seção"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"ValorProducao": {
+"type": "Measure",
+"array": false,
+"label": "Valor Produção"
+},
+"ValorVendido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Vendido"
+},
+"ValorPerda": {
+"type": "Measure",
+"array": false,
+"label": "Valor Perda"
+},
+"CMVSecao": {
+"type": "Measure",
+"array": false,
+"label": "CMV Seção %"
+}
+},
+"required": [],
+"properties": {
+"MetaPerdasPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"MetaCMV": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 40
+},
+"AlertaPerda": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 8
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#bf360c"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"TendenciaPrevisao": {
+"xml": "CustomItem",
+"displayName": "Previsão de Tendência",
+"group": "customItemGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Medida": {
+"type": "Measure",
+"array": false,
+"label": "Medida (Valor)"
+},
+"DimensoesGrupo": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensões para agrupamento"
+}
+},
+"required": [],
+"properties": {
+"NumPeriodos": {
+"type": "number",
+"min": 2,
+"max": 24,
+"runtimeDefault": 6
+},
+"NumProximo": {
+"type": "number",
+"min": 1,
+"max": 12,
+"runtimeDefault": 1
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowTabela": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+}
+},
+"contract": "runtime-metadata"
+},
+"UrnaConservacao": {
+"xml": "CustomItem",
+"displayName": "Estado de Conservação — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"bindings": {
+"Estado": {
+"type": "Dimension",
+"array": false,
+"label": "Estado (UF)"
+},
+"Material": {
+"type": "Dimension",
+"array": false,
+"label": "Material / Modelo"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "Estado de Conservação"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MetaBomEstado": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"AlertaCritico": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 2
+},
+"AgrupaMenores": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a3a6b"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0d7c4a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8102e"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+}
+},
+"contract": "runtime-metadata"
+},
+"UrnaDistribuicaoEstado": {
+"xml": "CustomItem",
+"displayName": "Distribuição por Estado — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"bindings": {
+"Estado": {
+"type": "Dimension",
+"array": false,
+"label": "Estado (UF)"
+},
+"Material": {
+"type": "Dimension",
+"array": false,
+"label": "Material (opcional)"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "Estado de Conservação"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MetaBomEstadoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"AlertaCriticoPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"TopEstados": {
+"type": "number",
+"min": 3,
+"max": 27,
+"runtimeDefault": 10
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a3a6b"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0d7c4a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8102e"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+}
+},
+"contract": "runtime-metadata"
+},
+"UrnaEleitoral": {
+"xml": "CustomItem",
+"displayName": "Painel Executivo — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"bindings": {
+"Estado": {
+"type": "Dimension",
+"array": false,
+"label": "Estado (UF)"
+},
+"Material": {
+"type": "Dimension",
+"array": false,
+"label": "Material / Modelo"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "Estado de Conservação"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status (Util./Disp.)"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MetaBomEstado": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"AlertaInsercivel": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 2
+},
+"MetaUtilizacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 99
+},
+"CustoUnitario": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0
+},
+"TituloRelatorio": {
+"type": "string",
+"runtimeDefault": "Patrimônio Eleitoral"
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a3a6b"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0d7c4a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8102e"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+}
+},
+"contract": "runtime-metadata"
+},
+"UrnaReposicao": {
+"xml": "CustomItem",
+"displayName": "Logística & Reposição — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"bindings": {
+"Estado": {
+"type": "Dimension",
+"array": false,
+"label": "Estado (UF)"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "Estado de Conservação"
+},
+"Material": {
+"type": "Dimension",
+"array": false,
+"label": "Material (opcional)"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcl)"
+}
+},
+"required": [],
+"properties": {
+"CustoUnitario": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0
+},
+"AlertaCriticoPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a3a6b"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0d7c4a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8102e"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+}
+},
+"contract": "runtime-metadata"
+},
+"UrnaStatusOperacional": {
+"xml": "CustomItem",
+"displayName": "Status Operacional — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"bindings": {
+"Estado": {
+"type": "Dimension",
+"array": false,
+"label": "Estado (UF)"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "Estado de Conservação"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status (Util./Disp.)"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"QuantidadeAnterior": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Anterior (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MetaUtilizacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 99
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a3a6b"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0d7c4a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8102e"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAVeiculosDRE": {
+"xml": "CustomItem",
+"displayName": "DRE Automotivo",
+"group": "IAVeiculosGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Linha": {
+"type": "Dimension",
+"array": false,
+"label": "Linha do DRE"
+},
+"TipoLinha": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo da Linha"
+},
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Novo/Seminovo)"
+},
+"Receita": {
+"type": "Measure",
+"array": false,
+"label": "Receita (R$)"
+},
+"Custo": {
+"type": "Measure",
+"array": false,
+"label": "Custo/CMV (R$)"
+},
+"Meta": {
+"type": "Measure",
+"array": false,
+"label": "Meta (R$)"
+},
+"QtdVeiculos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Veículos Vendidos"
+},
+"CustoDiario": {
+"type": "Measure",
+"array": false,
+"label": "Custo Diário Estoque"
+},
+"DiasEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Dias Médios Estoque"
+}
+},
+"required": [],
+"properties": {
+"MetaMargemBruta": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 9
+},
+"MetaMargemLiquida": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 2
+},
+"MetaFIPorVeiculo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 2500
+},
+"AlertaCustoEstoque": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"ShowDRE": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowMargem": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFI": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowEstoque": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

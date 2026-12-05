@@ -1,0 +1,658 @@
+{
+"IAEducacaoMatriculas": {
+"xml": "CustomItem",
+"displayName": "Matrículas & Evasão",
+"group": "IAEducacaoGroup",
+"bindings": {
+"Curso": {
+"type": "Dimension",
+"array": false,
+"label": "Curso"
+},
+"Turma": {
+"type": "Dimension",
+"array": false,
+"label": "Turma"
+},
+"Modalidade": {
+"type": "Dimension",
+"array": false,
+"label": "Modalidade"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"StatusAluno": {
+"type": "Dimension",
+"array": false,
+"label": "Status do Aluno"
+},
+"TotalMatriculas": {
+"type": "Measure",
+"array": false,
+"label": "Total Matrículas"
+},
+"MatriculasNovas": {
+"type": "Measure",
+"array": false,
+"label": "Matrículas Novas"
+},
+"Renovacoes": {
+"type": "Measure",
+"array": false,
+"label": "Renovações"
+},
+"Cancelamentos": {
+"type": "Measure",
+"array": false,
+"label": "Cancelamentos"
+},
+"Trancamentos": {
+"type": "Measure",
+"array": false,
+"label": "Trancamentos"
+},
+"Concluintes": {
+"type": "Measure",
+"array": false,
+"label": "Concluintes"
+},
+"VagasOfertadas": {
+"type": "Measure",
+"array": false,
+"label": "Vagas Ofertadas"
+}
+},
+"required": [],
+"properties": {
+"MetaEvasao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"MetaOcupacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAEducacaoOperacional": {
+"xml": "CustomItem",
+"displayName": "Operacional Educacional",
+"group": "IAEducacaoGroup",
+"bindings": {
+"Curso": {
+"type": "Dimension",
+"array": false,
+"label": "Curso"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"Professor": {
+"type": "Dimension",
+"array": false,
+"label": "Professor"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"TotalTurmas": {
+"type": "Measure",
+"array": false,
+"label": "Total de Turmas"
+},
+"TotalProfessores": {
+"type": "Measure",
+"array": false,
+"label": "Total de Professores"
+},
+"TotalSalas": {
+"type": "Measure",
+"array": false,
+"label": "Total de Salas"
+},
+"CargaHoraria": {
+"type": "Measure",
+"array": false,
+"label": "Carga Horária (h)"
+},
+"AlunosPorTurma": {
+"type": "Measure",
+"array": false,
+"label": "Alunos por Turma"
+},
+"SalasOcupadas": {
+"type": "Measure",
+"array": false,
+"label": "Salas Ocupadas"
+},
+"SalasDisponives": {
+"type": "Measure",
+"array": false,
+"label": "Salas Disponíveis"
+}
+},
+"required": [],
+"properties": {
+"MetaOcupacaoSala": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"MetaAlunosTurma": {
+"type": "number",
+"min": 1,
+"runtimeDefault": 30
+},
+"MetaCargaHoraria": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAEducacaoSatisfacao": {
+"xml": "CustomItem",
+"displayName": "Satisfação & Avaliações",
+"group": "IAEducacaoGroup",
+"bindings": {
+"Curso": {
+"type": "Dimension",
+"array": false,
+"label": "Curso"
+},
+"Professor": {
+"type": "Dimension",
+"array": false,
+"label": "Professor"
+},
+"TipoReclamacao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Reclamação"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS Alunos"
+},
+"SatisfacaoAluno": {
+"type": "Measure",
+"array": false,
+"label": "Satisfação Aluno (0-5)"
+},
+"AvaliacaoDocente": {
+"type": "Measure",
+"array": false,
+"label": "Avaliação Docente (0-5)"
+},
+"Reclamacoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Reclamações"
+},
+"Elogios": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Elogios"
+},
+"Sugestoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Sugestões"
+},
+"Promotores": {
+"type": "Measure",
+"array": false,
+"label": "Promotores (qtd)"
+},
+"Neutros": {
+"type": "Measure",
+"array": false,
+"label": "Neutros (qtd)"
+},
+"Detratores": {
+"type": "Measure",
+"array": false,
+"label": "Detratores (qtd)"
+}
+},
+"required": [],
+"properties": {
+"MetaNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 50
+},
+"MetaSatisfacao": {
+"type": "number",
+"min": 0,
+"max": 5,
+"runtimeDefault": 4
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAGanttSimple": {
+"xml": "CustomItem",
+"displayName": "IA Gantt",
+"group": "IAComponentsGroup",
+"bindings": {
+"ID": {
+"type": "Dimension",
+"array": false,
+"label": "ID"
+},
+"Grupo": {
+"type": "Dimension",
+"array": false,
+"label": "Grupo"
+},
+"Titulo": {
+"type": "Dimension",
+"array": false,
+"label": "Título"
+},
+"DataInicio": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Início"
+},
+"DataTermino": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Término"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status / Cor"
+},
+"Progresso": {
+"type": "Measure",
+"array": false,
+"label": "Progresso"
+}
+},
+"required": [],
+"properties": {
+"TituloGrafico": {
+"type": "string",
+"runtimeDefault": ""
+},
+"MostrarHoje": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"MostrarProgresso": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"OrdenarPorInicio": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"RowHeight": {
+"type": "number",
+"min": 24,
+"max": 80,
+"runtimeDefault": 34
+},
+"DayWidth": {
+"type": "number",
+"min": 18,
+"max": 120,
+"runtimeDefault": 42
+},
+"LeftWidth": {
+"type": "number",
+"min": 180,
+"max": 600,
+"runtimeDefault": 310
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"ProgressColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+},
+"LateColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ffffff"
+},
+"TextColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#333333"
+},
+"GridColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e6e6e6"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAHoteisFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro Hoteleiro",
+"group": "IAHoteisGroup",
+"bindings": {
+"Departamento": {
+"type": "Dimension",
+"array": false,
+"label": "Departamento"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"CategoriaCusto": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria de Custo"
+},
+"ReceitaTotal": {
+"type": "Measure",
+"array": false,
+"label": "Receita Total (R$)"
+},
+"CustoHospedagem": {
+"type": "Measure",
+"array": false,
+"label": "Custo Hospedagem (R$)"
+},
+"CustoFB": {
+"type": "Measure",
+"array": false,
+"label": "Custo F&B (R$)"
+},
+"CustoEventos": {
+"type": "Measure",
+"array": false,
+"label": "Custo Eventos (R$)"
+},
+"Payroll": {
+"type": "Measure",
+"array": false,
+"label": "Payroll (R$)"
+},
+"DespesasFixas": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Fixas (R$)"
+},
+"DespesasVariaveis": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Variáveis"
+},
+"Impostos": {
+"type": "Measure",
+"array": false,
+"label": "Impostos (R$)"
+},
+"UHsOcupadas": {
+"type": "Measure",
+"array": false,
+"label": "UHs Ocupadas"
+},
+"OrcamentoReceita": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Receita (R$)"
+},
+"OrcamentoCusto": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Custo (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaGOP": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"MetaEBITDA": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"MetaPayroll": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAHoteisOcupacao": {
+"xml": "CustomItem",
+"displayName": "Ocupação Hoteleira",
+"group": "IAHoteisGroup",
+"bindings": {
+"TipoUH": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de UH"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Reserva"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"UHsDisponiveis": {
+"type": "Measure",
+"array": false,
+"label": "UHs Disponíveis"
+},
+"UHsOcupadas": {
+"type": "Measure",
+"array": false,
+"label": "UHs Ocupadas"
+},
+"ReceitaHospedagem": {
+"type": "Measure",
+"array": false,
+"label": "Receita Hospedagem (R$)"
+},
+"DiariasVendidas": {
+"type": "Measure",
+"array": false,
+"label": "Diárias Vendidas"
+},
+"Forecast": {
+"type": "Measure",
+"array": false,
+"label": "Forecast Receita (R$)"
+},
+"HospedesEntrada": {
+"type": "Measure",
+"array": false,
+"label": "Hóspedes Entrada"
+},
+"HospedesSaida": {
+"type": "Measure",
+"array": false,
+"label": "Hóspedes Saída"
+}
+},
+"required": [],
+"properties": {
+"MetaOcupacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"MetaADR": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 350
+},
+"MetaRevPAR": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 260
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

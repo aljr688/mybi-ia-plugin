@@ -1,0 +1,936 @@
+{
+"pivot": {
+"xml": "Pivot",
+"bindings": {
+"rows": {
+"type": "Dimension",
+"array": true
+},
+"columns": {
+"type": "Dimension",
+"array": true
+},
+"measures": {
+"type": "Measure",
+"array": true
+}
+},
+"required": [
+"measures"
+]
+},
+"comboBox": {
+"xml": "ComboBox",
+"bindings": {
+"dimensions": {
+"type": "Dimension",
+"array": true
+}
+},
+"required": [
+"dimensions"
+]
+},
+"dateFilter": {
+"xml": "DateFilter",
+"bindings": {
+"dimension": {
+"type": "Dimension",
+"array": false
+}
+},
+"required": [
+"dimension"
+]
+},
+"DREContabil": {
+"xml": "CustomItem",
+"bindings": {
+"Codigo": {
+"type": "Dimension",
+"array": false
+},
+"Conta": {
+"type": "Dimension",
+"array": false
+},
+"TipoLinha": {
+"type": "Dimension",
+"array": false
+},
+"ValorAtual": {
+"type": "Measure",
+"array": false
+},
+"ValorAnterior": {
+"type": "Measure",
+"array": false
+},
+"Ordem": {
+"type": "Measure",
+"array": false
+}
+},
+"required": [
+"Codigo",
+"Conta",
+"ValorAtual"
+]
+},
+"DREVendas": {
+"xml": "CustomItem",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false
+},
+"PromoProduto": {
+"type": "Dimension",
+"array": false
+},
+"DimensoesGrupo": {
+"type": "Dimension",
+"array": true
+},
+"Vendas": {
+"type": "Measure",
+"array": false
+},
+"CMV": {
+"type": "Measure",
+"array": false
+},
+"ImpostosValor": {
+"type": "Measure",
+"array": false
+},
+"InadimpValor": {
+"type": "Measure",
+"array": false
+},
+"DespesasAdmValor": {
+"type": "Measure",
+"array": false
+},
+"MetaMesValor": {
+"type": "Measure",
+"array": false
+},
+"PromoQuantidade": {
+"type": "Measure",
+"array": false
+},
+"PromoValorUnitario": {
+"type": "Measure",
+"array": false
+}
+},
+"required": [
+"Data",
+"Vendas"
+]
+},
+"card": {
+"xml": "Card",
+"bindings": {}
+},
+"grid": {
+"xml": "Grid",
+"bindings": {}
+},
+"EChartsGradientBar": {
+"xml": "CustomItem",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Arguments": {
+"type": "Dimension",
+"array": true
+}
+}
+},
+"EChartsAreaSimple": {
+"xml": "CustomItem",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": false
+},
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Series": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsPieLine": {
+"xml": "CustomItem",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Arguments": {
+"type": "Dimension",
+"array": false
+},
+"Series": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsNestedPie": {
+"xml": "CustomItem",
+"bindings": {
+"InnerValues": {
+"type": "Measure",
+"array": false
+},
+"InnerArguments": {
+"type": "Dimension",
+"array": false
+},
+"OuterValues": {
+"type": "Measure",
+"array": false
+},
+"OuterArguments": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsBarRace": {
+"xml": "CustomItem",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Category": {
+"type": "Dimension",
+"array": true
+},
+"TimeDimension": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsLineRace": {
+"xml": "CustomItem",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": false
+},
+"Values": {
+"type": "Measure",
+"array": false
+},
+"Series": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsBarBrush": {
+"xml": "CustomItem",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": true
+},
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Series": {
+"type": "Dimension",
+"array": true
+}
+}
+},
+"EChartsBarNegative": {
+"xml": "CustomItem",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": false
+},
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Series": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsHorizontalBar": {
+"xml": "CustomItem",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true
+},
+"Arguments": {
+"type": "Dimension",
+"array": false
+},
+"Series": {
+"type": "Dimension",
+"array": false
+}
+}
+},
+"EChartsWaterfall2": {
+"xml": "CustomItem",
+"bindings": {
+"Value": {
+"type": "Measure",
+"array": false
+},
+"Arguments": {
+"type": "Dimension",
+"array": true
+}
+}
+},
+"tabulatorGridItem": {
+"xml": "CustomItem",
+"bindings": {
+"dimensionColumn": {
+"type": "Dimension",
+"array": true
+},
+"msrNumberColumn": {
+"type": "Measure",
+"array": true
+}
+}
+},
+"HtmlTemplate": {
+"xml": "CustomItem",
+"bindings": {
+"Fields": {
+"type": "Dimension",
+"array": true
+},
+"Measures": {
+"type": "Measure",
+"array": true
+}
+}
+},
+"DashboardAutomatico": {
+"xml": "CustomItem",
+"bindings": {
+"Fields": {
+"type": "Dimension",
+"array": true
+},
+"Measures": {
+"type": "Measure",
+"array": true
+}
+}
+},
+"Grafico Gauge": {
+"xml": "CustomItem",
+"bindings": {
+"argumentValue": {
+"type": "Measure",
+"array": false
+}
+}
+},
+"chart": {
+"xml": "Chart",
+"bindings": {
+"arguments": {
+"type": "Dimension",
+"array": true
+},
+"measures": {
+"type": "Measure",
+"array": true
+}
+},
+"required": [
+"arguments",
+"measures"
+]
+},
+"pie": {
+"xml": "Pie",
+"bindings": {
+"arguments": {
+"type": "Dimension",
+"array": true
+},
+"measures": {
+"type": "Measure",
+"array": true
+}
+},
+"required": [
+"arguments",
+"measures"
+]
+},
+"treemap": {
+"xml": "Treemap",
+"bindings": {
+"arguments": {
+"type": "Dimension",
+"array": true
+},
+"measures": {
+"type": "Measure",
+"array": true
+}
+},
+"required": [
+"arguments",
+"measures"
+]
+},
+"scatterChart": {
+"xml": "ScatterChart",
+"bindings": {
+"arguments": {
+"type": "Dimension",
+"array": true
+},
+"x": {
+"type": "Measure",
+"array": false
+},
+"y": {
+"type": "Measure",
+"array": false
+}
+},
+"required": [
+"x",
+"y"
+]
+},
+"gauge": {
+"xml": "Gauge",
+"bindings": {
+"actual": {
+"type": "Measure",
+"array": false
+},
+"target": {
+"type": "Measure",
+"array": false
+}
+},
+"required": [
+"actual"
+]
+},
+"rangeFilter": {
+"xml": "RangeFilter",
+"bindings": {
+"argument": {
+"type": "Dimension",
+"array": false
+},
+"measures": {
+"type": "Measure",
+"array": true
+}
+},
+"required": [
+"argument",
+"measures"
+]
+},
+"listBox": {
+"xml": "ListBox",
+"bindings": {
+"dimensions": {
+"type": "Dimension",
+"array": true
+}
+},
+"required": [
+"dimensions"
+]
+},
+"KanbanBoard": {
+"xml": "CustomItem",
+"displayName": "Quadro Kanban",
+"group": "customItemGroup",
+"bindings": {
+"CardTitle": {
+"type": "Dimension",
+"array": false,
+"label": "Título do Card"
+},
+"CardDescription": {
+"type": "Dimension",
+"array": false,
+"label": "Descrição do Card"
+},
+"ColumnStatus": {
+"type": "Dimension",
+"array": false,
+"label": "Coluna/Status"
+},
+"CardValue": {
+"type": "Measure",
+"array": false,
+"label": "Valor do Card"
+},
+"CardPriority": {
+"type": "Dimension",
+"array": false,
+"label": "Prioridade/Cor"
+},
+"CardAssignee": {
+"type": "Dimension",
+"array": false,
+"label": "Responsável"
+}
+},
+"required": [],
+"properties": {
+"ColumnOrder": {
+"type": "string",
+"runtimeDefault": ""
+},
+"CardHeight": {
+"type": "string",
+"enum": [
+"auto",
+"compact",
+"expanded"
+],
+"runtimeDefault": "auto"
+},
+"ShowCardCount": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"AllowDragDrop": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ColumnMinWidth": {
+"type": "number",
+"min": 150,
+"max": 500,
+"runtimeDefault": 250
+},
+"ShowValue": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ShowAssignee": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"HeaderColorMode": {
+"type": "string",
+"enum": [
+"solid",
+"border",
+"minimal"
+],
+"runtimeDefault": "solid"
+},
+"ValueUnit": {
+"type": "string",
+"enum": [
+"number",
+"seconds",
+"minutes",
+"hours"
+],
+"runtimeDefault": "number"
+},
+"DurationStyle": {
+"type": "string",
+"enum": [
+"short",
+"full",
+"clock",
+"hhmm"
+],
+"runtimeDefault": "short"
+}
+},
+"contract": "runtime-metadata"
+},
+"EChartsAnimatedText": {
+"xml": "CustomItem",
+"displayName": "Texto Animado",
+"group": "customItemGroup",
+"bindings": {
+"Values": {
+"type": "Measure",
+"array": true,
+"label": "Valores"
+},
+"Dimensions": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensões"
+}
+},
+"required": [],
+"properties": {
+"DisplayText": {
+"type": "string",
+"runtimeDefault": ""
+},
+"FieldSeparator": {
+"type": "string",
+"runtimeDefault": " - "
+},
+"RowInterval": {
+"type": "number",
+"min": 500,
+"max": 60000,
+"runtimeDefault": 3000
+},
+"FontSize": {
+"type": "number",
+"min": 8,
+"max": 300,
+"runtimeDefault": 60
+},
+"FontWeight": {
+"type": "string",
+"enum": [
+"normal",
+"bold",
+"lighter",
+"100",
+"200",
+"300",
+"400",
+"500",
+"600",
+"700",
+"800",
+"900"
+],
+"runtimeDefault": "bold"
+},
+"FontFamily": {
+"type": "string",
+"enum": [
+"Arial, sans-serif",
+"Helvetica, sans-serif",
+"Georgia, serif",
+"Times New Roman, serif",
+"Courier New, monospace",
+"Verdana, sans-serif",
+"Trebuchet MS, sans-serif",
+"Impact, sans-serif",
+"Comic Sans MS, cursive",
+"Lucida Console, monospace"
+],
+"runtimeDefault": "Arial, sans-serif"
+},
+"FontStyle": {
+"type": "string",
+"enum": [
+"normal",
+"italic"
+],
+"runtimeDefault": "normal"
+},
+"LineHeight": {
+"type": "number",
+"min": 0,
+"max": 400,
+"runtimeDefault": 0
+},
+"Opacity": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 1
+},
+"TextAlign": {
+"type": "string",
+"enum": [
+"left",
+"center",
+"right"
+],
+"runtimeDefault": "center"
+},
+"TextVerticalAlign": {
+"type": "string",
+"enum": [
+"top",
+"middle",
+"bottom"
+],
+"runtimeDefault": "middle"
+},
+"HorizontalPosition": {
+"type": "string",
+"enum": [
+"left",
+"center",
+"right"
+],
+"runtimeDefault": "center"
+},
+"VerticalPosition": {
+"type": "string",
+"enum": [
+"top",
+"center",
+"bottom"
+],
+"runtimeDefault": "center"
+},
+"TextColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#000000"
+},
+"StrokeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#000000"
+},
+"StrokeWidth": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 1
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"BorderColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"BorderWidth": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 0
+},
+"BorderRadius": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 0
+},
+"PaddingTop": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 0
+},
+"PaddingRight": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 0
+},
+"PaddingBottom": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 0
+},
+"PaddingLeft": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 0
+},
+"BoxWidth": {
+"type": "number",
+"min": 0,
+"max": 2000,
+"runtimeDefault": 0
+},
+"BoxHeight": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 0
+},
+"AnimationStyle": {
+"type": "string",
+"enum": [
+"drawLine",
+"fadeIn",
+"typewriter",
+"bounce",
+"glow",
+"blink",
+"pulse",
+"shake",
+"rotateIn",
+"zoomIn",
+"zoomOut",
+"slideLeft",
+"slideRight",
+"slideUp",
+"slideDown",
+"marqueeLeft",
+"marqueeRight",
+"marqueeUp",
+"marqueeDown",
+"none"
+],
+"runtimeDefault": "drawLine"
+},
+"AnimationDuration": {
+"type": "number",
+"min": 100,
+"max": 30000,
+"runtimeDefault": 3000
+},
+"AnimationDelay": {
+"type": "number",
+"min": 0,
+"max": 30000,
+"runtimeDefault": 0
+},
+"AnimationEasing": {
+"type": "string",
+"enum": [
+"linear",
+"cubicIn",
+"cubicOut",
+"cubicInOut",
+"bounceOut",
+"elasticOut",
+"sinusoidalInOut",
+"quadraticOut",
+"circularOut"
+],
+"runtimeDefault": "linear"
+},
+"LoopAnimation": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"PauseBetweenLoops": {
+"type": "number",
+"min": 0,
+"max": 10000,
+"runtimeDefault": 1000
+},
+"ShowShadow": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"ShadowColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "rgba(0,0,0,0.3)"
+},
+"ShadowBlur": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"ShadowOffsetX": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 3
+},
+"ShadowOffsetY": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 3
+},
+"TextRotation": {
+"type": "number",
+"min": -180,
+"max": 180,
+"runtimeDefault": 0
+},
+"MarqueeGap": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 60
+},
+"ClipOverflow": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ValueUnit": {
+"type": "string",
+"enum": [
+"number",
+"seconds",
+"minutes",
+"hours"
+],
+"runtimeDefault": "number"
+},
+"DurationStyle": {
+"type": "string",
+"enum": [
+"short",
+"full",
+"clock",
+"hhmm"
+],
+"runtimeDefault": "short"
+}
+},
+"contract": "runtime-metadata"
+}
+}

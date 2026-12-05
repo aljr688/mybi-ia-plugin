@@ -1,1 +1,1727 @@
-{"missing":[],"errors":[],"captured":{"DashboardAutomaticoItemExtension":{"constructor":"DashboardAutomaticoItemExtension","name":"DashboardAutomatico","displayName":"Dashboard HTML","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"KanbanItemExtension":{"constructor":"KanbanItemExtension","name":"KanbanBoard","displayName":"Quadro Kanban","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"EChartsAnimatedTextItemExtension":{"constructor":"EChartsAnimatedTextItemExtension","name":"EChartsAnimatedText","displayName":"Texto Animado","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"TabulatorGridItem":{"constructor":"TabulatorGridItem","name":"tabulatorGridItem","displayName":"Grid Tabulator","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsTreeLegendBoundItemExtension":{"constructor":"EChartsTreeLegendBoundItemExtension","name":"EChartsTreeLegendBound","displayName":"Árvore com Legenda","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"EChartsAreaSimpleItemExtension":{"constructor":"EChartsAreaSimpleItemExtension","name":"EChartsAreaSimple","displayName":"Gráfico de Área","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsBarBrushItemExtension":{"constructor":"EChartsBarBrushItemExtension","name":"EChartsBarBrush","displayName":"Barras com Brush","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsBarNegativeItemExtension":{"constructor":"EChartsBarNegativeItemExtension","name":"EChartsBarNegative","displayName":"Barras com Negativo","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsBarRaceItemExtension":{"constructor":"EChartsBarRaceItemExtension","name":"EChartsBarRace","displayName":"Corrida de Barras","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsGradientBarItemExtension":{"constructor":"EChartsGradientBarItemExtension","name":"EChartsGradientBar","displayName":"Barra com Gradiente","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsHorizontalBarItemExtension":{"constructor":"EChartsHorizontalBarItemExtension","name":"EChartsHorizontalBar","displayName":"Barra Horizontal","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsLineRaceItemExtension":{"constructor":"EChartsLineRaceItemExtension","name":"EChartsLineRace","displayName":"Corrida de Linhas","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsMapMorphItemExtension":{"constructor":"EChartsMapMorphItemExtension","name":"EChartsMapMorph","displayName":"Mapa interativo","group":"mapGroup","visibility":"registered","status":"serializable-contract"},"EChartsMatrixCorrelationScatterItemExtension":{"constructor":"EChartsMatrixCorrelationScatterItemExtension","name":"EChartsMatrixCorrelationScatter","displayName":"Matriz de Correlação","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"EChartsNestedPieItemExtension":{"constructor":"EChartsNestedPieItemExtension","name":"EChartsNestedPie","displayName":"Gráfico de Pizza Aninhado","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsPieLineItemExtension":{"constructor":"EChartsPieLineItemExtension","name":"EChartsPieLine","displayName":"Pizza-Linha","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsWaterfall2ItemExtension":{"constructor":"EChartsWaterfall2ItemExtension","name":"EChartsWaterfall2","displayName":"Gráfico de Cascata","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"EChartsWatermarkItemExtension":{"constructor":"EChartsWatermarkItemExtension","name":"EChartsWatermark","displayName":"Gráfico com Marca d'Água","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"IAChatItemExtension":{"constructor":"IAChatItemExtension","name":"IAChatItem","displayName":"Insight IA","group":"customItemGroup","visibility":"registered","status":"manual-configuration"},"IAChipFilterItemExtension":{"constructor":"IAChipFilterItemExtension","name":"IAChipFilter","displayName":"Chip Filter","group":"IAComponentsGroup","visibility":"registered","status":"serializable-contract"},"IAEducacaoDesempenhoItemExtension":{"constructor":"IAEducacaoDesempenhoItemExtension","name":"IAEducacaoDesempenho","displayName":"Desempenho Acadêmico","group":"IAEducacaoGroup","visibility":"registered","status":"serializable-contract"},"IAEducacaoFinanceiroItemExtension":{"constructor":"IAEducacaoFinanceiroItemExtension","name":"IAEducacaoFinanceiro","displayName":"Financeiro Educacional","group":"IAEducacaoGroup","visibility":"registered","status":"serializable-contract"},"IAEducacaoMatriculasItemExtension":{"constructor":"IAEducacaoMatriculasItemExtension","name":"IAEducacaoMatriculas","displayName":"Matrículas & Evasão","group":"IAEducacaoGroup","visibility":"registered","status":"serializable-contract"},"IAEducacaoOperacionalItemExtension":{"constructor":"IAEducacaoOperacionalItemExtension","name":"IAEducacaoOperacional","displayName":"Operacional Educacional","group":"IAEducacaoGroup","visibility":"registered","status":"serializable-contract"},"IAEducacaoSatisfacaoItemExtension":{"constructor":"IAEducacaoSatisfacaoItemExtension","name":"IAEducacaoSatisfacao","displayName":"Satisfação & Avaliações","group":"IAEducacaoGroup","visibility":"registered","status":"serializable-contract"},"IAGanttSimpleItemExtension":{"constructor":"IAGanttSimpleItemExtension","name":"IAGanttSimple","displayName":"IA Gantt","group":"IAComponentsGroup","visibility":"registered","status":"serializable-contract"},"IAHoteisFinanceiroItemExtension":{"constructor":"IAHoteisFinanceiroItemExtension","name":"IAHoteisFinanceiro","displayName":"Financeiro Hoteleiro","group":"IAHoteisGroup","visibility":"registered","status":"serializable-contract"},"IAHoteisOcupacaoItemExtension":{"constructor":"IAHoteisOcupacaoItemExtension","name":"IAHoteisOcupacao","displayName":"Ocupação Hoteleira","group":"IAHoteisGroup","visibility":"registered","status":"serializable-contract"},"IAHoteisOperacionalItemExtension":{"constructor":"IAHoteisOperacionalItemExtension","name":"IAHoteisOperacional","displayName":"Operacional & Satisfação","group":"IAHoteisGroup","visibility":"registered","status":"serializable-contract"},"IAHoteisReceitaItemExtension":{"constructor":"IAHoteisReceitaItemExtension","name":"IAHoteisReceita","displayName":"Receita Hoteleira","group":"IAHoteisGroup","visibility":"registered","status":"serializable-contract"},"IAHoteisReservasItemExtension":{"constructor":"IAHoteisReservasItemExtension","name":"IAHoteisReservas","displayName":"Reservas & Canais","group":"IAHoteisGroup","visibility":"registered","status":"serializable-contract"},"IAIncorporadorasCarteiraItemExtension":{"constructor":"IAIncorporadorasCarteiraItemExtension","name":"IAIncorporadorasCarteira","displayName":"Carteira e Inadimplência","group":"IAIncorporadorasGroup","visibility":"registered","status":"serializable-contract"},"IAIncorporadorasObraItemExtension":{"constructor":"IAIncorporadorasObraItemExtension","name":"IAIncorporadorasObra","displayName":"Painel de Obras","group":"IAIncorporadorasGroup","visibility":"registered","status":"serializable-contract"},"IAIncorporadorasResultadoItemExtension":{"constructor":"IAIncorporadorasResultadoItemExtension","name":"IAIncorporadorasResultado","displayName":"Resultado e VGV","group":"IAIncorporadorasGroup","visibility":"registered","status":"serializable-contract"},"IAIncorporadorasVSOItemExtension":{"constructor":"IAIncorporadorasVSOItemExtension","name":"IAIncorporadorasVSO","displayName":"Velocidade de Vendas (VSO)","group":"IAIncorporadorasGroup","visibility":"registered","status":"serializable-contract"},"IAIndustriaCustosItemExtension":{"constructor":"IAIndustriaCustosItemExtension","name":"IAIndustriaCustos","displayName":"Custos Industriais","group":"IAIndustriaGroup","visibility":"registered","status":"serializable-contract"},"IAIndustriaManutencaoItemExtension":{"constructor":"IAIndustriaManutencaoItemExtension","name":"IAIndustriaManutencao","displayName":"Manutenção & Paradas","group":"IAIndustriaGroup","visibility":"registered","status":"serializable-contract"},"IAIndustriaProducaoItemExtension":{"constructor":"IAIndustriaProducaoItemExtension","name":"IAIndustriaProducao","displayName":"Produção & OEE","group":"IAIndustriaGroup","visibility":"registered","status":"serializable-contract"},"IAIndustriaQualidadeItemExtension":{"constructor":"IAIndustriaQualidadeItemExtension","name":"IAIndustriaQualidade","displayName":"Qualidade & Refugo","group":"IAIndustriaGroup","visibility":"registered","status":"serializable-contract"},"BlingVendasItemExtension":{"constructor":"BlingVendasItemExtension","name":"IABlingVendas","displayName":"Visão Executiva de Vendas","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"BlingPedidosItemExtension":{"constructor":"BlingPedidosItemExtension","name":"IABlingPedidos","displayName":"Pedidos e Situações","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"BlingProdutosItemExtension":{"constructor":"BlingProdutosItemExtension","name":"IABlingProdutos","displayName":"Produtos e Curva ABC","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"BlingEstoqueItemExtension":{"constructor":"BlingEstoqueItemExtension","name":"IABlingEstoque","displayName":"Estoque e Ruptura","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"BlingClientesItemExtension":{"constructor":"BlingClientesItemExtension","name":"IABlingClientes","displayName":"Clientes e Recorrência","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"BlingFinanceiroItemExtension":{"constructor":"BlingFinanceiroItemExtension","name":"IABlingFinanceiro","displayName":"Financeiro e Margem","group":"IABlingGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieExecutivoItemExtension":{"constructor":"OmieExecutivoItemExtension","name":"IAOmieExecutivo","displayName":"Visão Executiva","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieVendasItemExtension":{"constructor":"OmieVendasItemExtension","name":"IAOmieVendas","displayName":"Vendas e Faturamento","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieFinanceiroItemExtension":{"constructor":"OmieFinanceiroItemExtension","name":"IAOmieFinanceiro","displayName":"Financeiro e DRE","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieCRMItemExtension":{"constructor":"OmieCRMItemExtension","name":"IAOmieCRM","displayName":"CRM e Oportunidades","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieEstoqueItemExtension":{"constructor":"OmieEstoqueItemExtension","name":"IAOmieEstoque","displayName":"Estoque e Compras","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OmieServicosItemExtension":{"constructor":"OmieServicosItemExtension","name":"IAOmieServicos","displayName":"Serviços e Contratos","group":"IAOmieGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulFluxoCaixaItemExtension":{"constructor":"ContaAzulFluxoCaixaItemExtension","name":"IAContaAzulFluxoCaixa","displayName":"Fluxo de Caixa","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulReceberItemExtension":{"constructor":"ContaAzulReceberItemExtension","name":"IAContaAzulReceber","displayName":"Contas a Receber","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulPagarItemExtension":{"constructor":"ContaAzulPagarItemExtension","name":"IAContaAzulPagar","displayName":"Contas a Pagar","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulVendasItemExtension":{"constructor":"ContaAzulVendasItemExtension","name":"IAContaAzulVendas","displayName":"Vendas e Serviços","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulClientesItemExtension":{"constructor":"ContaAzulClientesItemExtension","name":"IAContaAzulClientes","displayName":"Clientes e Receita","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"ContaAzulDREItemExtension":{"constructor":"ContaAzulDREItemExtension","name":"IAContaAzulDRE","displayName":"DRE Gerencial","group":"IAContaAzulGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopVendasItemExtension":{"constructor":"NuvemshopVendasItemExtension","name":"IANuvemshopVendas","displayName":"Vendas Online","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopConversaoItemExtension":{"constructor":"NuvemshopConversaoItemExtension","name":"IANuvemshopConversao","displayName":"Conversão e Funil","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopPedidosItemExtension":{"constructor":"NuvemshopPedidosItemExtension","name":"IANuvemshopPedidos","displayName":"Pedidos e Entregas","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopProdutosItemExtension":{"constructor":"NuvemshopProdutosItemExtension","name":"IANuvemshopProdutos","displayName":"Produtos e Categorias","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopClientesItemExtension":{"constructor":"NuvemshopClientesItemExtension","name":"IANuvemshopClientes","displayName":"Clientes e Retenção","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"NuvemshopMarketingItemExtension":{"constructor":"NuvemshopMarketingItemExtension","name":"IANuvemshopMarketing","displayName":"Marketing e Canais","group":"IANuvemshopGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistPedidosItemExtension":{"constructor":"OlistPedidosItemExtension","name":"IAOlistPedidos","displayName":"Pedidos Omnichannel","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistMarketplacesItemExtension":{"constructor":"OlistMarketplacesItemExtension","name":"IAOlistMarketplaces","displayName":"Marketplaces","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistProdutosItemExtension":{"constructor":"OlistProdutosItemExtension","name":"IAOlistProdutos","displayName":"Produtos e Anúncios","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistEstoqueItemExtension":{"constructor":"OlistEstoqueItemExtension","name":"IAOlistEstoque","displayName":"Estoque Multicanal","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistExpedicaoItemExtension":{"constructor":"OlistExpedicaoItemExtension","name":"IAOlistExpedicao","displayName":"Expedição e SLA","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"OlistFinanceiroItemExtension":{"constructor":"OlistFinanceiroItemExtension","name":"IAOlistFinanceiro","displayName":"Financeiro e Taxas","group":"IAOlistGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"IAInventarioBensCadastroItemExtension":{"constructor":"IAInventarioBensCadastroItemExtension","name":"IAInventarioBensCadastro","displayName":"Cadastro de Bens Moveis","group":"IAInventarioBensGroup","visibility":"registered","status":"serializable-contract"},"IAInventarioBensDepreciacaoItemExtension":{"constructor":"IAInventarioBensDepreciacaoItemExtension","name":"IAInventarioBensDepreciacao","displayName":"Depreciacao de Bens Moveis","group":"IAInventarioBensGroup","visibility":"registered","status":"serializable-contract"},"IAInventarioBensMovimentacaoItemExtension":{"constructor":"IAInventarioBensMovimentacaoItemExtension","name":"IAInventarioBensMovimentacao","displayName":"Movimentacao de Bens","group":"IAInventarioBensGroup","visibility":"registered","status":"serializable-contract"},"IAInventarioBensTIItemExtension":{"constructor":"IAInventarioBensTIItemExtension","name":"IAInventarioBensTI","displayName":"Equipamentos de TI","group":"IAInventarioBensGroup","visibility":"registered","status":"serializable-contract"},"IAInventarioBensVeiculosItemExtension":{"constructor":"IAInventarioBensVeiculosItemExtension","name":"IAInventarioBensVeiculos","displayName":"Frota Publica Veiculos","group":"IAInventarioBensGroup","visibility":"registered","status":"serializable-contract"},"LinxMicrovixVendasItemExtension":{"constructor":"LinxMicrovixVendasItemExtension","name":"IALinxMicrovixVendas","displayName":"Visão Executiva de Vendas","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"LinxMicrovixLojasItemExtension":{"constructor":"LinxMicrovixLojasItemExtension","name":"IALinxMicrovixLojas","displayName":"Performance por Loja","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"LinxMicrovixProdutosItemExtension":{"constructor":"LinxMicrovixProdutosItemExtension","name":"IALinxMicrovixProdutos","displayName":"Produtos e Curva ABC","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"LinxMicrovixEstoqueItemExtension":{"constructor":"LinxMicrovixEstoqueItemExtension","name":"IALinxMicrovixEstoque","displayName":"Estoque e Ruptura","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"LinxMicrovixClientesItemExtension":{"constructor":"LinxMicrovixClientesItemExtension","name":"IALinxMicrovixClientes","displayName":"Clientes e Segmentação","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"LinxMicrovixMarketingItemExtension":{"constructor":"LinxMicrovixMarketingItemExtension","name":"IALinxMicrovixMarketing","displayName":"Marketing e Fidelização","group":"IALinxMicrovixGroup","visibility":"hidden-by-runtime","status":"serializable-contract"},"IALogisticaEntregasItemExtension":{"constructor":"IALogisticaEntregasItemExtension","name":"IALogisticaEntregas","displayName":"Entregas & SLA","group":"IALogisticaGroup","visibility":"registered","status":"serializable-contract"},"IALogisticaFinanceiroItemExtension":{"constructor":"IALogisticaFinanceiroItemExtension","name":"IALogisticaFinanceiro","displayName":"Financeiro Logístico","group":"IALogisticaGroup","visibility":"registered","status":"serializable-contract"},"IALogisticaFrotaItemExtension":{"constructor":"IALogisticaFrotaItemExtension","name":"IALogisticaFrota","displayName":"Gestão de Frota","group":"IALogisticaGroup","visibility":"registered","status":"serializable-contract"},"IALogisticaOcorrenciasItemExtension":{"constructor":"IALogisticaOcorrenciasItemExtension","name":"IALogisticaOcorrencias","displayName":"Ocorrências & Avarias","group":"IALogisticaGroup","visibility":"registered","status":"serializable-contract"},"IALogisticaRastreioItemExtension":{"constructor":"IALogisticaRastreioItemExtension","name":"IALogisticaRastreio","displayName":"Rastreio & Status","group":"IALogisticaGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoCadastroItemExtension":{"constructor":"IAPatrimonioPublicoCadastroItemExtension","name":"IAPatrimonioPublicoCadastro","displayName":"Cadastro de Imóveis","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoDepreciacaoItemExtension":{"constructor":"IAPatrimonioPublicoDepreciacaoItemExtension","name":"IAPatrimonioPublicoDepreciacao","displayName":"Depreciação e Valor Patrimonial","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoFornecedoresItemExtension":{"constructor":"IAPatrimonioPublicoFornecedoresItemExtension","name":"IAPatrimonioPublicoFornecedores","displayName":"Gestão de Fornecedores","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoMapaItemExtension":{"constructor":"IAPatrimonioPublicoMapaItemExtension","name":"IAPatrimonioPublicoMapa","displayName":"Mapa Patrimonial","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoMateriaisItemExtension":{"constructor":"IAPatrimonioPublicoMateriaisItemExtension","name":"IAPatrimonioPublicoMateriais","displayName":"Materiais e Serviços","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoObrasItemExtension":{"constructor":"IAPatrimonioPublicoObrasItemExtension","name":"IAPatrimonioPublicoObras","displayName":"Obras e Engenharia","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoObrigacoesItemExtension":{"constructor":"IAPatrimonioPublicoObrigacoesItemExtension","name":"IAPatrimonioPublicoObrigacoes","displayName":"Controle de Obrigações","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPatrimonioPublicoRelatoriosGerenciaisItemExtension":{"constructor":"IAPatrimonioPublicoRelatoriosGerenciaisItemExtension","name":"IAPatrimonioPublicoRelatoriosGerenciais","displayName":"Relatórios Gerenciais","group":"IAPatrimonioPublicoGroup","visibility":"registered","status":"serializable-contract"},"IAPostosCombustiveisItemExtension":{"constructor":"IAPostosCombustiveisItemExtension","name":"IAPostosCombustiveis","displayName":"Combustíveis","group":"IAPostosGroup","visibility":"registered","status":"serializable-contract"},"IAPostosConvenienciaItemExtension":{"constructor":"IAPostosConvenienciaItemExtension","name":"IAPostosConveniencia","displayName":"Loja de Conveniência","group":"IAPostosGroup","visibility":"registered","status":"serializable-contract"},"IAPostosFidelizacaoItemExtension":{"constructor":"IAPostosFidelizacaoItemExtension","name":"IAPostosFidelizacao","displayName":"Fidelização","group":"IAPostosGroup","visibility":"registered","status":"serializable-contract"},"IAPostosFinanceiroItemExtension":{"constructor":"IAPostosFinanceiroItemExtension","name":"IAPostosFinanceiro","displayName":"Financeiro — Posto","group":"IAPostosGroup","visibility":"registered","status":"serializable-contract"},"IAPostosOperacionalItemExtension":{"constructor":"IAPostosOperacionalItemExtension","name":"IAPostosOperacional","displayName":"Operacional — Fluxo","group":"IAPostosGroup","visibility":"registered","status":"serializable-contract"},"IAPresentationItemExtension":{"constructor":"IAPresentationItemExtension","name":"IAPresentationItem","displayName":"Gerar Apresentação","group":"customItemGroup","visibility":"registered","status":"manual-configuration"},"IARestaurantesCardapioItemExtension":{"constructor":"IARestaurantesCardapioItemExtension","name":"RestaurantesCardapio","displayName":"Cardápio & Mix de Produtos","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IARestaurantesCMVItemExtension":{"constructor":"IARestaurantesCMVItemExtension","name":"RestaurantesCMV","displayName":"CMV — Custo da Mercadoria Vendida","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IARestaurantesDeliveryItemExtension":{"constructor":"IARestaurantesDeliveryItemExtension","name":"RestaurantesDelivery","displayName":"Delivery & Plataformas","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IARestaurantesOperacionalItemExtension":{"constructor":"IARestaurantesOperacionalItemExtension","name":"RestaurantesOperacional","displayName":"Operacional & Giro de Mesas","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IARestaurantesSatisfacaoItemExtension":{"constructor":"IARestaurantesSatisfacaoItemExtension","name":"RestaurantesSatisfacao","displayName":"Satisfação & NPS","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IARestaurantesVendasItemExtension":{"constructor":"IARestaurantesVendasItemExtension","name":"RestaurantesVendas","displayName":"Vendas & Receita","group":"IARestaurantesGroup","visibility":"registered","status":"serializable-contract"},"IASeguradorasCarteiraItemExtension":{"constructor":"IASeguradorasCarteiraItemExtension","name":"IASeguradorasCarteira","displayName":"Carteira de Apólices","group":"IASeguradorasGroup","visibility":"registered","status":"serializable-contract"},"IASeguradorasRenovacaoItemExtension":{"constructor":"IASeguradorasRenovacaoItemExtension","name":"IASeguradorasRenovacao","displayName":"Renovação e Retenção","group":"IASeguradorasGroup","visibility":"registered","status":"serializable-contract"},"IASeguradorasResultadoItemExtension":{"constructor":"IASeguradorasResultadoItemExtension","name":"IASeguradorasResultado","displayName":"Resultado Técnico","group":"IASeguradorasGroup","visibility":"registered","status":"serializable-contract"},"IASeguradorasSinistrosItemExtension":{"constructor":"IASeguradorasSinistrosItemExtension","name":"IASeguradorasSinistros","displayName":"Sinistros e Frequência","group":"IASeguradorasGroup","visibility":"registered","status":"serializable-contract"},"AfinidadeTemporalExtension":{"constructor":"AfinidadeTemporalExtension","name":"AfinidadeTemporal","displayName":"Afinidade Temporal de Produtos","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"IAAgroMetasItemExtension":{"constructor":"IAAgroMetasItemExtension","name":"IAAgroMetas","displayName":"Metas x Realizado Agro","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"IAAgroMoagemItemExtension":{"constructor":"IAAgroMoagemItemExtension","name":"IAAgroMoagem","displayName":"Boletim de Moagem","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"IAAgroParadasItemExtension":{"constructor":"IAAgroParadasItemExtension","name":"IAAgroParadas","displayName":"Paradas Industriais","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"IAAgroPlantioItemExtension":{"constructor":"IAAgroPlantioItemExtension","name":"IAAgroPlantio","displayName":"Acompanhamento de Plantio","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"IAAgroQueimadaItemExtension":{"constructor":"IAAgroQueimadaItemExtension","name":"IAAgroQueimada","displayName":"Áreas Queimadas","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"IAAgroVinhacaItemExtension":{"constructor":"IAAgroVinhacaItemExtension","name":"IAAgroVinhaca","displayName":"Vinhaça Operacional","group":"IAAgroIndustrialGroup","visibility":"registered","status":"serializable-contract"},"AnaliseEstoqueExtension":{"constructor":"AnaliseEstoqueExtension","name":"AnaliseEstoque","displayName":"Análise de Estoque","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"AnaliseFinanceiraExtension":{"constructor":"AnaliseFinanceiraExtension","name":"AnaliseFinanceira","displayName":"Análise Financeira","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"AssistenciaTecnicaEvolucaoItemExtension":{"constructor":"AssistenciaTecnicaEvolucaoItemExtension","name":"AssistenciaTecnicaEvolucao","displayName":"Evolução Mensal de OS/CH","group":"IAAssistenciaTecnicaGroup","visibility":"registered","status":"serializable-contract"},"AssistenciaTecnicaStatusItemExtension":{"constructor":"AssistenciaTecnicaStatusItemExtension","name":"AssistenciaTecnicaStatus","displayName":"OS/CH por Status","group":"IAAssistenciaTecnicaGroup","visibility":"registered","status":"serializable-contract"},"AssistenciaTecnicaTecnicoItemExtension":{"constructor":"AssistenciaTecnicaTecnicoItemExtension","name":"AssistenciaTecnicaTecnico","displayName":"OS/CH por Técnico","group":"IAAssistenciaTecnicaGroup","visibility":"registered","status":"serializable-contract"},"ClientesSemVendasItemExtension":{"constructor":"ClientesSemVendasItemExtension","name":"ClientesSemVendas","displayName":"Clientes sem Vendas","group":"IARepresentantesGroup","visibility":"registered","status":"serializable-contract"},"ComissaoAcumuladaItemExtension":{"constructor":"ComissaoAcumuladaItemExtension","name":"ComissaoAcumulada","displayName":"Comissão Acumulada","group":"IARepresentantesGroup","visibility":"registered","status":"serializable-contract"},"KPIAgendaVencimentosItemExtension":{"constructor":"KPIAgendaVencimentosItemExtension","name":"KPIAgendaVencimentos","displayName":"Agenda de Vencimentos","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPIBenchmarkSegmentacaoItemExtension":{"constructor":"KPIBenchmarkSegmentacaoItemExtension","name":"KPIBenchmarkSegmentacao","displayName":"Benchmark & Segmentação","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPICarteiraFinanceiroItemExtension":{"constructor":"KPICarteiraFinanceiroItemExtension","name":"KPICarteiraFinanceiro","displayName":"Carteira Financeiro","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPIComercialCrescimentoItemExtension":{"constructor":"KPIComercialCrescimentoItemExtension","name":"KPIComercialCrescimento","displayName":"Comercial & Crescimento","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPIExecutivoConsolidadoItemExtension":{"constructor":"KPIExecutivoConsolidadoItemExtension","name":"KPIExecutivoConsolidado","displayName":"Executivo Consolidado","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPIProdutividadeEquipeItemExtension":{"constructor":"KPIProdutividadeEquipeItemExtension","name":"KPIProdutividadeEquipe","displayName":"Produtividade da Equipe","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"KPIQualidadeSLAItemExtension":{"constructor":"KPIQualidadeSLAItemExtension","name":"KPIQualidadeSLA","displayName":"Qualidade & SLA","group":"IAContabilGroup","visibility":"registered","status":"serializable-contract"},"CorrelacaoExtension":{"constructor":"CorrelacaoExtension","name":"Correlacao","displayName":"Correlação de Pearson","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesEconomiaItemExtension":{"constructor":"IACotacoesEconomiaItemExtension","name":"IACotacoesEconomia","displayName":"Mapa de Economia","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesFornecedoresItemExtension":{"constructor":"IACotacoesFornecedoresItemExtension","name":"IACotacoesFornecedores","displayName":"Comparativo de Fornecedores","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesHistoricoItemExtension":{"constructor":"IACotacoesHistoricoItemExtension","name":"IACotacoesHistorico","displayName":"Histórico de Preços","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesMenorPrecoItemExtension":{"constructor":"IACotacoesMenorPrecoItemExtension","name":"IACotacoesMenorPreco","displayName":"Menor Preço por Item","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesResumoItemExtension":{"constructor":"IACotacoesResumoItemExtension","name":"IACotacoesResumo","displayName":"Resumo de Cotações","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesStatusItemExtension":{"constructor":"IACotacoesStatusItemExtension","name":"IACotacoesStatus","displayName":"Status das Cotações","group":"IACotacoesOrcamentosGroup","visibility":"registered","status":"serializable-contract"},"IACotacoesVendasItemExtension":{"constructor":"IACotacoesVendasItemExtension","name":"IACotacoesVendas","displayName":"Radar de Cotações","group":"IAComercialGroup","visibility":"registered","status":"serializable-contract"},"IACreditoCarteiraItemExtension":{"constructor":"IACreditoCarteiraItemExtension","name":"IACreditoCarteira","displayName":"Monitoramento de Carteira","group":"IACreditoGroup","visibility":"registered","status":"serializable-contract"},"IACreditoModeloItemExtension":{"constructor":"IACreditoModeloItemExtension","name":"IACreditoModelo","displayName":"Performance do Modelo","group":"IACreditoGroup","visibility":"registered","status":"serializable-contract"},"IACreditoPropostasItemExtension":{"constructor":"IACreditoPropostasItemExtension","name":"IACreditoPropostas","displayName":"Painel de Propostas","group":"IACreditoGroup","visibility":"registered","status":"serializable-contract"},"IACreditoScoreItemExtension":{"constructor":"IACreditoScoreItemExtension","name":"IACreditoScore","displayName":"Score e Decisão","group":"IACreditoGroup","visibility":"registered","status":"serializable-contract"},"CurvaAbcItemExtension":{"constructor":"CurvaAbcItemExtension","name":"ItensIACurvaAbc","displayName":"Curva ABC","group":"IAGroup","visibility":"registered","status":"serializable-contract"},"DREContabilItemExtension":{"constructor":"DREContabilItemExtension","name":"DREContabil","displayName":"DRE Contábil","group":"IADREContabilGroup","visibility":"registered","status":"existing-contract"},"DREVendasItemExtension":{"constructor":"DREVendasItemExtension","name":"DREVendas","displayName":"DRE Gerencial","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"CapitalGiroItemExtension":{"constructor":"CapitalGiroItemExtension","name":"CapitalGiro","displayName":"Capital de Giro","group":"IAFinanceiroGroup","visibility":"registered","status":"serializable-contract"},"EndividamentoItemExtension":{"constructor":"EndividamentoItemExtension","name":"Endividamento","displayName":"Endividamento & Alavancagem","group":"IAFinanceiroGroup","visibility":"registered","status":"serializable-contract"},"FluxoCaixaItemExtension":{"constructor":"FluxoCaixaItemExtension","name":"FluxoCaixa","displayName":"Fluxo de Caixa","group":"IAFinanceiroGroup","visibility":"registered","status":"serializable-contract"},"OrcadoRealizadoItemExtension":{"constructor":"OrcadoRealizadoItemExtension","name":"OrcadoRealizado","displayName":"Orçado vs Realizado","group":"IAFinanceiroGroup","visibility":"registered","status":"serializable-contract"},"CentroCirurgicoItemExtension":{"constructor":"CentroCirurgicoItemExtension","name":"CentroCirurgico","displayName":"Centro Cirúrgico","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"FarmaciaEstoqueItemExtension":{"constructor":"FarmaciaEstoqueItemExtension","name":"FarmaciaEstoque","displayName":"Farmácia & Estoque","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"FaturamentoTISSItemExtension":{"constructor":"FaturamentoTISSItemExtension","name":"FaturamentoTISS","displayName":"Faturamento & TISS","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"GestaoLeitosItemExtension":{"constructor":"GestaoLeitosItemExtension","name":"GestaoLeitos","displayName":"Gestão de Leitos","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"IndicadoresAssistenciaisItemExtension":{"constructor":"IndicadoresAssistenciaisItemExtension","name":"IndicadoresAssistenciais","displayName":"Indicadores Assistenciais","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"IRASItemExtension":{"constructor":"IRASItemExtension","name":"IRAS","displayName":"Infecção Hospitalar (IRAS)","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"ProntoSocorroItemExtension":{"constructor":"ProntoSocorroItemExtension","name":"ProntoSocorro","displayName":"Pronto-Socorro & Fluxo","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"SatisfacaoPacienteItemExtension":{"constructor":"SatisfacaoPacienteItemExtension","name":"SatisfacaoPaciente","displayName":"Satisfação do Paciente","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"UTIIndicadoresItemExtension":{"constructor":"UTIIndicadoresItemExtension","name":"UTIIndicadores","displayName":"UTI & Indicadores Críticos","group":"IAHospitalarGroup","visibility":"registered","status":"serializable-contract"},"HtmlTemplateItemExtension":{"constructor":"HtmlTemplateItemExtension","name":"HtmlTemplate","displayName":"Template HTML","group":"customItemGroup","visibility":"registered","status":"existing-contract"},"InadimplenciaRepresentanteItemExtension":{"constructor":"InadimplenciaRepresentanteItemExtension","name":"InadimplenciaRepresentante","displayName":"Inadimplência do Representante","group":"IARepresentantesGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoComplianceItemExtension":{"constructor":"IAJuridicoComplianceItemExtension","name":"IAJuridicoCompliance","displayName":"Compliance & Riscos","group":"IAJuridicoGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoContratosItemExtension":{"constructor":"IAJuridicoContratosItemExtension","name":"IAJuridicoContratos","displayName":"Dashboard de Contratos","group":"IAContratosGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoHonorariosItemExtension":{"constructor":"IAJuridicoHonorariosItemExtension","name":"IAJuridicoHonorarios","displayName":"Honorários & Financeiro","group":"IAJuridicoGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoPrazosItemExtension":{"constructor":"IAJuridicoPrazosItemExtension","name":"IAJuridicoPrazos","displayName":"Prazos & Agenda","group":"IAJuridicoGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoProcessosItemExtension":{"constructor":"IAJuridicoProcessosItemExtension","name":"IAJuridicoProcessos","displayName":"Processos & Litígios","group":"IAJuridicoGroup","visibility":"registered","status":"serializable-contract"},"IAJuridicoProdutividadeItemExtension":{"constructor":"IAJuridicoProdutividadeItemExtension","name":"IAJuridicoProdutividade","displayName":"Produtividade da Equipe","group":"IAJuridicoGroup","visibility":"registered","status":"serializable-contract"},"KPIMetasRepresentanteItemExtension":{"constructor":"KPIMetasRepresentanteItemExtension","name":"KPIMetasRepresentante","displayName":"KPI Metas do Representante","group":"IARepresentantesGroup","visibility":"registered","status":"serializable-contract"},"MonitorCRMItemExtension":{"constructor":"MonitorCRMItemExtension","name":"MonitorCRM","displayName":"Monitor CRM","group":"IAComercialGroup","visibility":"registered","status":"serializable-contract"},"ExecucaoOrcamentariaItemExtension":{"constructor":"ExecucaoOrcamentariaItemExtension","name":"ExecucaoOrcamentaria","displayName":"Execução Orçamentária Municipal","group":"IAMunicipalGroup","visibility":"registered","status":"serializable-contract"},"ObrasContratosItemExtension":{"constructor":"ObrasContratosItemExtension","name":"ObrasContratos","displayName":"Obras e Contratos","group":"IAMunicipalGroup","visibility":"registered","status":"serializable-contract"},"ReceitasMunicipaisItemExtension":{"constructor":"ReceitasMunicipaisItemExtension","name":"ReceitasMunicipais","displayName":"Receitas Municipais","group":"IAMunicipalGroup","visibility":"registered","status":"serializable-contract"},"ServicosCidadaoItemExtension":{"constructor":"ServicosCidadaoItemExtension","name":"ServicosCidadao","displayName":"Serviços ao Cidadão","group":"IAMunicipalGroup","visibility":"registered","status":"serializable-contract"},"PdfAiViewerItemExtension":{"constructor":"PdfAiViewerItemExtension","name":"PdfAiViewer","displayName":"Central Contábil","group":"customItemGroup","visibility":"hidden-by-runtime","status":"manual-configuration"},"IAProjetosCronogramaItemExtension":{"constructor":"IAProjetosCronogramaItemExtension","name":"IAProjetosCronograma","displayName":"Cronograma & Entregas","group":"IAProjetosGroup","visibility":"registered","status":"serializable-contract"},"IAProjetosPortfolioItemExtension":{"constructor":"IAProjetosPortfolioItemExtension","name":"IAProjetosPortfolio","displayName":"Portfólio de Projetos","group":"IAProjetosGroup","visibility":"registered","status":"serializable-contract"},"IAProjetosRecursosItemExtension":{"constructor":"IAProjetosRecursosItemExtension","name":"IAProjetosRecursos","displayName":"Recursos & Alocação","group":"IAProjetosGroup","visibility":"registered","status":"serializable-contract"},"IAProjetosSquadsItemExtension":{"constructor":"IAProjetosSquadsItemExtension","name":"IAProjetosSquads","displayName":"Squads & Desenvolvimento","group":"IAProjetosGroup","visibility":"registered","status":"serializable-contract"},"IAProjetosTimesheetItemExtension":{"constructor":"IAProjetosTimesheetItemExtension","name":"IAProjetosTimesheet","displayName":"Timesheet & Horas","group":"IAProjetosGroup","visibility":"registered","status":"serializable-contract"},"RelatorioComissaoItemExtension":{"constructor":"RelatorioComissaoItemExtension","name":"RelatorioComissao","displayName":"Relatório de Comissão","group":"IARepresentantesGroup","visibility":"registered","status":"serializable-contract"},"IARHClimaItemExtension":{"constructor":"IARHClimaItemExtension","name":"IARHClima","displayName":"Clima & Engajamento","group":"IARHGroup","visibility":"registered","status":"serializable-contract"},"IARHDesempenhoItemExtension":{"constructor":"IARHDesempenhoItemExtension","name":"IARHDesempenho","displayName":"Desempenho & Avaliação","group":"IARHGroup","visibility":"registered","status":"serializable-contract"},"IARHEscalasItemExtension":{"constructor":"IARHEscalasItemExtension","name":"IARHEscalas","displayName":"Escalas & Cobertura","group":"IARHGroup","visibility":"registered","status":"serializable-contract"},"IARHFolhaItemExtension":{"constructor":"IARHFolhaItemExtension","name":"IARHFolha","displayName":"Folha & Custos com Pessoas","group":"IARHGroup","visibility":"registered","status":"serializable-contract"},"IARHRecrutamentoItemExtension":{"constructor":"IARHRecrutamentoItemExtension","name":"IARHRecrutamento","displayName":"Recrutamento & Seleção","group":"IARHGroup","visibility":"registered","status":"serializable-contract"},"SegmentacaoClientesExtension":{"constructor":"SegmentacaoClientesExtension","name":"SegmentacaoClientes","displayName":"Segmentação de Clientes","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosFrenteCaixaItemExtension":{"constructor":"SupermercadosFrenteCaixaItemExtension","name":"SupermercadosFrenteCaixa","displayName":"Frente de Caixa","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosPerecivelValidadeItemExtension":{"constructor":"SupermercadosPerecivelValidadeItemExtension","name":"SupermercadosPerecivelValidade","displayName":"Perecíveis & Validade","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosFidelidadeItemExtension":{"constructor":"SupermercadosFidelidadeItemExtension","name":"SupermercadosProgramaFidelidade","displayName":"Programa de Fidelidade","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosPromotoresMixItemExtension":{"constructor":"SupermercadosPromotoresMixItemExtension","name":"SupermercadosPromotoresMix","displayName":"Promotores & Mix","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosRecebimentoItemExtension":{"constructor":"SupermercadosRecebimentoItemExtension","name":"SupermercadosRecebimentoFornecedores","displayName":"Recebimento & Fornecedores","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"SupermercadosSecoesProdutivasItemExtension":{"constructor":"SupermercadosSecoesProdutivasItemExtension","name":"SupermercadosSecoesProduticas","displayName":"Seções Produtivas","group":"IASupermercadosGroup","visibility":"registered","status":"serializable-contract"},"TendenciaPrevisaoItemExtension":{"constructor":"TendenciaPrevisaoItemExtension","name":"TendenciaPrevisao","displayName":"Previsão de Tendência","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"UrnaConservacaoItemExtension":{"constructor":"UrnaConservacaoItemExtension","name":"UrnaConservacao","displayName":"Estado de Conservação — Urnas","group":"IAUrnaEleitoralGroup","visibility":"registered","status":"serializable-contract"},"UrnaDistribuicaoEstadoItemExtension":{"constructor":"UrnaDistribuicaoEstadoItemExtension","name":"UrnaDistribuicaoEstado","displayName":"Distribuição por Estado — Urnas","group":"IAUrnaEleitoralGroup","visibility":"registered","status":"serializable-contract"},"UrnaEleitoralItemExtension":{"constructor":"UrnaEleitoralItemExtension","name":"UrnaEleitoral","displayName":"Painel Executivo — Urnas","group":"IAUrnaEleitoralGroup","visibility":"registered","status":"serializable-contract"},"UrnaReposicaoItemExtension":{"constructor":"UrnaReposicaoItemExtension","name":"UrnaReposicao","displayName":"Logística & Reposição — Urnas","group":"IAUrnaEleitoralGroup","visibility":"registered","status":"serializable-contract"},"UrnaStatusOperacionalItemExtension":{"constructor":"UrnaStatusOperacionalItemExtension","name":"UrnaStatusOperacional","displayName":"Status Operacional — Urnas","group":"IAUrnaEleitoralGroup","visibility":"registered","status":"serializable-contract"},"IAVeiculosDREItemExtension":{"constructor":"IAVeiculosDREItemExtension","name":"IAVeiculosDRE","displayName":"DRE Automotivo","group":"IAVeiculosGroup","visibility":"registered","status":"serializable-contract"},"IAVeiculosEquipeItemExtension":{"constructor":"IAVeiculosEquipeItemExtension","name":"IAVeiculosEquipe","displayName":"Painel de Metas — Equipe","group":"IAVeiculosGroup","visibility":"registered","status":"serializable-contract"},"IAVeiculosEstoqueItemExtension":{"constructor":"IAVeiculosEstoqueItemExtension","name":"IAVeiculosEstoque","displayName":"Estoque e Precificação","group":"IAVeiculosGroup","visibility":"registered","status":"serializable-contract"},"IAVeiculosFunilItemExtension":{"constructor":"IAVeiculosFunilItemExtension","name":"IAVeiculosFunil","displayName":"Funil de Vendas e Estoque","group":"IAVeiculosGroup","visibility":"registered","status":"serializable-contract"},"IAWMSItemExtension":{"constructor":"IAWMSItemExtension","name":"WMS","displayName":"WMS — Gestão de Armazém","group":"IAWMSGroup","visibility":"registered","status":"serializable-contract"},"BoxplotExtension":{"constructor":"BoxplotExtension","name":"BoxPlot","displayName":"Box Plot","group":"","visibility":"registered","status":"serializable-contract"},"ChartSpiderCustomItemExtension":{"constructor":"ChartSpiderCustomItemExtension","name":"Grafico Spider","displayName":"Grafico Spider","group":"chartGroup","visibility":"registered","status":"serializable-contract"},"GaugeChartCustomItemExtension":{"constructor":"GaugeChartCustomItemExtension","name":"Grafico Gauge","displayName":"Grafico Gauge","group":"","visibility":"registered","status":"existing-contract"},"HeatMapExtension":{"constructor":"HeatMapExtension","name":"HeatMap","displayName":"Heat Map","group":"","visibility":"registered","status":"serializable-contract"},"PieChart3DCustomItemExtension":{"constructor":"PieChart3DCustomItemExtension","name":"PieChart3D","displayName":"Gráfico Pizza 3D","group":"customItemGroup","visibility":"registered","status":"serializable-contract"},"SimpleTableCustomItem":{"constructor":"SimpleTableCustomItem","name":"CustomItemSimpleTable","displayName":"Tabela Simples","group":"gridGroup","visibility":"registered","status":"serializable-contract"},"VectorMapItemExtension":{"constructor":"VectorMapItemExtension","name":"MapaCalor","displayName":"Mapa de calor","group":"","visibility":"registered","status":"serializable-contract"},"WordCloudCustomItemExtension":{"constructor":"WordCloudCustomItemExtension","name":"Nuvem de palavras","displayName":"Nuvem de palavras","group":"","visibility":"registered","status":"serializable-contract"},"ParameterItemExtension":{"constructor":"ParameterItemExtension","name":"ParameterItem","displayName":"Parametros","group":"","visibility":"registered","status":"manual-configuration"},"ParameterFilteredCustomItem":{"constructor":"ParameterFilteredCustomItem","name":"ParameterFilteredItem","displayName":"Parametros (Filtrado)","group":"","visibility":"registered","status":"manual-configuration"},"FunnelD3ItemExtension":{"constructor":"FunnelD3ItemExtension","name":"FunnelD3","displayName":"Funnel D3","group":"","visibility":"registered","status":"serializable-contract"},"OnlineMapItemExtension":{"constructor":"OnlineMapItemExtension","name":"OnlineMap","displayName":"Online Map","group":"","visibility":"registered","status":"serializable-contract"},"WebPageCustomItem":{"constructor":"WebPageCustomItem","name":"WebPage","displayName":"WebPage","group":"","visibility":"registered","status":"manual-configuration"}},"distributionNote":"Inventário público resumido. Bindings e propriedades geráveis estão em catalog.json. Opções manuais completas não acompanham esta distribuição."}
+{
+"missing": [],
+"errors": [],
+"captured": {
+"DashboardAutomaticoItemExtension": {
+"constructor": "DashboardAutomaticoItemExtension",
+"name": "DashboardAutomatico",
+"displayName": "Dashboard HTML",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"KanbanItemExtension": {
+"constructor": "KanbanItemExtension",
+"name": "KanbanBoard",
+"displayName": "Quadro Kanban",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"EChartsAnimatedTextItemExtension": {
+"constructor": "EChartsAnimatedTextItemExtension",
+"name": "EChartsAnimatedText",
+"displayName": "Texto Animado",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"TabulatorGridItem": {
+"constructor": "TabulatorGridItem",
+"name": "tabulatorGridItem",
+"displayName": "Grid Tabulator",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsTreeLegendBoundItemExtension": {
+"constructor": "EChartsTreeLegendBoundItemExtension",
+"name": "EChartsTreeLegendBound",
+"displayName": "Árvore com Legenda",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"EChartsAreaSimpleItemExtension": {
+"constructor": "EChartsAreaSimpleItemExtension",
+"name": "EChartsAreaSimple",
+"displayName": "Gráfico de Área",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsBarBrushItemExtension": {
+"constructor": "EChartsBarBrushItemExtension",
+"name": "EChartsBarBrush",
+"displayName": "Barras com Brush",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsBarNegativeItemExtension": {
+"constructor": "EChartsBarNegativeItemExtension",
+"name": "EChartsBarNegative",
+"displayName": "Barras com Negativo",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsBarRaceItemExtension": {
+"constructor": "EChartsBarRaceItemExtension",
+"name": "EChartsBarRace",
+"displayName": "Corrida de Barras",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsGradientBarItemExtension": {
+"constructor": "EChartsGradientBarItemExtension",
+"name": "EChartsGradientBar",
+"displayName": "Barra com Gradiente",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsHorizontalBarItemExtension": {
+"constructor": "EChartsHorizontalBarItemExtension",
+"name": "EChartsHorizontalBar",
+"displayName": "Barra Horizontal",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsLineRaceItemExtension": {
+"constructor": "EChartsLineRaceItemExtension",
+"name": "EChartsLineRace",
+"displayName": "Corrida de Linhas",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsMapMorphItemExtension": {
+"constructor": "EChartsMapMorphItemExtension",
+"name": "EChartsMapMorph",
+"displayName": "Mapa interativo",
+"group": "mapGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"EChartsMatrixCorrelationScatterItemExtension": {
+"constructor": "EChartsMatrixCorrelationScatterItemExtension",
+"name": "EChartsMatrixCorrelationScatter",
+"displayName": "Matriz de Correlação",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"EChartsNestedPieItemExtension": {
+"constructor": "EChartsNestedPieItemExtension",
+"name": "EChartsNestedPie",
+"displayName": "Gráfico de Pizza Aninhado",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsPieLineItemExtension": {
+"constructor": "EChartsPieLineItemExtension",
+"name": "EChartsPieLine",
+"displayName": "Pizza-Linha",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsWaterfall2ItemExtension": {
+"constructor": "EChartsWaterfall2ItemExtension",
+"name": "EChartsWaterfall2",
+"displayName": "Gráfico de Cascata",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"EChartsWatermarkItemExtension": {
+"constructor": "EChartsWatermarkItemExtension",
+"name": "EChartsWatermark",
+"displayName": "Gráfico com Marca d'Água",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAChatItemExtension": {
+"constructor": "IAChatItemExtension",
+"name": "IAChatItem",
+"displayName": "Insight IA",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "manual-configuration"
+},
+"IAChipFilterItemExtension": {
+"constructor": "IAChipFilterItemExtension",
+"name": "IAChipFilter",
+"displayName": "Chip Filter",
+"group": "IAComponentsGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAEducacaoDesempenhoItemExtension": {
+"constructor": "IAEducacaoDesempenhoItemExtension",
+"name": "IAEducacaoDesempenho",
+"displayName": "Desempenho Acadêmico",
+"group": "IAEducacaoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAEducacaoFinanceiroItemExtension": {
+"constructor": "IAEducacaoFinanceiroItemExtension",
+"name": "IAEducacaoFinanceiro",
+"displayName": "Financeiro Educacional",
+"group": "IAEducacaoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAEducacaoMatriculasItemExtension": {
+"constructor": "IAEducacaoMatriculasItemExtension",
+"name": "IAEducacaoMatriculas",
+"displayName": "Matrículas & Evasão",
+"group": "IAEducacaoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAEducacaoOperacionalItemExtension": {
+"constructor": "IAEducacaoOperacionalItemExtension",
+"name": "IAEducacaoOperacional",
+"displayName": "Operacional Educacional",
+"group": "IAEducacaoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAEducacaoSatisfacaoItemExtension": {
+"constructor": "IAEducacaoSatisfacaoItemExtension",
+"name": "IAEducacaoSatisfacao",
+"displayName": "Satisfação & Avaliações",
+"group": "IAEducacaoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAGanttSimpleItemExtension": {
+"constructor": "IAGanttSimpleItemExtension",
+"name": "IAGanttSimple",
+"displayName": "IA Gantt",
+"group": "IAComponentsGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAHoteisFinanceiroItemExtension": {
+"constructor": "IAHoteisFinanceiroItemExtension",
+"name": "IAHoteisFinanceiro",
+"displayName": "Financeiro Hoteleiro",
+"group": "IAHoteisGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAHoteisOcupacaoItemExtension": {
+"constructor": "IAHoteisOcupacaoItemExtension",
+"name": "IAHoteisOcupacao",
+"displayName": "Ocupação Hoteleira",
+"group": "IAHoteisGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAHoteisOperacionalItemExtension": {
+"constructor": "IAHoteisOperacionalItemExtension",
+"name": "IAHoteisOperacional",
+"displayName": "Operacional & Satisfação",
+"group": "IAHoteisGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAHoteisReceitaItemExtension": {
+"constructor": "IAHoteisReceitaItemExtension",
+"name": "IAHoteisReceita",
+"displayName": "Receita Hoteleira",
+"group": "IAHoteisGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAHoteisReservasItemExtension": {
+"constructor": "IAHoteisReservasItemExtension",
+"name": "IAHoteisReservas",
+"displayName": "Reservas & Canais",
+"group": "IAHoteisGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIncorporadorasCarteiraItemExtension": {
+"constructor": "IAIncorporadorasCarteiraItemExtension",
+"name": "IAIncorporadorasCarteira",
+"displayName": "Carteira e Inadimplência",
+"group": "IAIncorporadorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIncorporadorasObraItemExtension": {
+"constructor": "IAIncorporadorasObraItemExtension",
+"name": "IAIncorporadorasObra",
+"displayName": "Painel de Obras",
+"group": "IAIncorporadorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIncorporadorasResultadoItemExtension": {
+"constructor": "IAIncorporadorasResultadoItemExtension",
+"name": "IAIncorporadorasResultado",
+"displayName": "Resultado e VGV",
+"group": "IAIncorporadorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIncorporadorasVSOItemExtension": {
+"constructor": "IAIncorporadorasVSOItemExtension",
+"name": "IAIncorporadorasVSO",
+"displayName": "Velocidade de Vendas (VSO)",
+"group": "IAIncorporadorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIndustriaCustosItemExtension": {
+"constructor": "IAIndustriaCustosItemExtension",
+"name": "IAIndustriaCustos",
+"displayName": "Custos Industriais",
+"group": "IAIndustriaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIndustriaManutencaoItemExtension": {
+"constructor": "IAIndustriaManutencaoItemExtension",
+"name": "IAIndustriaManutencao",
+"displayName": "Manutenção & Paradas",
+"group": "IAIndustriaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIndustriaProducaoItemExtension": {
+"constructor": "IAIndustriaProducaoItemExtension",
+"name": "IAIndustriaProducao",
+"displayName": "Produção & OEE",
+"group": "IAIndustriaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAIndustriaQualidadeItemExtension": {
+"constructor": "IAIndustriaQualidadeItemExtension",
+"name": "IAIndustriaQualidade",
+"displayName": "Qualidade & Refugo",
+"group": "IAIndustriaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"BlingVendasItemExtension": {
+"constructor": "BlingVendasItemExtension",
+"name": "IABlingVendas",
+"displayName": "Visão Executiva de Vendas",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"BlingPedidosItemExtension": {
+"constructor": "BlingPedidosItemExtension",
+"name": "IABlingPedidos",
+"displayName": "Pedidos e Situações",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"BlingProdutosItemExtension": {
+"constructor": "BlingProdutosItemExtension",
+"name": "IABlingProdutos",
+"displayName": "Produtos e Curva ABC",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"BlingEstoqueItemExtension": {
+"constructor": "BlingEstoqueItemExtension",
+"name": "IABlingEstoque",
+"displayName": "Estoque e Ruptura",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"BlingClientesItemExtension": {
+"constructor": "BlingClientesItemExtension",
+"name": "IABlingClientes",
+"displayName": "Clientes e Recorrência",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"BlingFinanceiroItemExtension": {
+"constructor": "BlingFinanceiroItemExtension",
+"name": "IABlingFinanceiro",
+"displayName": "Financeiro e Margem",
+"group": "IABlingGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieExecutivoItemExtension": {
+"constructor": "OmieExecutivoItemExtension",
+"name": "IAOmieExecutivo",
+"displayName": "Visão Executiva",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieVendasItemExtension": {
+"constructor": "OmieVendasItemExtension",
+"name": "IAOmieVendas",
+"displayName": "Vendas e Faturamento",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieFinanceiroItemExtension": {
+"constructor": "OmieFinanceiroItemExtension",
+"name": "IAOmieFinanceiro",
+"displayName": "Financeiro e DRE",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieCRMItemExtension": {
+"constructor": "OmieCRMItemExtension",
+"name": "IAOmieCRM",
+"displayName": "CRM e Oportunidades",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieEstoqueItemExtension": {
+"constructor": "OmieEstoqueItemExtension",
+"name": "IAOmieEstoque",
+"displayName": "Estoque e Compras",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OmieServicosItemExtension": {
+"constructor": "OmieServicosItemExtension",
+"name": "IAOmieServicos",
+"displayName": "Serviços e Contratos",
+"group": "IAOmieGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulFluxoCaixaItemExtension": {
+"constructor": "ContaAzulFluxoCaixaItemExtension",
+"name": "IAContaAzulFluxoCaixa",
+"displayName": "Fluxo de Caixa",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulReceberItemExtension": {
+"constructor": "ContaAzulReceberItemExtension",
+"name": "IAContaAzulReceber",
+"displayName": "Contas a Receber",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulPagarItemExtension": {
+"constructor": "ContaAzulPagarItemExtension",
+"name": "IAContaAzulPagar",
+"displayName": "Contas a Pagar",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulVendasItemExtension": {
+"constructor": "ContaAzulVendasItemExtension",
+"name": "IAContaAzulVendas",
+"displayName": "Vendas e Serviços",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulClientesItemExtension": {
+"constructor": "ContaAzulClientesItemExtension",
+"name": "IAContaAzulClientes",
+"displayName": "Clientes e Receita",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"ContaAzulDREItemExtension": {
+"constructor": "ContaAzulDREItemExtension",
+"name": "IAContaAzulDRE",
+"displayName": "DRE Gerencial",
+"group": "IAContaAzulGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopVendasItemExtension": {
+"constructor": "NuvemshopVendasItemExtension",
+"name": "IANuvemshopVendas",
+"displayName": "Vendas Online",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopConversaoItemExtension": {
+"constructor": "NuvemshopConversaoItemExtension",
+"name": "IANuvemshopConversao",
+"displayName": "Conversão e Funil",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopPedidosItemExtension": {
+"constructor": "NuvemshopPedidosItemExtension",
+"name": "IANuvemshopPedidos",
+"displayName": "Pedidos e Entregas",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopProdutosItemExtension": {
+"constructor": "NuvemshopProdutosItemExtension",
+"name": "IANuvemshopProdutos",
+"displayName": "Produtos e Categorias",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopClientesItemExtension": {
+"constructor": "NuvemshopClientesItemExtension",
+"name": "IANuvemshopClientes",
+"displayName": "Clientes e Retenção",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"NuvemshopMarketingItemExtension": {
+"constructor": "NuvemshopMarketingItemExtension",
+"name": "IANuvemshopMarketing",
+"displayName": "Marketing e Canais",
+"group": "IANuvemshopGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistPedidosItemExtension": {
+"constructor": "OlistPedidosItemExtension",
+"name": "IAOlistPedidos",
+"displayName": "Pedidos Omnichannel",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistMarketplacesItemExtension": {
+"constructor": "OlistMarketplacesItemExtension",
+"name": "IAOlistMarketplaces",
+"displayName": "Marketplaces",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistProdutosItemExtension": {
+"constructor": "OlistProdutosItemExtension",
+"name": "IAOlistProdutos",
+"displayName": "Produtos e Anúncios",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistEstoqueItemExtension": {
+"constructor": "OlistEstoqueItemExtension",
+"name": "IAOlistEstoque",
+"displayName": "Estoque Multicanal",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistExpedicaoItemExtension": {
+"constructor": "OlistExpedicaoItemExtension",
+"name": "IAOlistExpedicao",
+"displayName": "Expedição e SLA",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"OlistFinanceiroItemExtension": {
+"constructor": "OlistFinanceiroItemExtension",
+"name": "IAOlistFinanceiro",
+"displayName": "Financeiro e Taxas",
+"group": "IAOlistGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"IAInventarioBensCadastroItemExtension": {
+"constructor": "IAInventarioBensCadastroItemExtension",
+"name": "IAInventarioBensCadastro",
+"displayName": "Cadastro de Bens Moveis",
+"group": "IAInventarioBensGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAInventarioBensDepreciacaoItemExtension": {
+"constructor": "IAInventarioBensDepreciacaoItemExtension",
+"name": "IAInventarioBensDepreciacao",
+"displayName": "Depreciacao de Bens Moveis",
+"group": "IAInventarioBensGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAInventarioBensMovimentacaoItemExtension": {
+"constructor": "IAInventarioBensMovimentacaoItemExtension",
+"name": "IAInventarioBensMovimentacao",
+"displayName": "Movimentacao de Bens",
+"group": "IAInventarioBensGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAInventarioBensTIItemExtension": {
+"constructor": "IAInventarioBensTIItemExtension",
+"name": "IAInventarioBensTI",
+"displayName": "Equipamentos de TI",
+"group": "IAInventarioBensGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAInventarioBensVeiculosItemExtension": {
+"constructor": "IAInventarioBensVeiculosItemExtension",
+"name": "IAInventarioBensVeiculos",
+"displayName": "Frota Publica Veiculos",
+"group": "IAInventarioBensGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"LinxMicrovixVendasItemExtension": {
+"constructor": "LinxMicrovixVendasItemExtension",
+"name": "IALinxMicrovixVendas",
+"displayName": "Visão Executiva de Vendas",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"LinxMicrovixLojasItemExtension": {
+"constructor": "LinxMicrovixLojasItemExtension",
+"name": "IALinxMicrovixLojas",
+"displayName": "Performance por Loja",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"LinxMicrovixProdutosItemExtension": {
+"constructor": "LinxMicrovixProdutosItemExtension",
+"name": "IALinxMicrovixProdutos",
+"displayName": "Produtos e Curva ABC",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"LinxMicrovixEstoqueItemExtension": {
+"constructor": "LinxMicrovixEstoqueItemExtension",
+"name": "IALinxMicrovixEstoque",
+"displayName": "Estoque e Ruptura",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"LinxMicrovixClientesItemExtension": {
+"constructor": "LinxMicrovixClientesItemExtension",
+"name": "IALinxMicrovixClientes",
+"displayName": "Clientes e Segmentação",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"LinxMicrovixMarketingItemExtension": {
+"constructor": "LinxMicrovixMarketingItemExtension",
+"name": "IALinxMicrovixMarketing",
+"displayName": "Marketing e Fidelização",
+"group": "IALinxMicrovixGroup",
+"visibility": "hidden-by-runtime",
+"status": "serializable-contract"
+},
+"IALogisticaEntregasItemExtension": {
+"constructor": "IALogisticaEntregasItemExtension",
+"name": "IALogisticaEntregas",
+"displayName": "Entregas & SLA",
+"group": "IALogisticaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IALogisticaFinanceiroItemExtension": {
+"constructor": "IALogisticaFinanceiroItemExtension",
+"name": "IALogisticaFinanceiro",
+"displayName": "Financeiro Logístico",
+"group": "IALogisticaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IALogisticaFrotaItemExtension": {
+"constructor": "IALogisticaFrotaItemExtension",
+"name": "IALogisticaFrota",
+"displayName": "Gestão de Frota",
+"group": "IALogisticaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IALogisticaOcorrenciasItemExtension": {
+"constructor": "IALogisticaOcorrenciasItemExtension",
+"name": "IALogisticaOcorrencias",
+"displayName": "Ocorrências & Avarias",
+"group": "IALogisticaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IALogisticaRastreioItemExtension": {
+"constructor": "IALogisticaRastreioItemExtension",
+"name": "IALogisticaRastreio",
+"displayName": "Rastreio & Status",
+"group": "IALogisticaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoCadastroItemExtension": {
+"constructor": "IAPatrimonioPublicoCadastroItemExtension",
+"name": "IAPatrimonioPublicoCadastro",
+"displayName": "Cadastro de Imóveis",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoDepreciacaoItemExtension": {
+"constructor": "IAPatrimonioPublicoDepreciacaoItemExtension",
+"name": "IAPatrimonioPublicoDepreciacao",
+"displayName": "Depreciação e Valor Patrimonial",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoFornecedoresItemExtension": {
+"constructor": "IAPatrimonioPublicoFornecedoresItemExtension",
+"name": "IAPatrimonioPublicoFornecedores",
+"displayName": "Gestão de Fornecedores",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoMapaItemExtension": {
+"constructor": "IAPatrimonioPublicoMapaItemExtension",
+"name": "IAPatrimonioPublicoMapa",
+"displayName": "Mapa Patrimonial",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoMateriaisItemExtension": {
+"constructor": "IAPatrimonioPublicoMateriaisItemExtension",
+"name": "IAPatrimonioPublicoMateriais",
+"displayName": "Materiais e Serviços",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoObrasItemExtension": {
+"constructor": "IAPatrimonioPublicoObrasItemExtension",
+"name": "IAPatrimonioPublicoObras",
+"displayName": "Obras e Engenharia",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoObrigacoesItemExtension": {
+"constructor": "IAPatrimonioPublicoObrigacoesItemExtension",
+"name": "IAPatrimonioPublicoObrigacoes",
+"displayName": "Controle de Obrigações",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPatrimonioPublicoRelatoriosGerenciaisItemExtension": {
+"constructor": "IAPatrimonioPublicoRelatoriosGerenciaisItemExtension",
+"name": "IAPatrimonioPublicoRelatoriosGerenciais",
+"displayName": "Relatórios Gerenciais",
+"group": "IAPatrimonioPublicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPostosCombustiveisItemExtension": {
+"constructor": "IAPostosCombustiveisItemExtension",
+"name": "IAPostosCombustiveis",
+"displayName": "Combustíveis",
+"group": "IAPostosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPostosConvenienciaItemExtension": {
+"constructor": "IAPostosConvenienciaItemExtension",
+"name": "IAPostosConveniencia",
+"displayName": "Loja de Conveniência",
+"group": "IAPostosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPostosFidelizacaoItemExtension": {
+"constructor": "IAPostosFidelizacaoItemExtension",
+"name": "IAPostosFidelizacao",
+"displayName": "Fidelização",
+"group": "IAPostosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPostosFinanceiroItemExtension": {
+"constructor": "IAPostosFinanceiroItemExtension",
+"name": "IAPostosFinanceiro",
+"displayName": "Financeiro — Posto",
+"group": "IAPostosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPostosOperacionalItemExtension": {
+"constructor": "IAPostosOperacionalItemExtension",
+"name": "IAPostosOperacional",
+"displayName": "Operacional — Fluxo",
+"group": "IAPostosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAPresentationItemExtension": {
+"constructor": "IAPresentationItemExtension",
+"name": "IAPresentationItem",
+"displayName": "Gerar Apresentação",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "manual-configuration"
+},
+"IARestaurantesCardapioItemExtension": {
+"constructor": "IARestaurantesCardapioItemExtension",
+"name": "RestaurantesCardapio",
+"displayName": "Cardápio & Mix de Produtos",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARestaurantesCMVItemExtension": {
+"constructor": "IARestaurantesCMVItemExtension",
+"name": "RestaurantesCMV",
+"displayName": "CMV — Custo da Mercadoria Vendida",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARestaurantesDeliveryItemExtension": {
+"constructor": "IARestaurantesDeliveryItemExtension",
+"name": "RestaurantesDelivery",
+"displayName": "Delivery & Plataformas",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARestaurantesOperacionalItemExtension": {
+"constructor": "IARestaurantesOperacionalItemExtension",
+"name": "RestaurantesOperacional",
+"displayName": "Operacional & Giro de Mesas",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARestaurantesSatisfacaoItemExtension": {
+"constructor": "IARestaurantesSatisfacaoItemExtension",
+"name": "RestaurantesSatisfacao",
+"displayName": "Satisfação & NPS",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARestaurantesVendasItemExtension": {
+"constructor": "IARestaurantesVendasItemExtension",
+"name": "RestaurantesVendas",
+"displayName": "Vendas & Receita",
+"group": "IARestaurantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IASeguradorasCarteiraItemExtension": {
+"constructor": "IASeguradorasCarteiraItemExtension",
+"name": "IASeguradorasCarteira",
+"displayName": "Carteira de Apólices",
+"group": "IASeguradorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IASeguradorasRenovacaoItemExtension": {
+"constructor": "IASeguradorasRenovacaoItemExtension",
+"name": "IASeguradorasRenovacao",
+"displayName": "Renovação e Retenção",
+"group": "IASeguradorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IASeguradorasResultadoItemExtension": {
+"constructor": "IASeguradorasResultadoItemExtension",
+"name": "IASeguradorasResultado",
+"displayName": "Resultado Técnico",
+"group": "IASeguradorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IASeguradorasSinistrosItemExtension": {
+"constructor": "IASeguradorasSinistrosItemExtension",
+"name": "IASeguradorasSinistros",
+"displayName": "Sinistros e Frequência",
+"group": "IASeguradorasGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AfinidadeTemporalExtension": {
+"constructor": "AfinidadeTemporalExtension",
+"name": "AfinidadeTemporal",
+"displayName": "Afinidade Temporal de Produtos",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroMetasItemExtension": {
+"constructor": "IAAgroMetasItemExtension",
+"name": "IAAgroMetas",
+"displayName": "Metas x Realizado Agro",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroMoagemItemExtension": {
+"constructor": "IAAgroMoagemItemExtension",
+"name": "IAAgroMoagem",
+"displayName": "Boletim de Moagem",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroParadasItemExtension": {
+"constructor": "IAAgroParadasItemExtension",
+"name": "IAAgroParadas",
+"displayName": "Paradas Industriais",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroPlantioItemExtension": {
+"constructor": "IAAgroPlantioItemExtension",
+"name": "IAAgroPlantio",
+"displayName": "Acompanhamento de Plantio",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroQueimadaItemExtension": {
+"constructor": "IAAgroQueimadaItemExtension",
+"name": "IAAgroQueimada",
+"displayName": "Áreas Queimadas",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAAgroVinhacaItemExtension": {
+"constructor": "IAAgroVinhacaItemExtension",
+"name": "IAAgroVinhaca",
+"displayName": "Vinhaça Operacional",
+"group": "IAAgroIndustrialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AnaliseEstoqueExtension": {
+"constructor": "AnaliseEstoqueExtension",
+"name": "AnaliseEstoque",
+"displayName": "Análise de Estoque",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AnaliseFinanceiraExtension": {
+"constructor": "AnaliseFinanceiraExtension",
+"name": "AnaliseFinanceira",
+"displayName": "Análise Financeira",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AssistenciaTecnicaEvolucaoItemExtension": {
+"constructor": "AssistenciaTecnicaEvolucaoItemExtension",
+"name": "AssistenciaTecnicaEvolucao",
+"displayName": "Evolução Mensal de OS/CH",
+"group": "IAAssistenciaTecnicaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AssistenciaTecnicaStatusItemExtension": {
+"constructor": "AssistenciaTecnicaStatusItemExtension",
+"name": "AssistenciaTecnicaStatus",
+"displayName": "OS/CH por Status",
+"group": "IAAssistenciaTecnicaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"AssistenciaTecnicaTecnicoItemExtension": {
+"constructor": "AssistenciaTecnicaTecnicoItemExtension",
+"name": "AssistenciaTecnicaTecnico",
+"displayName": "OS/CH por Técnico",
+"group": "IAAssistenciaTecnicaGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ClientesSemVendasItemExtension": {
+"constructor": "ClientesSemVendasItemExtension",
+"name": "ClientesSemVendas",
+"displayName": "Clientes sem Vendas",
+"group": "IARepresentantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ComissaoAcumuladaItemExtension": {
+"constructor": "ComissaoAcumuladaItemExtension",
+"name": "ComissaoAcumulada",
+"displayName": "Comissão Acumulada",
+"group": "IARepresentantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIAgendaVencimentosItemExtension": {
+"constructor": "KPIAgendaVencimentosItemExtension",
+"name": "KPIAgendaVencimentos",
+"displayName": "Agenda de Vencimentos",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIBenchmarkSegmentacaoItemExtension": {
+"constructor": "KPIBenchmarkSegmentacaoItemExtension",
+"name": "KPIBenchmarkSegmentacao",
+"displayName": "Benchmark & Segmentação",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPICarteiraFinanceiroItemExtension": {
+"constructor": "KPICarteiraFinanceiroItemExtension",
+"name": "KPICarteiraFinanceiro",
+"displayName": "Carteira Financeiro",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIComercialCrescimentoItemExtension": {
+"constructor": "KPIComercialCrescimentoItemExtension",
+"name": "KPIComercialCrescimento",
+"displayName": "Comercial & Crescimento",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIExecutivoConsolidadoItemExtension": {
+"constructor": "KPIExecutivoConsolidadoItemExtension",
+"name": "KPIExecutivoConsolidado",
+"displayName": "Executivo Consolidado",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIProdutividadeEquipeItemExtension": {
+"constructor": "KPIProdutividadeEquipeItemExtension",
+"name": "KPIProdutividadeEquipe",
+"displayName": "Produtividade da Equipe",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIQualidadeSLAItemExtension": {
+"constructor": "KPIQualidadeSLAItemExtension",
+"name": "KPIQualidadeSLA",
+"displayName": "Qualidade & SLA",
+"group": "IAContabilGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"CorrelacaoExtension": {
+"constructor": "CorrelacaoExtension",
+"name": "Correlacao",
+"displayName": "Correlação de Pearson",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesEconomiaItemExtension": {
+"constructor": "IACotacoesEconomiaItemExtension",
+"name": "IACotacoesEconomia",
+"displayName": "Mapa de Economia",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesFornecedoresItemExtension": {
+"constructor": "IACotacoesFornecedoresItemExtension",
+"name": "IACotacoesFornecedores",
+"displayName": "Comparativo de Fornecedores",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesHistoricoItemExtension": {
+"constructor": "IACotacoesHistoricoItemExtension",
+"name": "IACotacoesHistorico",
+"displayName": "Histórico de Preços",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesMenorPrecoItemExtension": {
+"constructor": "IACotacoesMenorPrecoItemExtension",
+"name": "IACotacoesMenorPreco",
+"displayName": "Menor Preço por Item",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesResumoItemExtension": {
+"constructor": "IACotacoesResumoItemExtension",
+"name": "IACotacoesResumo",
+"displayName": "Resumo de Cotações",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesStatusItemExtension": {
+"constructor": "IACotacoesStatusItemExtension",
+"name": "IACotacoesStatus",
+"displayName": "Status das Cotações",
+"group": "IACotacoesOrcamentosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACotacoesVendasItemExtension": {
+"constructor": "IACotacoesVendasItemExtension",
+"name": "IACotacoesVendas",
+"displayName": "Radar de Cotações",
+"group": "IAComercialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACreditoCarteiraItemExtension": {
+"constructor": "IACreditoCarteiraItemExtension",
+"name": "IACreditoCarteira",
+"displayName": "Monitoramento de Carteira",
+"group": "IACreditoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACreditoModeloItemExtension": {
+"constructor": "IACreditoModeloItemExtension",
+"name": "IACreditoModelo",
+"displayName": "Performance do Modelo",
+"group": "IACreditoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACreditoPropostasItemExtension": {
+"constructor": "IACreditoPropostasItemExtension",
+"name": "IACreditoPropostas",
+"displayName": "Painel de Propostas",
+"group": "IACreditoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IACreditoScoreItemExtension": {
+"constructor": "IACreditoScoreItemExtension",
+"name": "IACreditoScore",
+"displayName": "Score e Decisão",
+"group": "IACreditoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"CurvaAbcItemExtension": {
+"constructor": "CurvaAbcItemExtension",
+"name": "ItensIACurvaAbc",
+"displayName": "Curva ABC",
+"group": "IAGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"DREContabilItemExtension": {
+"constructor": "DREContabilItemExtension",
+"name": "DREContabil",
+"displayName": "DRE Contábil",
+"group": "IADREContabilGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"DREVendasItemExtension": {
+"constructor": "DREVendasItemExtension",
+"name": "DREVendas",
+"displayName": "DRE Gerencial",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"CapitalGiroItemExtension": {
+"constructor": "CapitalGiroItemExtension",
+"name": "CapitalGiro",
+"displayName": "Capital de Giro",
+"group": "IAFinanceiroGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"EndividamentoItemExtension": {
+"constructor": "EndividamentoItemExtension",
+"name": "Endividamento",
+"displayName": "Endividamento & Alavancagem",
+"group": "IAFinanceiroGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"FluxoCaixaItemExtension": {
+"constructor": "FluxoCaixaItemExtension",
+"name": "FluxoCaixa",
+"displayName": "Fluxo de Caixa",
+"group": "IAFinanceiroGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"OrcadoRealizadoItemExtension": {
+"constructor": "OrcadoRealizadoItemExtension",
+"name": "OrcadoRealizado",
+"displayName": "Orçado vs Realizado",
+"group": "IAFinanceiroGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"CentroCirurgicoItemExtension": {
+"constructor": "CentroCirurgicoItemExtension",
+"name": "CentroCirurgico",
+"displayName": "Centro Cirúrgico",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"FarmaciaEstoqueItemExtension": {
+"constructor": "FarmaciaEstoqueItemExtension",
+"name": "FarmaciaEstoque",
+"displayName": "Farmácia & Estoque",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"FaturamentoTISSItemExtension": {
+"constructor": "FaturamentoTISSItemExtension",
+"name": "FaturamentoTISS",
+"displayName": "Faturamento & TISS",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"GestaoLeitosItemExtension": {
+"constructor": "GestaoLeitosItemExtension",
+"name": "GestaoLeitos",
+"displayName": "Gestão de Leitos",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IndicadoresAssistenciaisItemExtension": {
+"constructor": "IndicadoresAssistenciaisItemExtension",
+"name": "IndicadoresAssistenciais",
+"displayName": "Indicadores Assistenciais",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IRASItemExtension": {
+"constructor": "IRASItemExtension",
+"name": "IRAS",
+"displayName": "Infecção Hospitalar (IRAS)",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ProntoSocorroItemExtension": {
+"constructor": "ProntoSocorroItemExtension",
+"name": "ProntoSocorro",
+"displayName": "Pronto-Socorro & Fluxo",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SatisfacaoPacienteItemExtension": {
+"constructor": "SatisfacaoPacienteItemExtension",
+"name": "SatisfacaoPaciente",
+"displayName": "Satisfação do Paciente",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UTIIndicadoresItemExtension": {
+"constructor": "UTIIndicadoresItemExtension",
+"name": "UTIIndicadores",
+"displayName": "UTI & Indicadores Críticos",
+"group": "IAHospitalarGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"HtmlTemplateItemExtension": {
+"constructor": "HtmlTemplateItemExtension",
+"name": "HtmlTemplate",
+"displayName": "Template HTML",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"InadimplenciaRepresentanteItemExtension": {
+"constructor": "InadimplenciaRepresentanteItemExtension",
+"name": "InadimplenciaRepresentante",
+"displayName": "Inadimplência do Representante",
+"group": "IARepresentantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoComplianceItemExtension": {
+"constructor": "IAJuridicoComplianceItemExtension",
+"name": "IAJuridicoCompliance",
+"displayName": "Compliance & Riscos",
+"group": "IAJuridicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoContratosItemExtension": {
+"constructor": "IAJuridicoContratosItemExtension",
+"name": "IAJuridicoContratos",
+"displayName": "Dashboard de Contratos",
+"group": "IAContratosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoHonorariosItemExtension": {
+"constructor": "IAJuridicoHonorariosItemExtension",
+"name": "IAJuridicoHonorarios",
+"displayName": "Honorários & Financeiro",
+"group": "IAJuridicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoPrazosItemExtension": {
+"constructor": "IAJuridicoPrazosItemExtension",
+"name": "IAJuridicoPrazos",
+"displayName": "Prazos & Agenda",
+"group": "IAJuridicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoProcessosItemExtension": {
+"constructor": "IAJuridicoProcessosItemExtension",
+"name": "IAJuridicoProcessos",
+"displayName": "Processos & Litígios",
+"group": "IAJuridicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAJuridicoProdutividadeItemExtension": {
+"constructor": "IAJuridicoProdutividadeItemExtension",
+"name": "IAJuridicoProdutividade",
+"displayName": "Produtividade da Equipe",
+"group": "IAJuridicoGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"KPIMetasRepresentanteItemExtension": {
+"constructor": "KPIMetasRepresentanteItemExtension",
+"name": "KPIMetasRepresentante",
+"displayName": "KPI Metas do Representante",
+"group": "IARepresentantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"MonitorCRMItemExtension": {
+"constructor": "MonitorCRMItemExtension",
+"name": "MonitorCRM",
+"displayName": "Monitor CRM",
+"group": "IAComercialGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ExecucaoOrcamentariaItemExtension": {
+"constructor": "ExecucaoOrcamentariaItemExtension",
+"name": "ExecucaoOrcamentaria",
+"displayName": "Execução Orçamentária Municipal",
+"group": "IAMunicipalGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ObrasContratosItemExtension": {
+"constructor": "ObrasContratosItemExtension",
+"name": "ObrasContratos",
+"displayName": "Obras e Contratos",
+"group": "IAMunicipalGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ReceitasMunicipaisItemExtension": {
+"constructor": "ReceitasMunicipaisItemExtension",
+"name": "ReceitasMunicipais",
+"displayName": "Receitas Municipais",
+"group": "IAMunicipalGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ServicosCidadaoItemExtension": {
+"constructor": "ServicosCidadaoItemExtension",
+"name": "ServicosCidadao",
+"displayName": "Serviços ao Cidadão",
+"group": "IAMunicipalGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"PdfAiViewerItemExtension": {
+"constructor": "PdfAiViewerItemExtension",
+"name": "PdfAiViewer",
+"displayName": "Central Contábil",
+"group": "customItemGroup",
+"visibility": "hidden-by-runtime",
+"status": "manual-configuration"
+},
+"IAProjetosCronogramaItemExtension": {
+"constructor": "IAProjetosCronogramaItemExtension",
+"name": "IAProjetosCronograma",
+"displayName": "Cronograma & Entregas",
+"group": "IAProjetosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAProjetosPortfolioItemExtension": {
+"constructor": "IAProjetosPortfolioItemExtension",
+"name": "IAProjetosPortfolio",
+"displayName": "Portfólio de Projetos",
+"group": "IAProjetosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAProjetosRecursosItemExtension": {
+"constructor": "IAProjetosRecursosItemExtension",
+"name": "IAProjetosRecursos",
+"displayName": "Recursos & Alocação",
+"group": "IAProjetosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAProjetosSquadsItemExtension": {
+"constructor": "IAProjetosSquadsItemExtension",
+"name": "IAProjetosSquads",
+"displayName": "Squads & Desenvolvimento",
+"group": "IAProjetosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAProjetosTimesheetItemExtension": {
+"constructor": "IAProjetosTimesheetItemExtension",
+"name": "IAProjetosTimesheet",
+"displayName": "Timesheet & Horas",
+"group": "IAProjetosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"RelatorioComissaoItemExtension": {
+"constructor": "RelatorioComissaoItemExtension",
+"name": "RelatorioComissao",
+"displayName": "Relatório de Comissão",
+"group": "IARepresentantesGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARHClimaItemExtension": {
+"constructor": "IARHClimaItemExtension",
+"name": "IARHClima",
+"displayName": "Clima & Engajamento",
+"group": "IARHGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARHDesempenhoItemExtension": {
+"constructor": "IARHDesempenhoItemExtension",
+"name": "IARHDesempenho",
+"displayName": "Desempenho & Avaliação",
+"group": "IARHGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARHEscalasItemExtension": {
+"constructor": "IARHEscalasItemExtension",
+"name": "IARHEscalas",
+"displayName": "Escalas & Cobertura",
+"group": "IARHGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARHFolhaItemExtension": {
+"constructor": "IARHFolhaItemExtension",
+"name": "IARHFolha",
+"displayName": "Folha & Custos com Pessoas",
+"group": "IARHGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IARHRecrutamentoItemExtension": {
+"constructor": "IARHRecrutamentoItemExtension",
+"name": "IARHRecrutamento",
+"displayName": "Recrutamento & Seleção",
+"group": "IARHGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SegmentacaoClientesExtension": {
+"constructor": "SegmentacaoClientesExtension",
+"name": "SegmentacaoClientes",
+"displayName": "Segmentação de Clientes",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosFrenteCaixaItemExtension": {
+"constructor": "SupermercadosFrenteCaixaItemExtension",
+"name": "SupermercadosFrenteCaixa",
+"displayName": "Frente de Caixa",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosPerecivelValidadeItemExtension": {
+"constructor": "SupermercadosPerecivelValidadeItemExtension",
+"name": "SupermercadosPerecivelValidade",
+"displayName": "Perecíveis & Validade",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosFidelidadeItemExtension": {
+"constructor": "SupermercadosFidelidadeItemExtension",
+"name": "SupermercadosProgramaFidelidade",
+"displayName": "Programa de Fidelidade",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosPromotoresMixItemExtension": {
+"constructor": "SupermercadosPromotoresMixItemExtension",
+"name": "SupermercadosPromotoresMix",
+"displayName": "Promotores & Mix",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosRecebimentoItemExtension": {
+"constructor": "SupermercadosRecebimentoItemExtension",
+"name": "SupermercadosRecebimentoFornecedores",
+"displayName": "Recebimento & Fornecedores",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SupermercadosSecoesProdutivasItemExtension": {
+"constructor": "SupermercadosSecoesProdutivasItemExtension",
+"name": "SupermercadosSecoesProduticas",
+"displayName": "Seções Produtivas",
+"group": "IASupermercadosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"TendenciaPrevisaoItemExtension": {
+"constructor": "TendenciaPrevisaoItemExtension",
+"name": "TendenciaPrevisao",
+"displayName": "Previsão de Tendência",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UrnaConservacaoItemExtension": {
+"constructor": "UrnaConservacaoItemExtension",
+"name": "UrnaConservacao",
+"displayName": "Estado de Conservação — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UrnaDistribuicaoEstadoItemExtension": {
+"constructor": "UrnaDistribuicaoEstadoItemExtension",
+"name": "UrnaDistribuicaoEstado",
+"displayName": "Distribuição por Estado — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UrnaEleitoralItemExtension": {
+"constructor": "UrnaEleitoralItemExtension",
+"name": "UrnaEleitoral",
+"displayName": "Painel Executivo — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UrnaReposicaoItemExtension": {
+"constructor": "UrnaReposicaoItemExtension",
+"name": "UrnaReposicao",
+"displayName": "Logística & Reposição — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"UrnaStatusOperacionalItemExtension": {
+"constructor": "UrnaStatusOperacionalItemExtension",
+"name": "UrnaStatusOperacional",
+"displayName": "Status Operacional — Urnas",
+"group": "IAUrnaEleitoralGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAVeiculosDREItemExtension": {
+"constructor": "IAVeiculosDREItemExtension",
+"name": "IAVeiculosDRE",
+"displayName": "DRE Automotivo",
+"group": "IAVeiculosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAVeiculosEquipeItemExtension": {
+"constructor": "IAVeiculosEquipeItemExtension",
+"name": "IAVeiculosEquipe",
+"displayName": "Painel de Metas — Equipe",
+"group": "IAVeiculosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAVeiculosEstoqueItemExtension": {
+"constructor": "IAVeiculosEstoqueItemExtension",
+"name": "IAVeiculosEstoque",
+"displayName": "Estoque e Precificação",
+"group": "IAVeiculosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAVeiculosFunilItemExtension": {
+"constructor": "IAVeiculosFunilItemExtension",
+"name": "IAVeiculosFunil",
+"displayName": "Funil de Vendas e Estoque",
+"group": "IAVeiculosGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"IAWMSItemExtension": {
+"constructor": "IAWMSItemExtension",
+"name": "WMS",
+"displayName": "WMS — Gestão de Armazém",
+"group": "IAWMSGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"BoxplotExtension": {
+"constructor": "BoxplotExtension",
+"name": "BoxPlot",
+"displayName": "Box Plot",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ChartSpiderCustomItemExtension": {
+"constructor": "ChartSpiderCustomItemExtension",
+"name": "Grafico Spider",
+"displayName": "Grafico Spider",
+"group": "chartGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"GaugeChartCustomItemExtension": {
+"constructor": "GaugeChartCustomItemExtension",
+"name": "Grafico Gauge",
+"displayName": "Grafico Gauge",
+"group": "",
+"visibility": "registered",
+"status": "existing-contract"
+},
+"HeatMapExtension": {
+"constructor": "HeatMapExtension",
+"name": "HeatMap",
+"displayName": "Heat Map",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"PieChart3DCustomItemExtension": {
+"constructor": "PieChart3DCustomItemExtension",
+"name": "PieChart3D",
+"displayName": "Gráfico Pizza 3D",
+"group": "customItemGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"SimpleTableCustomItem": {
+"constructor": "SimpleTableCustomItem",
+"name": "CustomItemSimpleTable",
+"displayName": "Tabela Simples",
+"group": "gridGroup",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"VectorMapItemExtension": {
+"constructor": "VectorMapItemExtension",
+"name": "MapaCalor",
+"displayName": "Mapa de calor",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"WordCloudCustomItemExtension": {
+"constructor": "WordCloudCustomItemExtension",
+"name": "Nuvem de palavras",
+"displayName": "Nuvem de palavras",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"ParameterItemExtension": {
+"constructor": "ParameterItemExtension",
+"name": "ParameterItem",
+"displayName": "Parametros",
+"group": "",
+"visibility": "registered",
+"status": "manual-configuration"
+},
+"ParameterFilteredCustomItem": {
+"constructor": "ParameterFilteredCustomItem",
+"name": "ParameterFilteredItem",
+"displayName": "Parametros (Filtrado)",
+"group": "",
+"visibility": "registered",
+"status": "manual-configuration"
+},
+"FunnelD3ItemExtension": {
+"constructor": "FunnelD3ItemExtension",
+"name": "FunnelD3",
+"displayName": "Funnel D3",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"OnlineMapItemExtension": {
+"constructor": "OnlineMapItemExtension",
+"name": "OnlineMap",
+"displayName": "Online Map",
+"group": "",
+"visibility": "registered",
+"status": "serializable-contract"
+},
+"WebPageCustomItem": {
+"constructor": "WebPageCustomItem",
+"name": "WebPage",
+"displayName": "WebPage",
+"group": "",
+"visibility": "registered",
+"status": "manual-configuration"
+}
+},
+"distributionNote": "Inventário público resumido. Bindings e propriedades geráveis estão em catalog.json. Opções manuais completas não acompanham esta distribuição."
+}

@@ -1,0 +1,717 @@
+{
+"IAVeiculosEquipe": {
+"xml": "CustomItem",
+"displayName": "Painel de Metas — Equipe",
+"group": "IAVeiculosGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Vendedor": {
+"type": "Dimension",
+"array": false,
+"label": "Vendedor"
+},
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Novo/Seminovo)"
+},
+"Segmento": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento"
+},
+"QtdVendas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Vendas"
+},
+"MetaVendas": {
+"type": "Measure",
+"array": false,
+"label": "Meta de Vendas"
+},
+"ValorVenda": {
+"type": "Measure",
+"array": false,
+"label": "Valor Total Vendas"
+},
+"QtdLeads": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Leads"
+},
+"QtdFI": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contratos F&I"
+},
+"ValorFI": {
+"type": "Measure",
+"array": false,
+"label": "Valor F&I (R$)"
+},
+"MetaFIPct": {
+"type": "Measure",
+"array": false,
+"label": "Meta Penetração F&I (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaUnidades": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 12
+},
+"MetaTicketMedio": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 85000
+},
+"MetaConversaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"MetaFIPenetracao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"AlertaAbaixoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"ShowRanking": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowMeta": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFI": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowConversao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAVeiculosEstoque": {
+"xml": "CustomItem",
+"displayName": "Estoque e Precificação",
+"group": "IAVeiculosGroup",
+"bindings": {
+"Modelo": {
+"type": "Dimension",
+"array": false,
+"label": "Modelo/Versão"
+},
+"Segmento": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento"
+},
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Novo/Seminovo)"
+},
+"AnoModelo": {
+"type": "Dimension",
+"array": false,
+"label": "Ano do Modelo"
+},
+"QtdEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. em Estoque"
+},
+"ValorEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Valor Estoque (R$)"
+},
+"PrecoVenda": {
+"type": "Measure",
+"array": false,
+"label": "Preço de Venda (R$)"
+},
+"PrecoFIPE": {
+"type": "Measure",
+"array": false,
+"label": "Preço FIPE Ref. (R$)"
+},
+"DiasEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Dias em Estoque"
+},
+"CustoDiario": {
+"type": "Measure",
+"array": false,
+"label": "Custo Diário Estoque"
+},
+"DepreciacaoPct": {
+"type": "Measure",
+"array": false,
+"label": "Depreciação Mensal (%)"
+}
+},
+"required": [],
+"properties": {
+"AlertaDiasEncalhado": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 45
+},
+"AlertaRupturaUnid": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 3
+},
+"AlertaAcimaFIPEPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"SugestaoReducaoPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 8
+},
+"ShowTabela": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFIPE": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGiro": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAVeiculosFunil": {
+"xml": "CustomItem",
+"displayName": "Funil de Vendas e Estoque",
+"group": "IAVeiculosGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Modelo": {
+"type": "Dimension",
+"array": false,
+"label": "Modelo/Versão"
+},
+"Segmento": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento"
+},
+"TipoVeiculo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Novo/Seminovo)"
+},
+"EtapaFunil": {
+"type": "Dimension",
+"array": false,
+"label": "Etapa do Funil"
+},
+"QtdLeads": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Leads"
+},
+"QtdContatos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contatos"
+},
+"QtdVisitas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Visitas"
+},
+"QtdPropostas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Propostas"
+},
+"QtdVendas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Vendas"
+},
+"ValorVenda": {
+"type": "Measure",
+"array": false,
+"label": "Valor Vendas (R$)"
+},
+"QtdEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Estoque"
+},
+"ValorEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Valor Estoque (R$)"
+},
+"DiasEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Dias em Estoque"
+},
+"MetaConversao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Conversão % (bind)"
+},
+"MetaDiasEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Meta Dias Estoque (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaConversaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"MetaDiasEstoqueDefault": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"AlertaDiasEncalhado": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 45
+},
+"AlertaDiasRuptura": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"ShowFunil": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGiro": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowMix": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"WMS": {
+"xml": "CustomItem",
+"displayName": "WMS — Gestão de Armazém",
+"group": "IAWMSGroup",
+"bindings": {
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"EstoqueAtual": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Atual (qtd)"
+},
+"Localizacao": {
+"type": "Dimension",
+"array": false,
+"label": "Localização (opcl)"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria (opcl)"
+},
+"EstoqueMinimo": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Mínimo (opcl)"
+},
+"EstoqueMaximo": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Máximo (opcl)"
+},
+"ValorEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Valor do Estoque R$ (opcl)"
+},
+"Entradas": {
+"type": "Measure",
+"array": false,
+"label": "Entradas no período (opcl)"
+},
+"Saidas": {
+"type": "Measure",
+"array": false,
+"label": "Saídas no período (opcl)"
+},
+"Recebimentos": {
+"type": "Measure",
+"array": false,
+"label": "Recebimentos (NFs) (opcl)"
+},
+"ItensConferidos": {
+"type": "Measure",
+"array": false,
+"label": "Itens Conferidos (opcl)"
+},
+"ItensDivergentes": {
+"type": "Measure",
+"array": false,
+"label": "Itens Divergentes (opcl)"
+},
+"PedidosSeparacao": {
+"type": "Measure",
+"array": false,
+"label": "Pedidos p/ Separação (opcl)"
+},
+"PedidosExpedidos": {
+"type": "Measure",
+"array": false,
+"label": "Pedidos Expedidos (opcl)"
+},
+"OcupacaoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Posições Totais (opcl)"
+},
+"OcupacaoUsada": {
+"type": "Measure",
+"array": false,
+"label": "Posições Ocupadas (opcl)"
+},
+"DiasEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Dias de Estoque/Giro (opcl)"
+},
+"DataValidade": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Validade FEFO (opcl)"
+},
+"Operador": {
+"type": "Dimension",
+"array": false,
+"label": "Operador (opcl)"
+},
+"ProdutividadeOp": {
+"type": "Measure",
+"array": false,
+"label": "Produtividade itens/h (opcl)"
+},
+"Divergencias": {
+"type": "Measure",
+"array": false,
+"label": "Divergências/Ajustes (opcl)"
+},
+"ValorDivergencia": {
+"type": "Measure",
+"array": false,
+"label": "Valor Divergências R$ (opcl)"
+}
+},
+"required": [],
+"properties": {
+"TituloRelatorio": {
+"type": "string",
+"runtimeDefault": "WMS — Gestão de Armazém"
+},
+"AlertaEstoqueMin": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"AlertaValidade": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 30
+},
+"TopProdutos": {
+"type": "number",
+"min": 3,
+"max": 20,
+"runtimeDefault": 8
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f7a"
+},
+"AccentColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2980b9"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1e8449"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#d4a017"
+}
+},
+"contract": "runtime-metadata"
+},
+"BoxPlot": {
+"xml": "CustomItem",
+"displayName": "Box Plot",
+"group": "",
+"bindings": {
+"colunaDimensionValue": {
+"type": "Dimension",
+"array": false,
+"label": "Coluna"
+},
+"plotLineDimensioValue": {
+"type": "Dimension",
+"array": false,
+"label": "Plotar Linha"
+},
+"minimumMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "Limite Inferior"
+},
+"quartileLowMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "1º Quartil (Q1)"
+},
+"quartileUpperMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "3º Quartil (Q3)"
+},
+"medianMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "Mediana (Q2)"
+},
+"maximumMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "Limite Superior"
+}
+},
+"required": [],
+"properties": {},
+"contract": "runtime-metadata"
+},
+"Grafico Spider": {
+"xml": "CustomItem",
+"displayName": "Grafico Spider",
+"group": "chartGroup",
+"bindings": {
+"argumentValue": {
+"type": "Dimension",
+"array": false,
+"label": "Pontas da teia"
+},
+"pontosValue": {
+"type": "Measure",
+"array": true,
+"label": "Pontos"
+}
+},
+"required": [],
+"properties": {},
+"contract": "runtime-metadata"
+},
+"HeatMap": {
+"xml": "CustomItem",
+"displayName": "Heat Map",
+"group": "",
+"bindings": {
+"valorMeasureValue": {
+"type": "Measure",
+"array": true,
+"label": "Valor"
+},
+"linhaDimensionValue": {
+"type": "Dimension",
+"array": false,
+"label": "Linha"
+},
+"colunaDimensionValue": {
+"type": "Dimension",
+"array": false,
+"label": "Coluna"
+}
+},
+"required": [],
+"properties": {
+"labelPositionProperty": {
+"type": "string",
+"runtimeDefault": "Inside"
+}
+},
+"contract": "runtime-metadata"
+}
+}

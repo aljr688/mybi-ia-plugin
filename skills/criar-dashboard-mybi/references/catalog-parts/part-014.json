@@ -1,0 +1,691 @@
+{
+"AssistenciaTecnicaTecnico": {
+"xml": "CustomItem",
+"displayName": "OS/CH por Técnico",
+"group": "IAAssistenciaTecnicaGroup",
+"bindings": {
+"Tecnico": {
+"type": "Dimension",
+"array": false,
+"label": "Técnico"
+},
+"OSAbertas": {
+"type": "Measure",
+"array": false,
+"label": "OS Abertas/Pendentes"
+},
+"OSConcluidas": {
+"type": "Measure",
+"array": false,
+"label": "OS Concluídas"
+},
+"OSAtrasadas": {
+"type": "Measure",
+"array": false,
+"label": "OS Atrasadas (opcional)"
+},
+"TempoMedioHoras": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Médio (h) (opcional)"
+},
+"Avaliacao": {
+"type": "Measure",
+"array": false,
+"label": "Avaliação 0-5 (opcional)"
+},
+"ComAlerta": {
+"type": "Measure",
+"array": false,
+"label": "Com Alerta (opcional)"
+},
+"TipoServico": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Serviço (opcional)"
+},
+"CamposDetalhe": {
+"type": "Dimension",
+"array": true,
+"label": "Campos detalhe"
+}
+},
+"required": [],
+"properties": {
+"MetaAvaliacao": {
+"type": "number",
+"min": 0,
+"max": 5,
+"runtimeDefault": 4
+},
+"AlertaAtrasadas": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 8
+},
+"AlertaAbertas": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 35
+},
+"TopTecnicos": {
+"type": "number",
+"min": 3,
+"max": 50,
+"runtimeDefault": 30
+},
+"MostrarAvaliacaoMedia": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"MostrarAvaliacao": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"MostrarComAlerta": {
+"type": "boolean",
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a5276"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1e8449"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#080f1c"
+},
+"CardsSuperiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"CardsInferiorColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#4a6080"
+},
+"GridCabecalhoColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#8fa3c0"
+},
+"GridTecnicoColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8edf5"
+}
+},
+"contract": "runtime-metadata"
+},
+"ClientesSemVendas": {
+"xml": "CustomItem",
+"displayName": "Clientes sem Vendas",
+"group": "IARepresentantesGroup",
+"bindings": {
+"RazaoSocial": {
+"type": "Dimension",
+"array": false,
+"label": "Razão Social"
+},
+"UltimaCompra": {
+"type": "Dimension",
+"array": false,
+"label": "Última Compra"
+},
+"Endereco": {
+"type": "Dimension",
+"array": false,
+"label": "Endereço"
+},
+"StatusCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Status Cliente"
+},
+"DiasInativo": {
+"type": "Measure",
+"array": false,
+"label": "Dias Inativo"
+}
+},
+"required": [],
+"properties": {
+"DiasAlertaAtencao": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 90
+},
+"DiasAlertaCritico": {
+"type": "number",
+"min": 1,
+"max": 730,
+"runtimeDefault": 150
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#6a1b9a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"ComissaoAcumulada": {
+"xml": "CustomItem",
+"displayName": "Comissão Acumulada",
+"group": "IARepresentantesGroup",
+"bindings": {
+"Titulo": {
+"type": "Dimension",
+"array": false,
+"label": "Título"
+},
+"Parcela": {
+"type": "Dimension",
+"array": false,
+"label": "Parcela"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"DataEmissao": {
+"type": "Dimension",
+"array": false,
+"label": "Data Emissão"
+},
+"DataPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Data Pagamento"
+},
+"ValorBruto": {
+"type": "Measure",
+"array": false,
+"label": "Valor Bruto"
+},
+"ComissaoLiquida": {
+"type": "Measure",
+"array": false,
+"label": "Comissão Líquida"
+},
+"PctComissaoMedia": {
+"type": "Measure",
+"array": false,
+"label": "% Comissão Média"
+}
+},
+"required": [],
+"properties": {
+"FiltroMes": {
+"type": "string",
+"enum": [
+"MesAtual",
+"MesAnterior"
+],
+"runtimeDefault": "MesAtual"
+},
+"AlertaPctBaixo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#b07d00"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPIAgendaVencimentos": {
+"xml": "CustomItem",
+"displayName": "Agenda de Vencimentos",
+"group": "IAContabilGroup",
+"bindings": {
+"DataVencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data Vencimento"
+},
+"Obrigacao": {
+"type": "Dimension",
+"array": false,
+"label": "Obrigação"
+},
+"Tipo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Responsavel": {
+"type": "Dimension",
+"array": false,
+"label": "Responsável"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"DiasRestantes": {
+"type": "Measure",
+"array": false,
+"label": "Dias Restantes"
+}
+},
+"required": [],
+"properties": {
+"AlertaDiasUrgente": {
+"type": "number",
+"min": 0,
+"max": 10,
+"runtimeDefault": 3
+},
+"AlertaDiasAtencao": {
+"type": "number",
+"min": 1,
+"max": 30,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPIBenchmarkSegmentacao": {
+"xml": "CustomItem",
+"displayName": "Benchmark & Segmentação",
+"group": "IAContabilGroup",
+"bindings": {
+"Segmento": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento"
+},
+"QtdClientes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Clientes"
+},
+"ReceitaMedia": {
+"type": "Measure",
+"array": false,
+"label": "Receita Média"
+},
+"TicketMedio": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Médio"
+},
+"SLAMedio": {
+"type": "Measure",
+"array": false,
+"label": "SLA Médio (%)"
+},
+"NPSMedio": {
+"type": "Measure",
+"array": false,
+"label": "NPS Médio"
+},
+"ChurnPct": {
+"type": "Measure",
+"array": false,
+"label": "Churn (%)"
+},
+"LTVMedio": {
+"type": "Measure",
+"array": false,
+"label": "LTV Médio"
+}
+},
+"required": [],
+"properties": {
+"MetaSLA": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"MetaNPS": {
+"type": "number",
+"min": 0,
+"max": 10,
+"runtimeDefault": 8
+},
+"MaxChurn": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPICarteiraFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Carteira Financeiro",
+"group": "IAContabilGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Segmento": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento"
+},
+"PlanoContratado": {
+"type": "Dimension",
+"array": false,
+"label": "Plano Contratado"
+},
+"MRR": {
+"type": "Measure",
+"array": false,
+"label": "MRR (R$)"
+},
+"Inadimplente": {
+"type": "Dimension",
+"array": false,
+"label": "Inadimplente (S/N)"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias Atraso"
+},
+"NotaFiscalPendente": {
+"type": "Measure",
+"array": false,
+"label": "NFs Pendentes"
+},
+"Churn": {
+"type": "Dimension",
+"array": false,
+"label": "Sinal Churn (S/N)"
+}
+},
+"required": [],
+"properties": {
+"AlertaDiasAtraso": {
+"type": "number",
+"min": 1,
+"max": 90,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPIComercialCrescimento": {
+"xml": "CustomItem",
+"displayName": "Comercial & Crescimento",
+"group": "IAContabilGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"ReceitaTotal": {
+"type": "Measure",
+"array": false,
+"label": "Receita Total"
+},
+"NovosClientes": {
+"type": "Measure",
+"array": false,
+"label": "Novos Clientes"
+},
+"Churn": {
+"type": "Measure",
+"array": false,
+"label": "Churn (cancel.)"
+},
+"MRRTotal": {
+"type": "Measure",
+"array": false,
+"label": "MRR Total"
+},
+"TicketMedio": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Médio"
+},
+"LTV": {
+"type": "Measure",
+"array": false,
+"label": "LTV Médio"
+},
+"CAC": {
+"type": "Measure",
+"array": false,
+"label": "CAC"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS"
+}
+},
+"required": [],
+"properties": {
+"MetaNPS": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"MetaChurn": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 3
+},
+"MetaReceita": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 190000
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPIExecutivoConsolidado": {
+"xml": "CustomItem",
+"displayName": "Executivo Consolidado",
+"group": "IAContabilGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"Receita": {
+"type": "Measure",
+"array": false,
+"label": "Receita"
+},
+"Despesas": {
+"type": "Measure",
+"array": false,
+"label": "Despesas"
+},
+"Lucro": {
+"type": "Measure",
+"array": false,
+"label": "Lucro"
+},
+"MargemPct": {
+"type": "Measure",
+"array": false,
+"label": "Margem %"
+},
+"Clientes": {
+"type": "Measure",
+"array": false,
+"label": "Clientes Ativos"
+},
+"Obrigacoes": {
+"type": "Measure",
+"array": false,
+"label": "Total Obrigações"
+},
+"ObrigNoP": {
+"type": "Measure",
+"array": false,
+"label": "Obrig. no Prazo"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS"
+},
+"Churn": {
+"type": "Measure",
+"array": false,
+"label": "Churn"
+}
+},
+"required": [],
+"properties": {
+"MetaMargem": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 45
+},
+"MetaNPS": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"MetaChurn": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+}
+}

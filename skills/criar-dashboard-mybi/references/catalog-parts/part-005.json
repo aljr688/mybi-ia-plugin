@@ -1,0 +1,715 @@
+{
+"IAIncorporadorasResultado": {
+"xml": "CustomItem",
+"displayName": "Resultado e VGV",
+"group": "IAIncorporadorasGroup",
+"bindings": {
+"Empreendimento": {
+"type": "Dimension",
+"array": false,
+"label": "Empreendimento"
+},
+"FaseProjeto": {
+"type": "Dimension",
+"array": false,
+"label": "Fase do Projeto"
+},
+"LinhaResultado": {
+"type": "Dimension",
+"array": false,
+"label": "Linha do Resultado"
+},
+"VGVLancado": {
+"type": "Measure",
+"array": false,
+"label": "VGV Lançado (R$)"
+},
+"VGVVendido": {
+"type": "Measure",
+"array": false,
+"label": "VGV Vendido (R$)"
+},
+"VGVPermuta": {
+"type": "Measure",
+"array": false,
+"label": "Permuta (R$)"
+},
+"CusteoConstrucao": {
+"type": "Measure",
+"array": false,
+"label": "Custo Real Construção"
+},
+"CusteoOrcado": {
+"type": "Measure",
+"array": false,
+"label": "Custo Orçado"
+},
+"CusteoTerreno": {
+"type": "Measure",
+"array": false,
+"label": "Custo Terreno"
+},
+"DespComercial": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Comerciais"
+},
+"DespMarketing": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Marketing"
+},
+"DespFinanceira": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Financeiras"
+},
+"DespAdmin": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Administrativas"
+},
+"INNCAcumulado": {
+"type": "Measure",
+"array": false,
+"label": "INCC Acumulado % (bind)"
+},
+"MetaMargemBruta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Margem Bruta % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaMargemBrutaPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 25
+},
+"MetaMargemLiquidaPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"MetaDespComercialPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 11
+},
+"ShowVGV": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDRE": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCusto": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFase": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIncorporadorasVSO": {
+"xml": "CustomItem",
+"displayName": "Velocidade de Vendas (VSO)",
+"group": "IAIncorporadorasGroup",
+"bindings": {
+"Empreendimento": {
+"type": "Dimension",
+"array": false,
+"label": "Empreendimento"
+},
+"Fase": {
+"type": "Dimension",
+"array": false,
+"label": "Fase"
+},
+"Tipologia": {
+"type": "Dimension",
+"array": false,
+"label": "Tipologia"
+},
+"Cidade": {
+"type": "Dimension",
+"array": false,
+"label": "Cidade/Região"
+},
+"EtapaFunil": {
+"type": "Dimension",
+"array": false,
+"label": "Etapa Funil"
+},
+"MotivoDistrato": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Distrato"
+},
+"QtdLancadas": {
+"type": "Measure",
+"array": false,
+"label": "Unidades Lançadas"
+},
+"QtdVendidas": {
+"type": "Measure",
+"array": false,
+"label": "Unidades Vendidas"
+},
+"QtdEstoque": {
+"type": "Measure",
+"array": false,
+"label": "Unidades Estoque"
+},
+"QtdDistratos": {
+"type": "Measure",
+"array": false,
+"label": "Distratos"
+},
+"VGVTotal": {
+"type": "Measure",
+"array": false,
+"label": "VGV Total (R$)"
+},
+"VGVVendido": {
+"type": "Measure",
+"array": false,
+"label": "VGV Vendido (R$)"
+},
+"QtdFunil": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Etapa Funil"
+},
+"MetaVSO": {
+"type": "Measure",
+"array": false,
+"label": "Meta VSO % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaVSOPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"AlertaVSOMinPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"AlertaDistratoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"ShowVSOTabela": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFunil": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowTipologia": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDistratos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIndustriaCustos": {
+"xml": "CustomItem",
+"displayName": "Custos Industriais",
+"group": "IAIndustriaGroup",
+"bindings": {
+"CentroCusto": {
+"type": "Dimension",
+"array": false,
+"label": "Centro de Custo"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Linha": {
+"type": "Dimension",
+"array": false,
+"label": "Linha de Produção"
+},
+"CategoriaCusto": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria de Custo"
+},
+"CustoReal": {
+"type": "Measure",
+"array": false,
+"label": "Custo Real (R$)"
+},
+"CustoOrcado": {
+"type": "Measure",
+"array": false,
+"label": "Custo Orçado (R$)"
+},
+"CustoMP": {
+"type": "Measure",
+"array": false,
+"label": "Custo Matéria-Prima (R$)"
+},
+"CustoMO": {
+"type": "Measure",
+"array": false,
+"label": "Custo Mão de Obra (R$)"
+},
+"CustoCIF": {
+"type": "Measure",
+"array": false,
+"label": "Custo Indireto CIF (R$)"
+},
+"VolumeProduzido": {
+"type": "Measure",
+"array": false,
+"label": "Volume Produzido"
+},
+"ReceitaLiquida": {
+"type": "Measure",
+"array": false,
+"label": "Receita Líquida (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaVariacao": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"ShowCentros": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowProdutos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowComposicao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIndustriaManutencao": {
+"xml": "CustomItem",
+"displayName": "Manutenção & Paradas",
+"group": "IAIndustriaGroup",
+"bindings": {
+"Equipamento": {
+"type": "Dimension",
+"array": false,
+"label": "Equipamento / Máquina"
+},
+"TipoManutencao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Manutenção"
+},
+"Linha": {
+"type": "Dimension",
+"array": false,
+"label": "Linha de Produção"
+},
+"Tecnico": {
+"type": "Dimension",
+"array": false,
+"label": "Técnico / Equipe"
+},
+"QtdOrdensAbertas": {
+"type": "Measure",
+"array": false,
+"label": "Ordens Abertas"
+},
+"QtdOrdensFechadas": {
+"type": "Measure",
+"array": false,
+"label": "Ordens Encerradas"
+},
+"HorasParada": {
+"type": "Measure",
+"array": false,
+"label": "Horas de Parada"
+},
+"HorasDisponiveis": {
+"type": "Measure",
+"array": false,
+"label": "Horas Disponíveis"
+},
+"HorasManutencao": {
+"type": "Measure",
+"array": false,
+"label": "Horas de Manutenção"
+},
+"CustoManutencao": {
+"type": "Measure",
+"array": false,
+"label": "Custo Total Manutenção"
+},
+"CustoCorretiva": {
+"type": "Measure",
+"array": false,
+"label": "Custo Corretiva (R$)"
+},
+"CustoPreventiva": {
+"type": "Measure",
+"array": false,
+"label": "Custo Preventiva (R$)"
+},
+"MTBF": {
+"type": "Measure",
+"array": false,
+"label": "MTBF (horas)"
+},
+"MTTR": {
+"type": "Measure",
+"array": false,
+"label": "MTTR (horas)"
+}
+},
+"required": [],
+"properties": {
+"MetaMTBF": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 200
+},
+"MetaMTTR": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 4
+},
+"MetaDisponib": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"MetaPCM": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"ShowEquipamentos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCustos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowOrdens": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAIndustriaProducao": {
+"xml": "CustomItem",
+"displayName": "Produção & OEE",
+"group": "IAIndustriaGroup",
+"bindings": {
+"Linha": {
+"type": "Dimension",
+"array": false,
+"label": "Linha / Máquina"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"TipoParada": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Parada"
+},
+"VolumeProduzido": {
+"type": "Measure",
+"array": false,
+"label": "Volume Produzido"
+},
+"VolumePlanejado": {
+"type": "Measure",
+"array": false,
+"label": "Volume Planejado"
+},
+"HorasDisponiveis": {
+"type": "Measure",
+"array": false,
+"label": "Horas Disponíveis"
+},
+"HorasParadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas de Paradas"
+},
+"HorasSetup": {
+"type": "Measure",
+"array": false,
+"label": "Horas de Setup"
+},
+"QtdRefugo": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Refugo"
+},
+"QtdRetrabalho": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Retrabalho"
+},
+"CicloIdeal": {
+"type": "Measure",
+"array": false,
+"label": "Ciclo Ideal (seg/peça)"
+},
+"CicloReal": {
+"type": "Measure",
+"array": false,
+"label": "Ciclo Real (seg/peça)"
+}
+},
+"required": [],
+"properties": {
+"MetaOEE": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"MetaDisponib": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"MetaPerformance": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"MetaQualidade": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 99
+},
+"ShowLinhas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowParadas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

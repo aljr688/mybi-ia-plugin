@@ -1,0 +1,696 @@
+{
+"IARHFolha": {
+"xml": "CustomItem",
+"displayName": "Folha & Custos com Pessoas",
+"group": "IARHGroup",
+"bindings": {
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área"
+},
+"Cargo": {
+"type": "Dimension",
+"array": false,
+"label": "Cargo"
+},
+"Competencia": {
+"type": "Dimension",
+"array": false,
+"label": "Competência"
+},
+"Vinculo": {
+"type": "Dimension",
+"array": false,
+"label": "Vínculo"
+},
+"CustoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Custo Total"
+},
+"SalarioBruto": {
+"type": "Measure",
+"array": false,
+"label": "Salário Bruto"
+},
+"Encargos": {
+"type": "Measure",
+"array": false,
+"label": "Encargos"
+},
+"Beneficios": {
+"type": "Measure",
+"array": false,
+"label": "Benefícios"
+},
+"HorasExtras": {
+"type": "Measure",
+"array": false,
+"label": "Custo HE"
+},
+"QtdFuncionarios": {
+"type": "Measure",
+"array": false,
+"label": "Funcionários"
+}
+},
+"required": [],
+"properties": {
+"MetaCustoHead": {
+"type": "number",
+"min": 0,
+"max": 50000,
+"runtimeDefault": 5000
+},
+"AlertaVarPct": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IARHRecrutamento": {
+"xml": "CustomItem",
+"displayName": "Recrutamento & Seleção",
+"group": "IARHGroup",
+"bindings": {
+"Cargo": {
+"type": "Dimension",
+"array": false,
+"label": "Cargo / Vaga"
+},
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área / Departamento"
+},
+"Etapa": {
+"type": "Dimension",
+"array": false,
+"label": "Etapa do Funil"
+},
+"Fonte": {
+"type": "Dimension",
+"array": false,
+"label": "Fonte de Candidatos"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status da Vaga"
+},
+"QtdCandidatos": {
+"type": "Measure",
+"array": false,
+"label": "Candidatos na Etapa"
+},
+"DiasAberta": {
+"type": "Measure",
+"array": false,
+"label": "Dias em Aberto"
+},
+"TempoContratacao": {
+"type": "Measure",
+"array": false,
+"label": "Tempo de Contratação (dias)"
+},
+"QtdContratados": {
+"type": "Measure",
+"array": false,
+"label": "Contratados"
+},
+"MetaSLA": {
+"type": "Measure",
+"array": false,
+"label": "Meta SLA (dias)"
+}
+},
+"required": [],
+"properties": {
+"MetaSLADias": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 15
+},
+"AlertaSLADias": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 25
+},
+"ShowFunil": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowFontes": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"SegmentacaoClientes": {
+"xml": "CustomItem",
+"displayName": "Segmentação de Clientes",
+"group": "customItemGroup",
+"bindings": {
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"GrupoExtra": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensões extras (drill)"
+}
+},
+"required": [],
+"properties": {
+"MinMesesPremium": {
+"type": "number",
+"min": 1,
+"max": 24,
+"runtimeDefault": 3
+},
+"PctPremium": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PctBom": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 2
+},
+"RecenciaChurn": {
+"type": "number",
+"min": 1,
+"max": 12,
+"runtimeDefault": 2
+},
+"MesesNovo": {
+"type": "number",
+"min": 1,
+"max": 24,
+"runtimeDefault": 3
+},
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPizza": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+}
+},
+"contract": "runtime-metadata"
+},
+"SupermercadosFrenteCaixa": {
+"xml": "CustomItem",
+"displayName": "Frente de Caixa",
+"group": "IASupermercadosGroup",
+"bindings": {
+"DataHora": {
+"type": "Dimension",
+"array": false,
+"label": "Data/Hora"
+},
+"NumeroPDV": {
+"type": "Dimension",
+"array": false,
+"label": "PDV"
+},
+"Operador": {
+"type": "Dimension",
+"array": false,
+"label": "Operador"
+},
+"FormaPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Forma Pagamento"
+},
+"ValorVenda": {
+"type": "Measure",
+"array": false,
+"label": "Valor da Venda"
+},
+"QtdItens": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Itens"
+},
+"TempoAtendimento": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Atend. (min)"
+},
+"Cancelamento": {
+"type": "Dimension",
+"array": false,
+"label": "Cancelamento (S/N)"
+}
+},
+"required": [],
+"properties": {
+"MetaTicketMedio": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 80
+},
+"MetaTempoAtendimento": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 4
+},
+"AlertaCancelamentos": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 2
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1565C0"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"SupermercadosPerecivelValidade": {
+"xml": "CustomItem",
+"displayName": "Perecíveis & Validade",
+"group": "IASupermercadosGroup",
+"bindings": {
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"DataValidade": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Validade"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"ValorPerda": {
+"type": "Measure",
+"array": false,
+"label": "Valor Perda (R$)"
+},
+"GiroDias": {
+"type": "Measure",
+"array": false,
+"label": "Giro (dias)"
+},
+"DiasVencimento": {
+"type": "Measure",
+"array": false,
+"label": "Dias p/ Vencer"
+}
+},
+"required": [],
+"properties": {
+"AlertaVencimento1": {
+"type": "number",
+"min": 1,
+"max": 30,
+"runtimeDefault": 3
+},
+"AlertaVencimento2": {
+"type": "number",
+"min": 1,
+"max": 60,
+"runtimeDefault": 7
+},
+"MetaPerdasPct": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 1.5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"SupermercadosProgramaFidelidade": {
+"xml": "CustomItem",
+"displayName": "Programa de Fidelidade",
+"group": "IASupermercadosGroup",
+"bindings": {
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"SegmentoRFM": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento RFM"
+},
+"UltimaCompra": {
+"type": "Dimension",
+"array": false,
+"label": "Última Compra"
+},
+"FrequenciaMes": {
+"type": "Measure",
+"array": false,
+"label": "Frequência/Mês"
+},
+"TicketMedio": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Médio"
+},
+"PontosAcumulados": {
+"type": "Measure",
+"array": false,
+"label": "Pontos Acumulados"
+},
+"DiasUltimaCompra": {
+"type": "Measure",
+"array": false,
+"label": "Dias Últ. Compra"
+}
+},
+"required": [],
+"properties": {
+"DiasRiscoChurn": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 45
+},
+"DiasInativo": {
+"type": "number",
+"min": 1,
+"max": 730,
+"runtimeDefault": 90
+},
+"MetaFrequencia": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#f9a825"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"SupermercadosPromotoresMix": {
+"xml": "CustomItem",
+"displayName": "Promotores & Mix",
+"group": "IASupermercadosGroup",
+"bindings": {
+"SKU": {
+"type": "Dimension",
+"array": false,
+"label": "SKU"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Promotor": {
+"type": "Dimension",
+"array": false,
+"label": "Promotor"
+},
+"StatusGondola": {
+"type": "Dimension",
+"array": false,
+"label": "Status Gôndola"
+},
+"ShareGondola": {
+"type": "Measure",
+"array": false,
+"label": "Share Gôndola %"
+},
+"Positivado": {
+"type": "Measure",
+"array": false,
+"label": "Positivado (1/0)"
+},
+"MetaPositivacao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Positivação"
+}
+},
+"required": [],
+"properties": {
+"MetaPositivacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"AlertaRuptura": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"MetaShare": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b1fa2"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"SupermercadosRecebimentoFornecedores": {
+"xml": "CustomItem",
+"displayName": "Recebimento & Fornecedores",
+"group": "IASupermercadosGroup",
+"bindings": {
+"DataRecebimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data Recebimento"
+},
+"Fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "Fornecedor"
+},
+"NumeroNF": {
+"type": "Dimension",
+"array": false,
+"label": "Número NF"
+},
+"MotivoDevolvucao": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Devolução"
+},
+"EntregaNoPrazo": {
+"type": "Dimension",
+"array": false,
+"label": "Entrega no Prazo"
+},
+"ValorRecebido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Recebido"
+},
+"ValorDevolvido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Devolvido"
+},
+"ConformidadeNF": {
+"type": "Dimension",
+"array": false,
+"label": "Conformidade NF"
+}
+},
+"required": [],
+"properties": {
+"MetaEntregaPrazo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 95
+},
+"MetaDevolvucao": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 2
+},
+"AlertaConformidade": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 98
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1565C0"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+}
+}

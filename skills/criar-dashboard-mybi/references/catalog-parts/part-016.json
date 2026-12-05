@@ -1,0 +1,776 @@
+{
+"IACotacoesVendas": {
+"xml": "CustomItem",
+"displayName": "Radar de Cotações",
+"group": "IAComercialGroup",
+"bindings": {
+"DataCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Data Cotação"
+},
+"NumeroCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Número Cotação"
+},
+"StatusCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Status Cotação"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"DataCadastroCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Data Cadastro Cliente"
+},
+"Representante": {
+"type": "Dimension",
+"array": false,
+"label": "Representante"
+},
+"Potencial": {
+"type": "Dimension",
+"array": false,
+"label": "Potencial"
+},
+"StatusCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Status Cliente"
+},
+"UltimaCotacaoCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Última Cotação"
+},
+"ValorCotacao": {
+"type": "Measure",
+"array": false,
+"label": "Valor Cotação"
+},
+"DiasUltimaCotacao": {
+"type": "Measure",
+"array": false,
+"label": "Dias Últ. Cotação"
+}
+},
+"required": [],
+"properties": {
+"MesesSemCotacao": {
+"type": "number",
+"min": 1,
+"max": 36,
+"runtimeDefault": 6
+},
+"AlertaDiasSemCotar": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 90
+},
+"AlertaDiasCritico": {
+"type": "number",
+"min": 1,
+"max": 3650,
+"runtimeDefault": 365
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2563a8"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACreditoCarteira": {
+"xml": "CustomItem",
+"displayName": "Monitoramento de Carteira",
+"group": "IACreditoGroup",
+"bindings": {
+"DataReferencia": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Referência"
+},
+"TipoPessoa": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Pessoa (PF/PJ)"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto de Crédito"
+},
+"FaixaAtraso": {
+"type": "Dimension",
+"array": false,
+"label": "Faixa de Atraso"
+},
+"Safra": {
+"type": "Dimension",
+"array": false,
+"label": "Safra de Concessão"
+},
+"SaldoCarteira": {
+"type": "Measure",
+"array": false,
+"label": "Saldo da Carteira (R$)"
+},
+"QtdContratos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contratos"
+},
+"SaldoInadimplente": {
+"type": "Measure",
+"array": false,
+"label": "Saldo em Atraso (R$)"
+},
+"PDDProvisionado": {
+"type": "Measure",
+"array": false,
+"label": "PDD Provisionado (R$)"
+},
+"PDDBaixado": {
+"type": "Measure",
+"array": false,
+"label": "PDD Baixado/Write-off"
+},
+"PDDRecuperado": {
+"type": "Measure",
+"array": false,
+"label": "PDD Recuperado (R$)"
+},
+"PrazoMedioMeses": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Médio (meses)"
+},
+"MetaInadimplencia": {
+"type": "Measure",
+"array": false,
+"label": "Meta Inadimplência % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaInadimplencia90": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 4
+},
+"AlertaCoberturaPDD": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 100
+},
+"AlertaConcentracao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 40
+},
+"ShowFaixas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowVintage": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPDD": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowConcentracao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACreditoModelo": {
+"xml": "CustomItem",
+"displayName": "Performance do Modelo",
+"group": "IACreditoGroup",
+"bindings": {
+"DataReferencia": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Referência"
+},
+"NomeModelo": {
+"type": "Dimension",
+"array": false,
+"label": "Nome do Modelo"
+},
+"TipoPessoa": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Pessoa (PF/PJ)"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Variavel": {
+"type": "Dimension",
+"array": false,
+"label": "Variável (drift)"
+},
+"FaixaScore": {
+"type": "Dimension",
+"array": false,
+"label": "Faixa de Score"
+},
+"KS": {
+"type": "Measure",
+"array": false,
+"label": "KS (0–100)"
+},
+"Gini": {
+"type": "Measure",
+"array": false,
+"label": "Gini (0–1)"
+},
+"AUC": {
+"type": "Measure",
+"array": false,
+"label": "AUC (0–1)"
+},
+"PSI": {
+"type": "Measure",
+"array": false,
+"label": "PSI atual"
+},
+"PSIAnterior": {
+"type": "Measure",
+"array": false,
+"label": "PSI período anterior"
+},
+"Acuracia": {
+"type": "Measure",
+"array": false,
+"label": "Acurácia (%)"
+},
+"Precisao": {
+"type": "Measure",
+"array": false,
+"label": "Precisão (%)"
+},
+"Recall": {
+"type": "Measure",
+"array": false,
+"label": "Recall (%)"
+},
+"F1Score": {
+"type": "Measure",
+"array": false,
+"label": "F1-score (0–1)"
+},
+"VP": {
+"type": "Measure",
+"array": false,
+"label": "VP — Verdadeiro Positivo (%)"
+},
+"FP": {
+"type": "Measure",
+"array": false,
+"label": "FP — Falso Positivo (%)"
+},
+"FN": {
+"type": "Measure",
+"array": false,
+"label": "FN — Falso Negativo (%)"
+},
+"VN": {
+"type": "Measure",
+"array": false,
+"label": "VN — Verdadeiro Negativo (%)"
+},
+"ScoreCorte": {
+"type": "Measure",
+"array": false,
+"label": "Score de Corte"
+},
+"QtdBons": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Bons Pagadores"
+},
+"QtdMaus": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Maus Pagadores"
+},
+"PSIVariavel": {
+"type": "Measure",
+"array": false,
+"label": "PSI da Variável"
+}
+},
+"required": [],
+"properties": {
+"AlertaKSMinimo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"AlertaGiniMinimo": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.4
+},
+"AlertaPSIAtencao": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.1
+},
+"AlertaPSICritico": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.25
+},
+"AlertaDriftPSI": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.2
+},
+"ShowROC": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDistribuicao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPSI": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowMatriz": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDrift": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACreditoPropostas": {
+"xml": "CustomItem",
+"displayName": "Painel de Propostas",
+"group": "IACreditoGroup",
+"bindings": {
+"DataProposta": {
+"type": "Dimension",
+"array": false,
+"label": "Data da Proposta"
+},
+"TipoPessoa": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Pessoa (PF/PJ)"
+},
+"StatusProposta": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Analista": {
+"type": "Dimension",
+"array": false,
+"label": "Analista"
+},
+"MotivoRecusa": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo de Recusa"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto de Crédito"
+},
+"QtdPropostas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Propostas"
+},
+"ValorSolicitado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Solicitado (R$)"
+},
+"ValorAprovado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Aprovado (R$)"
+},
+"TempoDecisao": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Decisão (horas)"
+},
+"MetaAprovacaoPct": {
+"type": "Measure",
+"array": false,
+"label": "Meta Aprovação % (bind)"
+},
+"MetaTempoDecisao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Tempo Decisão (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaAprovacaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 60
+},
+"MetaTempoDecisaoH": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 12
+},
+"AlertaFilaH": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 24
+},
+"AlertaFilaCriticaH": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 48
+},
+"AlertaValorAltoK": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 500
+},
+"ShowFunil": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowMotivos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAnalistas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPFPJ": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACreditoScore": {
+"xml": "CustomItem",
+"displayName": "Score e Decisão",
+"group": "IACreditoGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"TipoPessoa": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Pessoa (PF/PJ)"
+},
+"FaixaRisco": {
+"type": "Dimension",
+"array": false,
+"label": "Faixa de Risco"
+},
+"TipoDecisao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Decisão"
+},
+"TipoScore": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Score"
+},
+"ScoreInterno": {
+"type": "Measure",
+"array": false,
+"label": "Score Interno (0–1000)"
+},
+"ScoreBureau": {
+"type": "Measure",
+"array": false,
+"label": "Score Bureau (0–1000)"
+},
+"QtdPropostas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Propostas"
+},
+"QtdAprovadas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Aprovadas"
+},
+"ValorAprovado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Aprovado (R$)"
+},
+"DecisaoInterna": {
+"type": "Measure",
+"array": false,
+"label": "Decisão Interna (1=ap)"
+},
+"DecisaoBureau": {
+"type": "Measure",
+"array": false,
+"label": "Decisão Bureau (1=ap)"
+},
+"Override": {
+"type": "Measure",
+"array": false,
+"label": "Override (1=sim)"
+}
+},
+"required": [],
+"properties": {
+"ScoreMinA": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 750
+},
+"ScoreMinB": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 600
+},
+"ScoreMinC": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 450
+},
+"ScoreMinD": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 300
+},
+"AlertaDivergenciaPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"AlertaExcecaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"ShowFaixas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDivergencia": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPolitica": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowEvolucao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

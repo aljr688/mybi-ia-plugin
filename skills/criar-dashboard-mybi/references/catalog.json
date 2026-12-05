@@ -1,1 +1,33 @@
-{"format":"mybi-reference-parts-v1","collection":null,"entryCount":221,"metadata":{},"parts":["catalog-parts/part-001.json","catalog-parts/part-002.json"]}
+{
+"format": "mybi-reference-parts-v1",
+"collection": null,
+"entryCount": 221,
+"metadata": {},
+"parts": [
+"catalog-parts/part-001.json",
+"catalog-parts/part-002.json",
+"catalog-parts/part-003.json",
+"catalog-parts/part-004.json",
+"catalog-parts/part-005.json",
+"catalog-parts/part-006.json",
+"catalog-parts/part-007.json",
+"catalog-parts/part-008.json",
+"catalog-parts/part-009.json",
+"catalog-parts/part-010.json",
+"catalog-parts/part-011.json",
+"catalog-parts/part-012.json",
+"catalog-parts/part-013.json",
+"catalog-parts/part-014.json",
+"catalog-parts/part-015.json",
+"catalog-parts/part-016.json",
+"catalog-parts/part-017.json",
+"catalog-parts/part-018.json",
+"catalog-parts/part-019.json",
+"catalog-parts/part-020.json",
+"catalog-parts/part-021.json",
+"catalog-parts/part-022.json",
+"catalog-parts/part-023.json",
+"catalog-parts/part-024.json",
+"catalog-parts/part-025.json"
+]
+}

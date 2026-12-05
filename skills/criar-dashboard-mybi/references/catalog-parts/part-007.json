@@ -1,0 +1,678 @@
+{
+"IAContaAzulVendas": {
+"xml": "CustomItem",
+"displayName": "Vendas e Serviços",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"number": {
+"type": "Dimension",
+"array": false,
+"label": "number"
+},
+"emission": {
+"type": "Dimension",
+"array": false,
+"label": "emission"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAContaAzulClientes": {
+"xml": "CustomItem",
+"displayName": "Clientes e Receita",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"name": {
+"type": "Dimension",
+"array": false,
+"label": "name"
+},
+"document": {
+"type": "Dimension",
+"array": false,
+"label": "document"
+},
+"email": {
+"type": "Dimension",
+"array": false,
+"label": "email"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAContaAzulDRE": {
+"xml": "CustomItem",
+"displayName": "DRE Gerencial",
+"group": "IAContaAzulGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"description": {
+"type": "Dimension",
+"array": false,
+"label": "description"
+},
+"due_date": {
+"type": "Dimension",
+"array": false,
+"label": "due_date"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"type": {
+"type": "Dimension",
+"array": false,
+"label": "type"
+},
+"value": {
+"type": "Measure",
+"array": false,
+"label": "value"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#087cc1"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopVendas": {
+"xml": "CustomItem",
+"displayName": "Vendas Online",
+"group": "IANuvemshopGroup",
+"bindings": {
+"number": {
+"type": "Dimension",
+"array": false,
+"label": "number"
+},
+"created_at": {
+"type": "Dimension",
+"array": false,
+"label": "created_at"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"payment_status": {
+"type": "Dimension",
+"array": false,
+"label": "payment_status"
+},
+"shipping_status": {
+"type": "Dimension",
+"array": false,
+"label": "shipping_status"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopConversao": {
+"xml": "CustomItem",
+"displayName": "Conversão e Funil",
+"group": "IANuvemshopGroup",
+"bindings": {
+"number": {
+"type": "Dimension",
+"array": false,
+"label": "number"
+},
+"created_at": {
+"type": "Dimension",
+"array": false,
+"label": "created_at"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"payment_status": {
+"type": "Dimension",
+"array": false,
+"label": "payment_status"
+},
+"shipping_status": {
+"type": "Dimension",
+"array": false,
+"label": "shipping_status"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopPedidos": {
+"xml": "CustomItem",
+"displayName": "Pedidos e Entregas",
+"group": "IANuvemshopGroup",
+"bindings": {
+"number": {
+"type": "Dimension",
+"array": false,
+"label": "number"
+},
+"created_at": {
+"type": "Dimension",
+"array": false,
+"label": "created_at"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"payment_status": {
+"type": "Dimension",
+"array": false,
+"label": "payment_status"
+},
+"shipping_status": {
+"type": "Dimension",
+"array": false,
+"label": "shipping_status"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopProdutos": {
+"xml": "CustomItem",
+"displayName": "Produtos e Categorias",
+"group": "IANuvemshopGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"name": {
+"type": "Dimension",
+"array": false,
+"label": "name"
+},
+"published": {
+"type": "Dimension",
+"array": false,
+"label": "published"
+},
+"variants": {
+"type": "Dimension",
+"array": false,
+"label": "variants"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopClientes": {
+"xml": "CustomItem",
+"displayName": "Clientes e Retenção",
+"group": "IANuvemshopGroup",
+"bindings": {
+"id": {
+"type": "Dimension",
+"array": false,
+"label": "id"
+},
+"name": {
+"type": "Dimension",
+"array": false,
+"label": "name"
+},
+"email": {
+"type": "Dimension",
+"array": false,
+"label": "email"
+},
+"total_spent": {
+"type": "Measure",
+"array": false,
+"label": "total_spent"
+},
+"orders_count": {
+"type": "Measure",
+"array": false,
+"label": "orders_count"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IANuvemshopMarketing": {
+"xml": "CustomItem",
+"displayName": "Marketing e Canais",
+"group": "IANuvemshopGroup",
+"bindings": {
+"number": {
+"type": "Dimension",
+"array": false,
+"label": "number"
+},
+"created_at": {
+"type": "Dimension",
+"array": false,
+"label": "created_at"
+},
+"status": {
+"type": "Dimension",
+"array": false,
+"label": "status"
+},
+"payment_status": {
+"type": "Dimension",
+"array": false,
+"label": "payment_status"
+},
+"shipping_status": {
+"type": "Dimension",
+"array": false,
+"label": "shipping_status"
+},
+"total": {
+"type": "Measure",
+"array": false,
+"label": "total"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5b3cc4"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistPedidos": {
+"xml": "CustomItem",
+"displayName": "Pedidos Omnichannel",
+"group": "IAOlistGroup",
+"bindings": {
+"pedido_numero": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_numero"
+},
+"pedido_data_pedido": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_data_pedido"
+},
+"pedido_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_situacao"
+},
+"pedido_ecommerce": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_ecommerce"
+},
+"pedido_valor": {
+"type": "Measure",
+"array": false,
+"label": "pedido_valor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistMarketplaces": {
+"xml": "CustomItem",
+"displayName": "Marketplaces",
+"group": "IAOlistGroup",
+"bindings": {
+"pedido_numero": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_numero"
+},
+"pedido_data_pedido": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_data_pedido"
+},
+"pedido_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_situacao"
+},
+"pedido_ecommerce": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_ecommerce"
+},
+"pedido_valor": {
+"type": "Measure",
+"array": false,
+"label": "pedido_valor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistProdutos": {
+"xml": "CustomItem",
+"displayName": "Produtos e Anúncios",
+"group": "IAOlistGroup",
+"bindings": {
+"produto_codigo": {
+"type": "Dimension",
+"array": false,
+"label": "produto_codigo"
+},
+"produto_nome": {
+"type": "Dimension",
+"array": false,
+"label": "produto_nome"
+},
+"produto_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "produto_situacao"
+},
+"produto_preco": {
+"type": "Measure",
+"array": false,
+"label": "produto_preco"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistEstoque": {
+"xml": "CustomItem",
+"displayName": "Estoque Multicanal",
+"group": "IAOlistGroup",
+"bindings": {
+"produto_codigo": {
+"type": "Dimension",
+"array": false,
+"label": "produto_codigo"
+},
+"produto_nome": {
+"type": "Dimension",
+"array": false,
+"label": "produto_nome"
+},
+"produto_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "produto_situacao"
+},
+"produto_preco": {
+"type": "Measure",
+"array": false,
+"label": "produto_preco"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistExpedicao": {
+"xml": "CustomItem",
+"displayName": "Expedição e SLA",
+"group": "IAOlistGroup",
+"bindings": {
+"pedido_numero": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_numero"
+},
+"pedido_data_pedido": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_data_pedido"
+},
+"pedido_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_situacao"
+},
+"pedido_ecommerce": {
+"type": "Dimension",
+"array": false,
+"label": "pedido_ecommerce"
+},
+"pedido_valor": {
+"type": "Measure",
+"array": false,
+"label": "pedido_valor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAOlistFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro e Taxas",
+"group": "IAOlistGroup",
+"bindings": {
+"conta_id": {
+"type": "Dimension",
+"array": false,
+"label": "conta_id"
+},
+"conta_cliente": {
+"type": "Dimension",
+"array": false,
+"label": "conta_cliente"
+},
+"conta_data_vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "conta_data_vencimento"
+},
+"conta_situacao": {
+"type": "Dimension",
+"array": false,
+"label": "conta_situacao"
+},
+"conta_valor": {
+"type": "Measure",
+"array": false,
+"label": "conta_valor"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#ed4b62"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAInventarioBensCadastro": {
+"xml": "CustomItem",
+"displayName": "Cadastro de Bens Moveis",
+"group": "IAInventarioBensGroup",
+"bindings": {
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"EstadoConservacao": {
+"type": "Dimension",
+"array": false,
+"label": "EstadoConservacao"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"ValorPatrimonial": {
+"type": "Measure",
+"array": false,
+"label": "ValorPatrimonial"
+},
+"PercBomEstado": {
+"type": "Measure",
+"array": false,
+"label": "PercBomEstado"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#37474f"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

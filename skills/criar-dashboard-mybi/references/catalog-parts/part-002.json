@@ -1,0 +1,828 @@
+{
+"EChartsTreeLegendBound": {
+"xml": "CustomItem",
+"displayName": "Árvore com Legenda",
+"group": "customItemGroup",
+"bindings": {
+"SeriesName": {
+"type": "Dimension",
+"array": false,
+"label": "Raiz (Nível 1)"
+},
+"Node1": {
+"type": "Dimension",
+"array": false,
+"label": "Nível 2"
+},
+"Node2": {
+"type": "Dimension",
+"array": false,
+"label": "Nível 3"
+},
+"Node3": {
+"type": "Dimension",
+"array": false,
+"label": "Nível 4"
+},
+"Node4": {
+"type": "Dimension",
+"array": false,
+"label": "Nível 5"
+},
+"Node5": {
+"type": "Dimension",
+"array": false,
+"label": "Nível 6"
+},
+"Value": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+}
+},
+"required": [],
+"properties": {
+"Layout": {
+"type": "string",
+"enum": [
+"orthogonal",
+"radial"
+],
+"runtimeDefault": "orthogonal"
+},
+"Orient": {
+"type": "string",
+"enum": [
+"LR",
+"RL",
+"TB",
+"BT"
+],
+"runtimeDefault": "LR"
+},
+"InitialTreeDepth": {
+"type": "number",
+"min": -1,
+"max": 10,
+"runtimeDefault": 3
+},
+"SymbolSize": {
+"type": "number",
+"min": 2,
+"max": 40,
+"runtimeDefault": 10
+},
+"EdgeShape": {
+"type": "string",
+"enum": [
+"curve",
+"polyline"
+],
+"runtimeDefault": "curve"
+},
+"Roam": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ExpandAndCollapse": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"AnimationDuration": {
+"type": "number",
+"min": 0,
+"max": 5000,
+"runtimeDefault": 750
+},
+"AnimationDurationUpdate": {
+"type": "number",
+"min": 0,
+"max": 5000,
+"runtimeDefault": 500
+},
+"ShowLegend": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"LegendOrient": {
+"type": "string",
+"enum": [
+"horizontal",
+"vertical"
+],
+"runtimeDefault": "horizontal"
+},
+"LegendTop": {
+"type": "string",
+"runtimeDefault": "2%"
+},
+"LegendLeft": {
+"type": "string",
+"runtimeDefault": "center"
+},
+"RootLabelPosition": {
+"type": "string",
+"enum": [
+"left",
+"right",
+"top",
+"bottom",
+"inside"
+],
+"runtimeDefault": "left"
+},
+"ChildLabelPosition": {
+"type": "string",
+"enum": [
+"left",
+"right",
+"top",
+"bottom",
+"inside"
+],
+"runtimeDefault": "right"
+},
+"LabelFontSize": {
+"type": "number",
+"min": 8,
+"max": 30,
+"runtimeDefault": 12
+},
+"LabelColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1f1f1f"
+},
+"LineColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#9aa5b1"
+},
+"LineWidth": {
+"type": "number",
+"min": 0.5,
+"max": 10,
+"runtimeDefault": 1.5
+},
+"LineCurveness": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.5
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"SeriesColors": {
+"type": "string",
+"runtimeDefault": "#5470C6,#91CC75,#EE6666,#FAC858,#73C0DE,#3BA272,#FC8452,#9A60B4,#EA7CCC"
+},
+"TooltipTriggerOn": {
+"type": "string",
+"enum": [
+"mousemove",
+"click"
+],
+"runtimeDefault": "mousemove"
+},
+"ValueUnit": {
+"type": "string",
+"enum": [
+"number",
+"seconds",
+"minutes",
+"hours"
+],
+"runtimeDefault": "number"
+},
+"DurationStyle": {
+"type": "string",
+"enum": [
+"short",
+"full",
+"clock",
+"hhmm"
+],
+"runtimeDefault": "short"
+}
+},
+"contract": "runtime-metadata"
+},
+"EChartsMapMorph": {
+"xml": "CustomItem",
+"displayName": "Mapa interativo",
+"group": "mapGroup",
+"bindings": {
+"Region": {
+"type": "Dimension",
+"array": false,
+"label": "Estado / região"
+},
+"Value": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+}
+},
+"required": [],
+"properties": {
+"DefaultView": {
+"type": "string",
+"enum": [
+"map",
+"bar"
+],
+"runtimeDefault": "map"
+},
+"EnableViewSwitch": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ShowRegionLabels": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"ShowNamedLegend": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"LegendMaxItems": {
+"type": "number",
+"min": 5,
+"max": 50,
+"runtimeDefault": 18
+},
+"EnableRoam": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"SortDescending": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+}
+},
+"contract": "runtime-metadata"
+},
+"EChartsMatrixCorrelationScatter": {
+"xml": "CustomItem",
+"displayName": "Matriz de Correlação",
+"group": "customItemGroup",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": false,
+"label": "Colunas (X)"
+},
+"Series": {
+"type": "Dimension",
+"array": false,
+"label": "Linhas (Y)"
+},
+"Granularity": {
+"type": "Dimension",
+"array": true,
+"label": "Granularidade"
+},
+"Values": {
+"type": "Measure",
+"array": true,
+"label": "Valores (2 medidas)"
+}
+},
+"required": [],
+"properties": {
+"ShowCorrelationValue": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"DecimalPlaces": {
+"type": "number",
+"min": 0,
+"max": 4,
+"runtimeDefault": 2
+},
+"MinBubbleSize": {
+"type": "number",
+"min": 4,
+"max": 40,
+"runtimeDefault": 14
+},
+"MaxBubbleSize": {
+"type": "number",
+"min": 20,
+"max": 120,
+"runtimeDefault": 55
+},
+"ShowGridLines": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"TitleFontSize": {
+"type": "number",
+"min": 8,
+"max": 36,
+"runtimeDefault": 16
+},
+"AxisFontSize": {
+"type": "number",
+"min": 6,
+"max": 24,
+"runtimeDefault": 12
+},
+"LabelFontSize": {
+"type": "number",
+"min": 6,
+"max": 20,
+"runtimeDefault": 11
+},
+"TooltipFontSize": {
+"type": "number",
+"min": 8,
+"max": 20,
+"runtimeDefault": 12
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C0392B"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2C6FBB"
+},
+"NeutralColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#FFF8B8"
+},
+"ShowTitle": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"TitleText": {
+"type": "string",
+"runtimeDefault": ""
+},
+"ValueUnit": {
+"type": "string",
+"enum": [
+"number",
+"seconds",
+"minutes",
+"hours"
+],
+"runtimeDefault": "number"
+},
+"DurationStyle": {
+"type": "string",
+"enum": [
+"short",
+"full",
+"clock",
+"hhmm"
+],
+"runtimeDefault": "short"
+}
+},
+"contract": "runtime-metadata"
+},
+"EChartsWatermark": {
+"xml": "CustomItem",
+"displayName": "Gráfico com Marca d'Água",
+"group": "customItemGroup",
+"bindings": {
+"Arguments": {
+"type": "Dimension",
+"array": false,
+"label": "Argumentos"
+},
+"Values": {
+"type": "Measure",
+"array": false,
+"label": "Valores"
+},
+"Series": {
+"type": "Dimension",
+"array": false,
+"label": "Séries"
+}
+},
+"required": [],
+"properties": {
+"WatermarkText": {
+"type": "string",
+"runtimeDefault": "DASHBOARD"
+},
+"WatermarkFontSize": {
+"type": "number",
+"min": 8,
+"max": 80,
+"runtimeDefault": 20
+},
+"WatermarkColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "rgba(180,180,180,0.12)"
+},
+"WatermarkRotation": {
+"type": "number",
+"min": -90,
+"max": 90,
+"runtimeDefault": -20
+},
+"ShowHBar": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ShowVBar": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ShowPie": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"ShowScatter": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"TopN": {
+"type": "number",
+"min": 5,
+"max": 50,
+"runtimeDefault": 15
+},
+"ShowLegend": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": true
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "transparent"
+},
+"SeriesColors": {
+"type": "string",
+"runtimeDefault": "#5470C6,#91CC75,#EE6666,#FAC858,#73C0DE,#3BA272,#FC8452,#9A60B4,#EA7CCC"
+},
+"ShowTitle": {
+"type": "boolean",
+"enum": [
+false,
+true
+],
+"runtimeDefault": false
+},
+"TitleText": {
+"type": "string",
+"runtimeDefault": ""
+}
+},
+"contract": "runtime-metadata"
+},
+"IAChipFilter": {
+"xml": "CustomItem",
+"displayName": "Chip Filter",
+"group": "IAComponentsGroup",
+"bindings": {
+"FilterDimension": {
+"type": "Dimension",
+"array": false,
+"label": "Dimensão do Filtro"
+},
+"LabelDimension": {
+"type": "Dimension",
+"array": false,
+"label": "Rótulo (opcional)"
+}
+},
+"required": [],
+"properties": {
+"TituloFiltro": {
+"type": "string",
+"runtimeDefault": ""
+},
+"ModoSelecao": {
+"type": "string",
+"enum": [
+"single",
+"multi"
+],
+"runtimeDefault": "multi"
+},
+"ChipTodos": {
+"type": "string",
+"runtimeDefault": ""
+},
+"MostrarTodos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"OrdenarChips": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PersistState": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"ChipBgColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#f4f7fb"
+},
+"ChipTextColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#6b7a99"
+},
+"FontSize": {
+"type": "number",
+"min": 8,
+"max": 18,
+"runtimeDefault": 11
+},
+"ChipRadius": {
+"type": "number",
+"min": 0,
+"max": 24,
+"runtimeDefault": 10
+}
+},
+"contract": "runtime-metadata"
+},
+"IAEducacaoDesempenho": {
+"xml": "CustomItem",
+"displayName": "Desempenho Acadêmico",
+"group": "IAEducacaoGroup",
+"bindings": {
+"Curso": {
+"type": "Dimension",
+"array": false,
+"label": "Curso"
+},
+"Disciplina": {
+"type": "Dimension",
+"array": false,
+"label": "Disciplina"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"MediaNotas": {
+"type": "Measure",
+"array": false,
+"label": "Média de Notas"
+},
+"TaxaAprovacao": {
+"type": "Measure",
+"array": false,
+"label": "Taxa Aprovação (%)"
+},
+"Reprovados": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Reprovados"
+},
+"Frequencia": {
+"type": "Measure",
+"array": false,
+"label": "Frequência (%)"
+},
+"TotalAlunos": {
+"type": "Measure",
+"array": false,
+"label": "Total de Alunos"
+}
+},
+"required": [],
+"properties": {
+"MetaNota": {
+"type": "number",
+"min": 0,
+"max": 10,
+"runtimeDefault": 7
+},
+"MetaAprovacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"MetaFrequencia": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 75
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAEducacaoFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro Educacional",
+"group": "IAEducacaoGroup",
+"bindings": {
+"Curso": {
+"type": "Dimension",
+"array": false,
+"label": "Curso"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"ReceitaMensalidades": {
+"type": "Measure",
+"array": false,
+"label": "Receita Mensalidades"
+},
+"ReceitaOutras": {
+"type": "Measure",
+"array": false,
+"label": "Outras Receitas"
+},
+"Inadimplencia": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência (R$)"
+},
+"Bolsas": {
+"type": "Measure",
+"array": false,
+"label": "Bolsas/Descontos (R$)"
+},
+"DespesasPessoal": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Pessoal (R$)"
+},
+"DespesasAdmin": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Admin (R$)"
+},
+"DespesasAcademicas": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Acadêmicas (R$)"
+},
+"OrcamentoReceita": {
+"type": "Measure",
+"array": false,
+"label": "Orçamento Receita"
+}
+},
+"required": [],
+"properties": {
+"MetaInadimplencia": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"MetaMargem": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

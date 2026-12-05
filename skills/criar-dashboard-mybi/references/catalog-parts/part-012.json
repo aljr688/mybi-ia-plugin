@@ -1,0 +1,737 @@
+{
+"IASeguradorasRenovacao": {
+"xml": "CustomItem",
+"displayName": "Renovação e Retenção",
+"group": "IASeguradorasGroup",
+"bindings": {
+"Ramo": {
+"type": "Dimension",
+"array": false,
+"label": "Ramo do Seguro"
+},
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Venda"
+},
+"Corretor": {
+"type": "Dimension",
+"array": false,
+"label": "Corretor/Broker"
+},
+"MotivoChurn": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo do Churn"
+},
+"SegmentoNPS": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento NPS"
+},
+"QtdRenovadas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Renovadas"
+},
+"QtdChurn": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Churn/Canceladas"
+},
+"QtdVencendo30d": {
+"type": "Measure",
+"array": false,
+"label": "A Vencer 30d"
+},
+"QtdVencendo60d": {
+"type": "Measure",
+"array": false,
+"label": "A Vencer 60d"
+},
+"QtdVencendo90d": {
+"type": "Measure",
+"array": false,
+"label": "A Vencer 90d"
+},
+"PremioVenc30d": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio em Risco 30d (R$)"
+},
+"PremioVenc90d": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio em Risco 90d (R$)"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS"
+},
+"QtdContatados": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Contatados"
+},
+"MetaRenovacao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Renovação % (bind)"
+},
+"MetaNPS": {
+"type": "Measure",
+"array": false,
+"label": "Meta NPS (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaRenovacaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"MetaChurnPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"MetaNPSVal": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 35
+},
+"ShowRamos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowChurn": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCorretores": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IASeguradorasResultado": {
+"xml": "CustomItem",
+"displayName": "Resultado Técnico",
+"group": "IASeguradorasGroup",
+"bindings": {
+"Ramo": {
+"type": "Dimension",
+"array": false,
+"label": "Ramo do Seguro"
+},
+"LinhaResultado": {
+"type": "Dimension",
+"array": false,
+"label": "Linha do Resultado"
+},
+"PremioGanho": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio Ganho (R$)"
+},
+"SinistrosRetidos": {
+"type": "Measure",
+"array": false,
+"label": "Sinistros Retidos (R$)"
+},
+"DespComercial": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Comerciais (R$)"
+},
+"DespAdmin": {
+"type": "Measure",
+"array": false,
+"label": "Desp. Administrativas (R$)"
+},
+"RendInvestimentos": {
+"type": "Measure",
+"array": false,
+"label": "Rendim. Investimentos (R$)"
+},
+"ReservaSinistr": {
+"type": "Measure",
+"array": false,
+"label": "Reserva Sinistros (R$)"
+},
+"ReservaIBNR": {
+"type": "Measure",
+"array": false,
+"label": "Reserva IBNR (R$)"
+},
+"ReservaPremio": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio Não Ganho (R$)"
+},
+"TotalReservas": {
+"type": "Measure",
+"array": false,
+"label": "Total Reservas (R$)"
+},
+"MetaCombinedRatio": {
+"type": "Measure",
+"array": false,
+"label": "Meta Combined Ratio % (bind)"
+},
+"MetaLossRatio": {
+"type": "Measure",
+"array": false,
+"label": "Meta Loss Ratio % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaCombinedRatioPct": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 97
+},
+"MetaLossRatioPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 60
+},
+"MetaExpenseRatioPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 38
+},
+"MetaMLRPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 82
+},
+"ShowCombined": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowDRE": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowIndices": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowReservas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IASeguradorasSinistros": {
+"xml": "CustomItem",
+"displayName": "Sinistros e Frequência",
+"group": "IASeguradorasGroup",
+"bindings": {
+"Ramo": {
+"type": "Dimension",
+"array": false,
+"label": "Ramo do Seguro"
+},
+"StatusSinistro": {
+"type": "Dimension",
+"array": false,
+"label": "Status do Sinistro"
+},
+"MotivoRecusa": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo da Recusa"
+},
+"CausaSinistro": {
+"type": "Dimension",
+"array": false,
+"label": "Causa do Sinistro"
+},
+"QtdSinistros": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Sinistros"
+},
+"ValorSinistros": {
+"type": "Measure",
+"array": false,
+"label": "Valor Sinistros (R$)"
+},
+"QtdApolices": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Apólices Ativas"
+},
+"PrazoRegulacao": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Médio Regulação (dias)"
+},
+"ReservaIBNR": {
+"type": "Measure",
+"array": false,
+"label": "Reserva IBNR (R$)"
+},
+"MetaFrequencia": {
+"type": "Measure",
+"array": false,
+"label": "Meta Frequência % (bind)"
+},
+"MetaPrazo": {
+"type": "Measure",
+"array": false,
+"label": "Meta Prazo Dias (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaFrequenciaPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 3.8
+},
+"MetaPrazoDias": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 10
+},
+"AlertaFrequencia": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"AlertaPrazo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 15
+},
+"ShowRamos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowStatus": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowRecusas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"AfinidadeTemporal": {
+"xml": "CustomItem",
+"displayName": "Afinidade Temporal de Produtos",
+"group": "customItemGroup",
+"bindings": {
+"Campo": {
+"type": "Dimension",
+"array": true,
+"label": "Campo / Produto"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data (período)"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor (vendas)"
+},
+"GrupoExtra": {
+"type": "Dimension",
+"array": true,
+"label": "Agrupamento extra (drill)"
+}
+},
+"required": [],
+"properties": {
+"LimiteAltaCob": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.75
+},
+"LimiteMediaCob": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.4
+},
+"LimitePctAlta": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"LimiteAltaConsis": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.75
+},
+"LimiteMediaConsis": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.4
+},
+"LimiteSlopeCresc": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0.1
+},
+"LimiteSlopeDecr": {
+"type": "number",
+"max": 0,
+"runtimeDefault": -0.1
+},
+"MostrarMiniChart": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"MostrarDetalhes": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAAgroMetas": {
+"xml": "CustomItem",
+"displayName": "Metas x Realizado Agro",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"Indicador": {
+"type": "Dimension",
+"array": false,
+"label": "Indicador"
+},
+"Safra": {
+"type": "Dimension",
+"array": false,
+"label": "Safra"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"Planejado": {
+"type": "Measure",
+"array": false,
+"label": "Planejado"
+},
+"Realizado": {
+"type": "Measure",
+"array": false,
+"label": "Realizado"
+},
+"MetaMin": {
+"type": "Measure",
+"array": false,
+"label": "Meta Mínima"
+},
+"MetaMax": {
+"type": "Measure",
+"array": false,
+"label": "Meta Máxima"
+}
+},
+"required": [],
+"properties": {
+"AlertaVar": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1f9d55"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAAgroMoagem": {
+"xml": "CustomItem",
+"displayName": "Boletim de Moagem",
+"group": "IAAgroIndustrialGroup",
+"bindings": {
+"Safra": {
+"type": "Dimension",
+"array": false,
+"label": "Safra"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"ATRRealizado": {
+"type": "Measure",
+"array": false,
+"label": "ATR Realizado"
+},
+"ATRMeta": {
+"type": "Measure",
+"array": false,
+"label": "ATR Meta"
+},
+"TCH": {
+"type": "Measure",
+"array": false,
+"label": "TCH"
+},
+"MoagemDia": {
+"type": "Measure",
+"array": false,
+"label": "Moagem Dia"
+},
+"MoagemDiaMeta": {
+"type": "Measure",
+"array": false,
+"label": "Moagem Dia Meta"
+},
+"MoagemMes": {
+"type": "Measure",
+"array": false,
+"label": "Moagem Mês"
+},
+"MoagemMesMeta": {
+"type": "Measure",
+"array": false,
+"label": "Moagem Mês Meta"
+},
+"MoagemAcum": {
+"type": "Measure",
+"array": false,
+"label": "Moagem Acumulada"
+},
+"MoagemAcumMeta": {
+"type": "Measure",
+"array": false,
+"label": "Meta Acumulada"
+},
+"TempoNormal": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Normal"
+},
+"TempoParada": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Parada"
+},
+"TempoManutencao": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Manutenção"
+}
+},
+"required": [],
+"properties": {
+"MetaATR": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 130
+},
+"MetaEfic": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1f9d55"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0b6b2c"
+}
+},
+"contract": "runtime-metadata"
+}
+}

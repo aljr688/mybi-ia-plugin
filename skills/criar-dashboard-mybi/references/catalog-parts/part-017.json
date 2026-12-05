@@ -1,0 +1,717 @@
+{
+"ItensIACurvaAbc": {
+"xml": "CustomItem",
+"displayName": "Curva ABC",
+"group": "IAGroup",
+"bindings": {
+"Item": {
+"type": "Dimension",
+"array": false,
+"label": "Item"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade (Opcional)"
+},
+"GroupBy": {
+"type": "Dimension",
+"array": true,
+"label": "Agrupamento"
+}
+},
+"required": [],
+"properties": {
+"LimiteClasseA": {
+"type": "number",
+"min": 1,
+"max": 99,
+"runtimeDefault": 80
+},
+"LimiteClasseB": {
+"type": "number",
+"min": 1,
+"max": 99,
+"runtimeDefault": 95
+},
+"ModoCalculo": {
+"type": "string",
+"enum": [
+"valor",
+"quantidade"
+],
+"runtimeDefault": "valor"
+},
+"TopN": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 0
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"BackgroundColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#f5f7fa"
+}
+},
+"contract": "runtime-metadata"
+},
+"CapitalGiro": {
+"xml": "CustomItem",
+"displayName": "Capital de Giro",
+"group": "IAFinanceiroGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "data (Emissão ou Vencimento)"
+},
+"Estoques": {
+"type": "Measure",
+"array": false,
+"label": "Estoques"
+},
+"ContasReceber": {
+"type": "Measure",
+"array": false,
+"label": "Contas a Receber"
+},
+"ContasPagar": {
+"type": "Measure",
+"array": false,
+"label": "Contas a Pagar"
+},
+"ReceitaBruta": {
+"type": "Measure",
+"array": false,
+"label": "Receita Bruta"
+},
+"CMV": {
+"type": "Measure",
+"array": false,
+"label": "CMV"
+}
+},
+"required": [],
+"properties": {
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCiclo": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"LimiteAtencao": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 150000
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a237e"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c62828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+}
+},
+"contract": "runtime-metadata"
+},
+"Endividamento": {
+"xml": "CustomItem",
+"displayName": "Endividamento & Alavancagem",
+"group": "IAFinanceiroGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Credor": {
+"type": "Dimension",
+"array": false,
+"label": "Credor"
+},
+"TipoCredito": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Crédito"
+},
+"AnoVencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Ano Vencimento"
+},
+"SaldoDevedor": {
+"type": "Measure",
+"array": false,
+"label": "Saldo Devedor"
+},
+"JurosPeriodo": {
+"type": "Measure",
+"array": false,
+"label": "Juros no Período"
+},
+"EBITDA": {
+"type": "Measure",
+"array": false,
+"label": "EBITDA"
+},
+"CaixaEquivalentes": {
+"type": "Measure",
+"array": false,
+"label": "Caixa & Equivalentes"
+}
+},
+"required": [],
+"properties": {
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGauges": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowVenc": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"MetaEbitda": {
+"type": "number",
+"min": 0,
+"max": 10,
+"runtimeDefault": 2.5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a237e"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c62828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+}
+},
+"contract": "runtime-metadata"
+},
+"FluxoCaixa": {
+"xml": "CustomItem",
+"displayName": "Fluxo de Caixa",
+"group": "IAFinanceiroGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Plano de Contas"
+},
+"Tipo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Entrada/Saída)"
+},
+"ValorRealizado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Realizado"
+},
+"ValorProjetado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Projetado"
+},
+"SaldoInicial": {
+"type": "Measure",
+"array": false,
+"label": "Saldo Inicial"
+},
+"Situacao": {
+"type": "Dimension",
+"array": false,
+"label": "Situação"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente / Fornecedor"
+},
+"Referencia": {
+"type": "Dimension",
+"array": false,
+"label": "Referência"
+},
+"Descricao": {
+"type": "Dimension",
+"array": false,
+"label": "Descrição"
+},
+"ColunasGrid": {
+"type": "Dimension",
+"array": true,
+"label": "Colunas Adicionais do Grid"
+}
+},
+"required": [
+"Data",
+"Tipo",
+"ValorRealizado"
+],
+"properties": {
+"Layout": {
+"type": "string",
+"enum": [
+"FluxoCaixa",
+"Classico"
+],
+"runtimeDefault": "FluxoCaixa"
+},
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"HidePlanoContas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": false
+},
+"ModoExibicao": {
+"type": "string",
+"enum": [
+"PeriodoCompleto",
+"UltimoMes"
+],
+"runtimeDefault": "PeriodoCompleto"
+},
+"TipoData": {
+"type": "string",
+"enum": [
+"Emissao",
+"Vencimento",
+"Quitacao"
+],
+"runtimeDefault": "Emissao"
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a237e"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c62828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"ShowCardsSaldo": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": false
+},
+"Granularidade": {
+"type": "string",
+"enum": [
+"Mes",
+"Dia"
+],
+"runtimeDefault": "Mes"
+},
+"ShowDonut": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": false
+},
+"ShowLancamentos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": false
+},
+"MaxLancamentos": {
+"type": "number",
+"min": 1,
+"max": 100,
+"runtimeDefault": 5
+},
+"TituloLancamentos": {
+"type": "string",
+"runtimeDefault": ""
+},
+"ColunasLancamentos": {
+"type": "string",
+"runtimeDefault": "[\"data\",\"tipo\",\"cliente\",\"referencia\",\"descricao\",\"extras\",\"situacao\",\"debito\",\"credito\",\"saldo\"]"
+},
+"PendingColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#f5a623"
+}
+},
+"contract": "runtime-metadata",
+"dateBindings": [
+"Data"
+],
+"notes": [
+"Tipo: Entrada ou Saída conforme a fonte real.",
+"ValorProjetado e SaldoInicial são opcionais; não inventar valores.",
+"Confirmar emissão/vencimento/quitação e granularidade da data.",
+"SaldoInicial não compõe o card legado Saldo Acumulado.",
+"Recursos opcionais só devem ser ligados com seus vínculos disponíveis."
+]
+},
+"OrcadoRealizado": {
+"xml": "CustomItem",
+"displayName": "Orçado vs Realizado",
+"group": "IAFinanceiroGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"CentroCusto": {
+"type": "Dimension",
+"array": false,
+"label": "Centro de Custo"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Tipo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo (Receita/Custo)"
+},
+"ValorOrcado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Orçado"
+},
+"ValorRealizado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Realizado"
+},
+"ValorForecast": {
+"type": "Measure",
+"array": false,
+"label": "Forecast (opcional)"
+},
+"DimensoesGrupo": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensões extras (drill)"
+}
+},
+"required": [],
+"properties": {
+"ShowCards": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowBarras": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"LimiteAtencao": {
+"type": "number",
+"min": 1,
+"max": 50,
+"runtimeDefault": 10
+},
+"LimiteEstouro": {
+"type": "number",
+"min": 1,
+"max": 100,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a237e"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c62828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+}
+},
+"contract": "runtime-metadata"
+},
+"CentroCirurgico": {
+"xml": "CustomItem",
+"displayName": "Centro Cirúrgico",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Sala": {
+"type": "Dimension",
+"array": false,
+"label": "Sala Cirúrgica"
+},
+"Especialidade": {
+"type": "Dimension",
+"array": false,
+"label": "Especialidade"
+},
+"QtdCirurgias": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Cirurgias"
+},
+"HorasDisponiveis": {
+"type": "Measure",
+"array": false,
+"label": "Horas Disponíveis"
+},
+"HorasOcupadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Ocupadas"
+},
+"Cancelamentos": {
+"type": "Measure",
+"array": false,
+"label": "Cancelamentos"
+},
+"AtrasoMedio": {
+"type": "Measure",
+"array": false,
+"label": "Atraso Médio (min)"
+},
+"Complicacoes": {
+"type": "Measure",
+"array": false,
+"label": "Complicações"
+},
+"Suspensoes": {
+"type": "Measure",
+"array": false,
+"label": "Suspensões"
+}
+},
+"required": [],
+"properties": {
+"MetaOcupacaoSala": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"MetaAtraso": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"FarmaciaEstoque": {
+"xml": "CustomItem",
+"displayName": "Farmácia & Estoque",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Medicamento": {
+"type": "Dimension",
+"array": false,
+"label": "Medicamento/Insumo"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Estoque": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. em Estoque"
+},
+"EstoqueMinimo": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Mínimo"
+},
+"ConsumoMedioDia": {
+"type": "Measure",
+"array": false,
+"label": "Consumo Médio/Dia"
+},
+"ValorUnitario": {
+"type": "Measure",
+"array": false,
+"label": "Valor Unitário (R$)"
+},
+"DiasValidade": {
+"type": "Measure",
+"array": false,
+"label": "Dias p/ Vencimento"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

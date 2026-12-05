@@ -1,0 +1,699 @@
+{
+"IAProjetosPortfolio": {
+"xml": "CustomItem",
+"displayName": "Portfólio de Projetos",
+"group": "IAProjetosGroup",
+"bindings": {
+"NomeProjeto": {
+"type": "Dimension",
+"array": false,
+"label": "Projeto"
+},
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área"
+},
+"Gestor": {
+"type": "Dimension",
+"array": false,
+"label": "Gestor"
+},
+"StatusRAG": {
+"type": "Dimension",
+"array": false,
+"label": "Status RAG"
+},
+"PercAvanco": {
+"type": "Measure",
+"array": false,
+"label": "Avanço %"
+},
+"PercBudget": {
+"type": "Measure",
+"array": false,
+"label": "Budget Consumido %"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias Atraso"
+},
+"BudgetTotal": {
+"type": "Measure",
+"array": false,
+"label": "Budget Total"
+},
+"BudgetRealizado": {
+"type": "Measure",
+"array": false,
+"label": "Budget Realizado"
+}
+},
+"required": [],
+"properties": {
+"AlertaAtrasoMin": {
+"type": "number",
+"min": 0,
+"max": 90,
+"runtimeDefault": 5
+},
+"AlertaAtrasoMax": {
+"type": "number",
+"min": 0,
+"max": 180,
+"runtimeDefault": 15
+},
+"AlertaBudgetPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#006064"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAProjetosRecursos": {
+"xml": "CustomItem",
+"displayName": "Recursos & Alocação",
+"group": "IAProjetosGroup",
+"bindings": {
+"Colaborador": {
+"type": "Dimension",
+"array": false,
+"label": "Colaborador"
+},
+"NomeProjeto": {
+"type": "Dimension",
+"array": false,
+"label": "Projeto"
+},
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área"
+},
+"PercAlocacao": {
+"type": "Measure",
+"array": false,
+"label": "Alocação %"
+},
+"HorasPlaneadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Planejadas"
+},
+"HorasConsumidas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Consumidas"
+}
+},
+"required": [],
+"properties": {
+"AlertaOver": {
+"type": "number",
+"min": 50,
+"max": 200,
+"runtimeDefault": 100
+},
+"MetaUtil": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAProjetosSquads": {
+"xml": "CustomItem",
+"displayName": "Squads & Desenvolvimento",
+"group": "IAProjetosGroup",
+"bindings": {
+"Squad": {
+"type": "Dimension",
+"array": false,
+"label": "Squad"
+},
+"Sprint": {
+"type": "Dimension",
+"array": false,
+"label": "Sprint"
+},
+"TipoItem": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Item"
+},
+"Velocity": {
+"type": "Measure",
+"array": false,
+"label": "Velocity"
+},
+"PercCompletion": {
+"type": "Measure",
+"array": false,
+"label": "Completion %"
+},
+"BugsCriticos": {
+"type": "Measure",
+"array": false,
+"label": "Bugs Críticos"
+},
+"Deploys": {
+"type": "Measure",
+"array": false,
+"label": "Deploys"
+},
+"CycleTime": {
+"type": "Measure",
+"array": false,
+"label": "Cycle Time (dias)"
+},
+"PontosPlaneados": {
+"type": "Measure",
+"array": false,
+"label": "Pontos Planejados"
+},
+"PontosEntregues": {
+"type": "Measure",
+"array": false,
+"label": "Pontos Entregues"
+}
+},
+"required": [],
+"properties": {
+"MetaVelocity": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 35
+},
+"AlertaBugs": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAProjetosTimesheet": {
+"xml": "CustomItem",
+"displayName": "Timesheet & Horas",
+"group": "IAProjetosGroup",
+"bindings": {
+"Colaborador": {
+"type": "Dimension",
+"array": false,
+"label": "Colaborador"
+},
+"NomeProjeto": {
+"type": "Dimension",
+"array": false,
+"label": "Projeto"
+},
+"TipoAtividade": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Atividade"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"HorasLancadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Lançadas"
+},
+"HorasPlaneadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Planejadas"
+},
+"DesvioHoras": {
+"type": "Measure",
+"array": false,
+"label": "Desvio Horas"
+}
+},
+"required": [],
+"properties": {
+"AlertaDesvio": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#37474f"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"RelatorioComissao": {
+"xml": "CustomItem",
+"displayName": "Relatório de Comissão",
+"group": "IARepresentantesGroup",
+"bindings": {
+"Titulo": {
+"type": "Dimension",
+"array": false,
+"label": "Título"
+},
+"Parcela": {
+"type": "Dimension",
+"array": false,
+"label": "Parcela"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"DataEmissao": {
+"type": "Dimension",
+"array": false,
+"label": "Data Emissão"
+},
+"DataPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Data Pagamento"
+},
+"ValorBruto": {
+"type": "Measure",
+"array": false,
+"label": "Valor Bruto"
+},
+"ComissaoLiquida": {
+"type": "Measure",
+"array": false,
+"label": "Comissão Líquida"
+},
+"PctComissaoMedia": {
+"type": "Measure",
+"array": false,
+"label": "% Comissão Média"
+}
+},
+"required": [],
+"properties": {
+"FiltroMes": {
+"type": "string",
+"enum": [
+"MesAtual",
+"MesAnterior",
+"Todos"
+],
+"runtimeDefault": "MesAtual"
+},
+"AlertaPctBaixo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"AlertaPctAlto": {
+"type": "number",
+"min": 0,
+"max": 1000,
+"runtimeDefault": 100
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"IARHClima": {
+"xml": "CustomItem",
+"displayName": "Clima & Engajamento",
+"group": "IARHGroup",
+"bindings": {
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área"
+},
+"Dimensao": {
+"type": "Dimension",
+"array": false,
+"label": "Dimensão do Clima"
+},
+"MotivoSaida": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo de Saída"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"eNPS": {
+"type": "Measure",
+"array": false,
+"label": "eNPS"
+},
+"Promotores": {
+"type": "Measure",
+"array": false,
+"label": "Promotores %"
+},
+"Neutros": {
+"type": "Measure",
+"array": false,
+"label": "Neutros %"
+},
+"Detratores": {
+"type": "Measure",
+"array": false,
+"label": "Detratores %"
+},
+"TurnoverPct": {
+"type": "Measure",
+"array": false,
+"label": "Turnover %"
+},
+"QtdDesligamentos": {
+"type": "Measure",
+"array": false,
+"label": "Desligamentos"
+},
+"NotaClima": {
+"type": "Measure",
+"array": false,
+"label": "Nota do Clima"
+},
+"PercParticipacao": {
+"type": "Measure",
+"array": false,
+"label": "Participação %"
+}
+},
+"required": [],
+"properties": {
+"MetaeNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 40
+},
+"AlertaTurnover": {
+"type": "number",
+"min": 0,
+"max": 20,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IARHDesempenho": {
+"xml": "CustomItem",
+"displayName": "Desempenho & Avaliação",
+"group": "IARHGroup",
+"bindings": {
+"Colaborador": {
+"type": "Dimension",
+"array": false,
+"label": "Colaborador"
+},
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor"
+},
+"Cargo": {
+"type": "Dimension",
+"array": false,
+"label": "Cargo"
+},
+"CicloAval": {
+"type": "Dimension",
+"array": false,
+"label": "Ciclo de Avaliação"
+},
+"NotaAvaliacao": {
+"type": "Measure",
+"array": false,
+"label": "Nota de Avaliação"
+},
+"PercMetas": {
+"type": "Measure",
+"array": false,
+"label": "Atingimento de Metas (%)"
+},
+"DiasUltAtuPDI": {
+"type": "Measure",
+"array": false,
+"label": "Dias sem atualizar PDI"
+},
+"QtdAvaliados": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Avaliados"
+}
+},
+"required": [],
+"properties": {
+"NotaMinima": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 2
+},
+"NotaCritica": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 1.5
+},
+"MetaMetas": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"AlertaPDIDias": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 90
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IARHEscalas": {
+"xml": "CustomItem",
+"displayName": "Escalas & Cobertura",
+"group": "IARHGroup",
+"bindings": {
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria Profissional"
+},
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"QtdEfetivo": {
+"type": "Measure",
+"array": false,
+"label": "Efetivo Presente"
+},
+"QtdEscala": {
+"type": "Measure",
+"array": false,
+"label": "Previsto na Escala"
+},
+"HorasExtras": {
+"type": "Measure",
+"array": false,
+"label": "Horas Extras"
+},
+"Ausencias": {
+"type": "Measure",
+"array": false,
+"label": "Ausências"
+},
+"BancoHoras": {
+"type": "Measure",
+"array": false,
+"label": "Banco de Horas"
+},
+"MetaCobertura": {
+"type": "Measure",
+"array": false,
+"label": "Meta Cobertura %"
+}
+},
+"required": [],
+"properties": {
+"MetaCoberturaGlobal": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"AlertaCoberturaMin": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"AlertaHEMax": {
+"type": "number",
+"min": 0,
+"max": 200,
+"runtimeDefault": 20
+},
+"ShowMapa": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0e6655"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+}
+}

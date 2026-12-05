@@ -1,4 +1,4 @@
-# MyBI IA — Claude público 0.1.26
+# MyBI IA — Claude público 0.1.27
 
 Distribuição para o catálogo Claude, baseada na skill 0.1.25. Catálogo completo de geração, exemplos e regras preservados; inventário da toolbar resumido. Sem scripts incluídos. Não comprova aprovação do catálogo nem validação de dashboards no MyBI.
 

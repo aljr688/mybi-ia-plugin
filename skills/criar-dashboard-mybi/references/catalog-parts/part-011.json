@@ -1,0 +1,704 @@
+{
+"IAPostosOperacional": {
+"xml": "CustomItem",
+"displayName": "Operacional — Fluxo",
+"group": "IAPostosGroup",
+"bindings": {
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"DiaSemana": {
+"type": "Dimension",
+"array": false,
+"label": "Dia da Semana"
+},
+"Colaborador": {
+"type": "Dimension",
+"array": false,
+"label": "Colaborador"
+},
+"Servico": {
+"type": "Dimension",
+"array": false,
+"label": "Serviço"
+},
+"QtdVeiculos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Veículos"
+},
+"TempoMedioAtend": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Médio Atend. (min)"
+},
+"TempoEspera": {
+"type": "Measure",
+"array": false,
+"label": "Tempo de Espera (min)"
+},
+"QtdAtendimentos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Atendimentos"
+},
+"FaturamentoServicos": {
+"type": "Measure",
+"array": false,
+"label": "Fat. Serviços (R$)"
+},
+"NivelSatisfacao": {
+"type": "Measure",
+"array": false,
+"label": "Nível de Satisfação (1-5)"
+},
+"QtdFuncionarios": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Funcionários"
+}
+},
+"required": [],
+"properties": {
+"MetaTempoAtend": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 3
+},
+"MetaSatisfacao": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 4.5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesCardapio": {
+"xml": "CustomItem",
+"displayName": "Cardápio & Mix de Produtos",
+"group": "IARestaurantesGroup",
+"bindings": {
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"QtdVendida": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Vendida"
+},
+"Receita": {
+"type": "Measure",
+"array": false,
+"label": "Receita (R$)"
+},
+"PercMargem": {
+"type": "Measure",
+"array": false,
+"label": "Margem (%)"
+},
+"DiasUltimaVenda": {
+"type": "Measure",
+"array": false,
+"label": "Dias s/ venda (opcl)"
+},
+"CurvaABC": {
+"type": "Dimension",
+"array": false,
+"label": "Curva ABC (A/B/C) (opcl)"
+}
+},
+"required": [],
+"properties": {
+"DiasInativo": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 30
+},
+"TopProdutos": {
+"type": "number",
+"min": 3,
+"max": 20,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8673c"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07070"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8a000"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesCMV": {
+"xml": "CustomItem",
+"displayName": "CMV — Custo da Mercadoria Vendida",
+"group": "IARestaurantesGroup",
+"bindings": {
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"CMVValor": {
+"type": "Measure",
+"array": false,
+"label": "CMV Valor (R$)"
+},
+"MetaCMVPct": {
+"type": "Measure",
+"array": false,
+"label": "Meta CMV (%)"
+},
+"CMVPct": {
+"type": "Measure",
+"array": false,
+"label": "CMV % Realizado"
+},
+"Desperdicio": {
+"type": "Measure",
+"array": false,
+"label": "Desperdício (R$) (opcl)"
+},
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês (opcl)"
+},
+"EficienciaCompra": {
+"type": "Measure",
+"array": false,
+"label": "Eficiência Compras % (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MetaCMVGlobal": {
+"type": "number",
+"min": 1,
+"max": 100,
+"runtimeDefault": 35
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2d6a4f"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8a000"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#d46060"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesDelivery": {
+"xml": "CustomItem",
+"displayName": "Delivery & Plataformas",
+"group": "IARestaurantesGroup",
+"bindings": {
+"Plataforma": {
+"type": "Dimension",
+"array": false,
+"label": "Plataforma"
+},
+"Pedidos": {
+"type": "Measure",
+"array": false,
+"label": "Pedidos"
+},
+"Faturamento": {
+"type": "Measure",
+"array": false,
+"label": "Faturamento Bruto (R$)"
+},
+"TaxaPct": {
+"type": "Measure",
+"array": false,
+"label": "Taxa Plataforma (%)"
+},
+"TempoEntrega": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Entrega min (opcl)"
+},
+"Avaliacao": {
+"type": "Measure",
+"array": false,
+"label": "Avaliação 0-5 (opcl)"
+},
+"PedidosCancelados": {
+"type": "Measure",
+"array": false,
+"label": "Pedidos Cancelados (opcl)"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+},
+"SecondaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8356d"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesOperacional": {
+"xml": "CustomItem",
+"displayName": "Operacional & Giro de Mesas",
+"group": "IARestaurantesGroup",
+"bindings": {
+"Horario": {
+"type": "Dimension",
+"array": false,
+"label": "Horário"
+},
+"OcupacaoMesas": {
+"type": "Measure",
+"array": false,
+"label": "Ocupação (% ou qtd)"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período (opcl)"
+},
+"MesasTotal": {
+"type": "Measure",
+"array": false,
+"label": "Mesas Total (opcl)"
+},
+"TaxaOcupacao": {
+"type": "Measure",
+"array": false,
+"label": "Taxa Ocupação % (opcl)"
+},
+"TempoMedioMesa": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Médio Mesa min (opcl)"
+},
+"GiroMesa": {
+"type": "Measure",
+"array": false,
+"label": "Giro Mesa/dia (opcl)"
+},
+"GiroPeriodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período Giro (opcl)"
+},
+"GiroValor": {
+"type": "Measure",
+"array": false,
+"label": "Giro no Período (opcl)"
+},
+"TempoPedido": {
+"type": "Measure",
+"array": false,
+"label": "Pedido→Cozinha min (opcl)"
+},
+"TempoPrep": {
+"type": "Measure",
+"array": false,
+"label": "Preparo médio min (opcl)"
+},
+"TempoRefeicao": {
+"type": "Measure",
+"array": false,
+"label": "Refeição+Conta min (opcl)"
+},
+"TempoLimpeza": {
+"type": "Measure",
+"array": false,
+"label": "Limpeza de mesa min (opcl)"
+}
+},
+"required": [],
+"properties": {
+"MesasTotaisConfig": {
+"type": "number",
+"min": 1,
+"max": 500,
+"runtimeDefault": 28
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6fa8"
+},
+"SecondaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#d45c2a"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8a000"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesSatisfacao": {
+"xml": "CustomItem",
+"displayName": "Satisfação & NPS",
+"group": "IARestaurantesGroup",
+"bindings": {
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS Score"
+},
+"AvaliacaoGoogle": {
+"type": "Measure",
+"array": false,
+"label": "Avaliação Google (opcl)"
+},
+"QtdAvalGoogle": {
+"type": "Measure",
+"array": false,
+"label": "Qtd Aval. Google (opcl)"
+},
+"AvaliacaoIfood": {
+"type": "Measure",
+"array": false,
+"label": "Avaliação iFood (opcl)"
+},
+"Reclamacoes": {
+"type": "Measure",
+"array": false,
+"label": "Total Reclamações (opcl)"
+},
+"TempoResposta": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Resposta horas (opcl)"
+},
+"Promotores": {
+"type": "Measure",
+"array": false,
+"label": "% Promotores NPS (opcl)"
+},
+"Neutros": {
+"type": "Measure",
+"array": false,
+"label": "% Neutros NPS (opcl)"
+},
+"Detratores": {
+"type": "Measure",
+"array": false,
+"label": "% Detratores NPS (opcl)"
+},
+"TipoReclamacao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo Reclamação (opcl)"
+},
+"QtdReclamacao": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Reclamações (opcl)"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c8a000"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#d46060"
+},
+"AlertaColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e8673c"
+}
+},
+"contract": "runtime-metadata"
+},
+"RestaurantesVendas": {
+"xml": "CustomItem",
+"displayName": "Vendas & Receita",
+"group": "IARestaurantesGroup",
+"bindings": {
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Venda"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período (Café/Almoço...)"
+},
+"FormaPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Forma de Pagamento"
+},
+"Faturamento": {
+"type": "Measure",
+"array": false,
+"label": "Faturamento (R$)"
+},
+"Pedidos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Pedidos"
+},
+"TicketMedio": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Médio (opcl)"
+},
+"FaturamentoAnt": {
+"type": "Measure",
+"array": false,
+"label": "Faturamento Ant. (opcl)"
+}
+},
+"required": [],
+"properties": {
+"TituloRelatorio": {
+"type": "string",
+"runtimeDefault": "Vendas & Receita"
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c85c3a"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2e7d32"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+}
+},
+"contract": "runtime-metadata"
+},
+"IASeguradorasCarteira": {
+"xml": "CustomItem",
+"displayName": "Carteira de Apólices",
+"group": "IASeguradorasGroup",
+"bindings": {
+"Ramo": {
+"type": "Dimension",
+"array": false,
+"label": "Ramo do Seguro"
+},
+"Canal": {
+"type": "Dimension",
+"array": false,
+"label": "Canal de Venda"
+},
+"Corretor": {
+"type": "Dimension",
+"array": false,
+"label": "Corretor/Broker"
+},
+"MotivoCancel": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Cancelamento"
+},
+"FaixaInadimpl": {
+"type": "Dimension",
+"array": false,
+"label": "Faixa Inadimplência"
+},
+"PremioEmitido": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio Emitido (R$)"
+},
+"QtdApolices": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Apólices Ativas"
+},
+"QtdRenovadas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Renovadas"
+},
+"QtdCanceladas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Canceladas"
+},
+"QtdVencendo30d": {
+"type": "Measure",
+"array": false,
+"label": "Apólices Vencendo 30d"
+},
+"PremioEmRisco": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio em Risco (R$)"
+},
+"LTV": {
+"type": "Measure",
+"array": false,
+"label": "LTV Médio (R$)"
+},
+"PremioInadimpl": {
+"type": "Measure",
+"array": false,
+"label": "Prêmio Inadimplente (R$)"
+},
+"MetaRenovacao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Renovação % (bind)"
+}
+},
+"required": [],
+"properties": {
+"MetaRenovacaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 80
+},
+"MetaCancelamentoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"MetaInadimplPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 3
+},
+"ShowRamos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCorretores": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowCancelamentos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowInadimplencia": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

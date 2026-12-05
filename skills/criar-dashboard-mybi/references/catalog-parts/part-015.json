@@ -1,0 +1,738 @@
+{
+"KPIProdutividadeEquipe": {
+"xml": "CustomItem",
+"displayName": "Produtividade da Equipe",
+"group": "IAContabilGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"Colaborador": {
+"type": "Dimension",
+"array": false,
+"label": "Colaborador"
+},
+"Cargo": {
+"type": "Dimension",
+"array": false,
+"label": "Cargo"
+},
+"ClientesResponsavel": {
+"type": "Measure",
+"array": false,
+"label": "Clientes Responsável"
+},
+"ObrigacoesEntregues": {
+"type": "Measure",
+"array": false,
+"label": "Obrigações Entregues"
+},
+"ObrigacoesTotal": {
+"type": "Measure",
+"array": false,
+"label": "Total Obrigações"
+},
+"HorasLancadas": {
+"type": "Measure",
+"array": false,
+"label": "Horas Lançadas"
+},
+"RetrabalhosPct": {
+"type": "Measure",
+"array": false,
+"label": "Retrabalhos %"
+},
+"SatisfacaoMedia": {
+"type": "Measure",
+"array": false,
+"label": "Satisfação Média (0-10)"
+}
+},
+"required": [],
+"properties": {
+"AlertaRetrabalho": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"MetaSatisfacao": {
+"type": "number",
+"min": 0,
+"max": 10,
+"runtimeDefault": 8.5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"KPIQualidadeSLA": {
+"xml": "CustomItem",
+"displayName": "Qualidade & SLA",
+"group": "IAContabilGroup",
+"bindings": {
+"Mes": {
+"type": "Dimension",
+"array": false,
+"label": "Mês"
+},
+"Obrigacao": {
+"type": "Dimension",
+"array": false,
+"label": "Obrigação"
+},
+"Tipo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo"
+},
+"Responsavel": {
+"type": "Dimension",
+"array": false,
+"label": "Responsável"
+},
+"DataVencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data Vencimento"
+},
+"DataEntrega": {
+"type": "Dimension",
+"array": false,
+"label": "Data Entrega"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias Atraso"
+},
+"Retrabalho": {
+"type": "Dimension",
+"array": false,
+"label": "Retrabalho (S/N)"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+}
+},
+"required": [],
+"properties": {
+"AlertaAtrasoMax": {
+"type": "number",
+"min": 1,
+"max": 30,
+"runtimeDefault": 3
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#0f4c81"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"Correlacao": {
+"xml": "CustomItem",
+"displayName": "Correlação de Pearson",
+"group": "customItemGroup",
+"bindings": {
+"Dimensao": {
+"type": "Dimension",
+"array": true,
+"label": "Dimensão (linhas)"
+},
+"MedidaX": {
+"type": "Measure",
+"array": false,
+"label": "Medida X (1ª variável)"
+},
+"MedidaY": {
+"type": "Measure",
+"array": false,
+"label": "Medida Y (2ª variável)"
+},
+"GrupoExtra": {
+"type": "Dimension",
+"array": true,
+"label": "Agrupamento extra (drill)"
+}
+},
+"required": [],
+"properties": {
+"LimiteForte": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.7
+},
+"LimiteMod": {
+"type": "number",
+"min": 0,
+"max": 1,
+"runtimeDefault": 0.4
+},
+"MostrarScatter": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"MostrarDetalhes": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#5470C6"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#EE6666"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#91CC75"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesEconomia": {
+"xml": "CustomItem",
+"displayName": "Mapa de Economia",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Comprador": {
+"type": "Dimension",
+"array": false,
+"label": "Comprador"
+},
+"NumeroCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Cotação"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"EconomiaPotencial": {
+"type": "Measure",
+"array": false,
+"label": "Economia Potencial"
+},
+"EconomiaCapturada": {
+"type": "Measure",
+"array": false,
+"label": "Economia Capturada"
+},
+"EconomiaPerda": {
+"type": "Measure",
+"array": false,
+"label": "Economia Perdida"
+},
+"PercEconomia": {
+"type": "Measure",
+"array": false,
+"label": "% Economia"
+}
+},
+"required": [],
+"properties": {
+"MetaEconomia": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 8
+},
+"AlertaPerda": {
+"type": "number",
+"min": 0,
+"max": 100000,
+"runtimeDefault": 5000
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesFornecedores": {
+"xml": "CustomItem",
+"displayName": "Comparativo de Fornecedores",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"Fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "Fornecedor"
+},
+"NumeroCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Cotação"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"UltimaCompra": {
+"type": "Dimension",
+"array": false,
+"label": "Última Compra"
+},
+"ScorePreco": {
+"type": "Measure",
+"array": false,
+"label": "Score Preço"
+},
+"ScorePrazo": {
+"type": "Measure",
+"array": false,
+"label": "Score Prazo"
+},
+"ScoreQualidade": {
+"type": "Measure",
+"array": false,
+"label": "Score Qualidade"
+},
+"ScoreResposta": {
+"type": "Measure",
+"array": false,
+"label": "Score Resposta"
+},
+"PrazoEntregaDias": {
+"type": "Measure",
+"array": false,
+"label": "Prazo Entrega (dias)"
+}
+},
+"required": [],
+"properties": {
+"PesoPreco": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 30
+},
+"PesoPrazo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 25
+},
+"PesoQualidade": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 25
+},
+"PesoResposta": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"AlertaPrazo": {
+"type": "number",
+"min": 0,
+"max": 60,
+"runtimeDefault": 10
+},
+"ScoreMinimo": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesHistorico": {
+"xml": "CustomItem",
+"displayName": "Histórico de Preços",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"Item": {
+"type": "Dimension",
+"array": false,
+"label": "Item"
+},
+"Fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "Fornecedor"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"PrecoUnitario": {
+"type": "Measure",
+"array": false,
+"label": "Preço Unitário"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+}
+},
+"required": [],
+"properties": {
+"AlertaAlta": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 10
+},
+"AlertaQueda": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#37474f"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesMenorPreco": {
+"xml": "CustomItem",
+"displayName": "Menor Preço por Item",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"Item": {
+"type": "Dimension",
+"array": false,
+"label": "Item"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Fornecedor": {
+"type": "Dimension",
+"array": false,
+"label": "Fornecedor"
+},
+"Vencedor": {
+"type": "Dimension",
+"array": false,
+"label": "Vencedor (S/N)"
+},
+"Quantidade": {
+"type": "Measure",
+"array": false,
+"label": "Quantidade"
+},
+"PrecoUnitario": {
+"type": "Measure",
+"array": false,
+"label": "Preço Unitário"
+},
+"PrecoTotal": {
+"type": "Measure",
+"array": false,
+"label": "Preço Total"
+},
+"EconomiaPct": {
+"type": "Measure",
+"array": false,
+"label": "Economia %"
+},
+"ValorMinimoFornecedor": {
+"type": "Measure",
+"array": false,
+"label": "Valor Mínimo por Fornecedor"
+}
+},
+"required": [],
+"properties": {
+"AlertaEconomia": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesResumo": {
+"xml": "CustomItem",
+"displayName": "Resumo de Cotações",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"NumeroCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Cotação"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Comprador": {
+"type": "Dimension",
+"array": false,
+"label": "Comprador"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Periodo": {
+"type": "Dimension",
+"array": false,
+"label": "Período"
+},
+"ValorCotado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Cotado"
+},
+"ValorAprovado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Aprovado"
+},
+"Economia": {
+"type": "Measure",
+"array": false,
+"label": "Economia"
+},
+"SLADias": {
+"type": "Measure",
+"array": false,
+"label": "SLA (dias)"
+},
+"QtdFornecedores": {
+"type": "Measure",
+"array": false,
+"label": "Qtd Fornecedores"
+}
+},
+"required": [],
+"properties": {
+"MetaEconomia": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 8
+},
+"AlertaSLA": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 3
+},
+"AlertaPendentes": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 20
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#795548"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IACotacoesStatus": {
+"xml": "CustomItem",
+"displayName": "Status das Cotações",
+"group": "IACotacoesOrcamentosGroup",
+"bindings": {
+"NumeroCotacao": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Cotação"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Comprador": {
+"type": "Dimension",
+"array": false,
+"label": "Comprador"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"DiasAberta": {
+"type": "Measure",
+"array": false,
+"label": "Dias em Aberto"
+},
+"SLAMeta": {
+"type": "Measure",
+"array": false,
+"label": "SLA Meta (dias)"
+},
+"ValorCotado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Cotado"
+}
+},
+"required": [],
+"properties": {
+"SLAPadrao": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 3
+},
+"AlertaVencidas": {
+"type": "number",
+"min": 0,
+"max": 50,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+}
+}

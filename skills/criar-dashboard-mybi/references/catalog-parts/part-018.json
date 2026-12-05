@@ -1,0 +1,669 @@
+{
+"FaturamentoTISS": {
+"xml": "CustomItem",
+"displayName": "Faturamento & TISS",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Convenio": {
+"type": "Dimension",
+"array": false,
+"label": "Convênio"
+},
+"TipoGlosa": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Glosa"
+},
+"Competencia": {
+"type": "Dimension",
+"array": false,
+"label": "Competência"
+},
+"ValorProduzido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Produzido (R$)"
+},
+"ValorFaturado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Faturado (R$)"
+},
+"ValorGlosado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Glosado (R$)"
+},
+"ValorRecebido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Recebido (R$)"
+},
+"ValorPendente": {
+"type": "Measure",
+"array": false,
+"label": "Valor Pendente (R$)"
+},
+"QtdGuias": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Guias"
+}
+},
+"required": [],
+"properties": {
+"MetaGlosa": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"ValueUnit": {
+"type": "string",
+"enum": [
+"number",
+"seconds",
+"minutes",
+"hours"
+],
+"runtimeDefault": "number"
+},
+"DurationStyle": {
+"type": "string",
+"enum": [
+"short",
+"full",
+"clock",
+"hhmm"
+],
+"runtimeDefault": "clock"
+}
+},
+"contract": "runtime-metadata"
+},
+"GestaoLeitos": {
+"xml": "CustomItem",
+"displayName": "Gestão de Leitos",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Data": {
+"type": "Dimension",
+"array": false,
+"label": "Data"
+},
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor"
+},
+"Ala": {
+"type": "Dimension",
+"array": false,
+"label": "Ala"
+},
+"NumeroLeito": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Leito"
+},
+"StatusLeito": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"HorasInternacao": {
+"type": "Measure",
+"array": false,
+"label": "Horas Internação"
+},
+"HorasLimpeza": {
+"type": "Measure",
+"array": false,
+"label": "Horas Limpeza"
+},
+"AltasPendentes": {
+"type": "Measure",
+"array": false,
+"label": "Altas Pendentes"
+},
+"MetaOcupacaoPct": {
+"type": "Measure",
+"array": false,
+"label": "Meta Ocupação %"
+},
+"MetaTempoPerm": {
+"type": "Measure",
+"array": false,
+"label": "Meta Tempo Perm. (dias)"
+}
+},
+"required": [],
+"properties": {
+"DiasAnalise": {
+"type": "number",
+"min": 1,
+"max": 365,
+"runtimeDefault": 30
+},
+"MetaOcupacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 85
+},
+"AlertaOcupacao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"AlertaLimpeza": {
+"type": "number",
+"min": 0,
+"max": 24,
+"runtimeDefault": 2
+},
+"ShowMapa": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowGrafico": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowAlertas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowPrevisao": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+}
+},
+"contract": "runtime-metadata"
+},
+"IndicadoresAssistenciais": {
+"xml": "CustomItem",
+"displayName": "Indicadores Assistenciais",
+"group": "IAHospitalarGroup",
+"bindings": {
+"DataOp": {
+"type": "Dimension",
+"array": false,
+"label": "Data (Operacional)"
+},
+"AlaOp": {
+"type": "Dimension",
+"array": false,
+"label": "Ala (Operacional)"
+},
+"MotivoCancelamento": {
+"type": "Dimension",
+"array": false,
+"label": "Motivo Cancelamento"
+},
+"TempoPortaLeito": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Porta-Leito (min)"
+},
+"TempoPortaMedico": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Porta-Médico (min)"
+},
+"CancelamentoCirurg": {
+"type": "Measure",
+"array": false,
+"label": "Cancelamentos Cirúrgicos"
+},
+"TotalCirurgias": {
+"type": "Measure",
+"array": false,
+"label": "Total Cirurgias"
+},
+"GiroLeito": {
+"type": "Measure",
+"array": false,
+"label": "Giro de Leito"
+},
+"MetaGiroLeito": {
+"type": "Measure",
+"array": false,
+"label": "Meta Giro Leito (binding)"
+},
+"MetaPortaLeito": {
+"type": "Measure",
+"array": false,
+"label": "Meta Porta-Leito min (bind)"
+},
+"DataQual": {
+"type": "Dimension",
+"array": false,
+"label": "Data (Qualidade)"
+},
+"AlaQual": {
+"type": "Dimension",
+"array": false,
+"label": "Ala (Qualidade)"
+},
+"CID": {
+"type": "Dimension",
+"array": false,
+"label": "CID (Reinternação)"
+},
+"TipoIRAS": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo IRAS"
+},
+"Trimestre": {
+"type": "Dimension",
+"array": false,
+"label": "Trimestre"
+},
+"Reinternacao30d": {
+"type": "Measure",
+"array": false,
+"label": "Reinternações 30d"
+},
+"TotalAltas": {
+"type": "Measure",
+"array": false,
+"label": "Total de Altas"
+},
+"CasosIRAS": {
+"type": "Measure",
+"array": false,
+"label": "Casos IRAS"
+},
+"PacientesDia": {
+"type": "Measure",
+"array": false,
+"label": "Pacientes-dia"
+},
+"Obitos": {
+"type": "Measure",
+"array": false,
+"label": "Óbitos"
+},
+"TotalInternacoes": {
+"type": "Measure",
+"array": false,
+"label": "Total Internações"
+},
+"NPS": {
+"type": "Measure",
+"array": false,
+"label": "NPS"
+},
+"MetaReinternacao": {
+"type": "Measure",
+"array": false,
+"label": "Meta Reinternação % (bind)"
+},
+"MetaIRAS": {
+"type": "Measure",
+"array": false,
+"label": "Meta IRAS p/ mil (bind)"
+},
+"MetaMortalidade": {
+"type": "Measure",
+"array": false,
+"label": "Meta Mortalidade % (bind)"
+},
+"MetaNPS": {
+"type": "Measure",
+"array": false,
+"label": "Meta NPS (binding)"
+}
+},
+"required": [],
+"properties": {
+"MetaPortaLeitoMin": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 120
+},
+"MetaPortaMedicoMin": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"MetaCancelamentoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 5
+},
+"MetaGiroLeitoDefault": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"MetaReinternacaoPct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 8
+},
+"MetaIRASpMil": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 2
+},
+"MetaMortalidadePct": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 2
+},
+"MetaNPSDefault": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 60
+},
+"PeriodoLabel": {
+"type": "string",
+"runtimeDefault": ""
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#3B6D11"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IRAS": {
+"xml": "CustomItem",
+"displayName": "Infecção Hospitalar (IRAS)",
+"group": "IAHospitalarGroup",
+"bindings": {
+"TipoIRAS": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de IRAS"
+},
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor/Unidade"
+},
+"GermeMultirresistente": {
+"type": "Dimension",
+"array": false,
+"label": "Germe Multirresistente"
+},
+"QtdCasos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Casos"
+},
+"PacientesDia": {
+"type": "Measure",
+"array": false,
+"label": "Pacientes-Dia"
+},
+"MetaDensidade": {
+"type": "Measure",
+"array": false,
+"label": "Meta Densidade Inc."
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"ProntoSocorro": {
+"xml": "CustomItem",
+"displayName": "Pronto-Socorro & Fluxo",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Classificacao": {
+"type": "Dimension",
+"array": false,
+"label": "Classificação de Risco"
+},
+"QtdAtendimentos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Atendimentos"
+},
+"TempoEspera": {
+"type": "Measure",
+"array": false,
+"label": "Tempo de Espera (min)"
+},
+"TempoAtendimento": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Atendimento (min)"
+},
+"QtdAltas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Altas"
+},
+"QtdInternacoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Internações"
+},
+"QtdEvasoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Evasões"
+}
+},
+"required": [],
+"properties": {
+"MetaEsperaVermelho": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 5
+},
+"MetaEsperaLaranja": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 15
+},
+"MetaEsperaAmarelo": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"SatisfacaoPaciente": {
+"xml": "CustomItem",
+"displayName": "Satisfação do Paciente",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Setor": {
+"type": "Dimension",
+"array": false,
+"label": "Setor/Unidade"
+},
+"CategoriaReclamacao": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria Reclamação"
+},
+"Promotores": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Promotores (9-10)"
+},
+"Neutros": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Neutros (7-8)"
+},
+"Detratores": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Detratores (0-6)"
+},
+"NotaMedia": {
+"type": "Measure",
+"array": false,
+"label": "Nota Média (1-5)"
+},
+"QtdReclamacoes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Reclamações"
+},
+"TempoRespostaOuvidoria": {
+"type": "Measure",
+"array": false,
+"label": "Tempo Resposta Ouv. (h)"
+}
+},
+"required": [],
+"properties": {
+"MetaNPS": {
+"type": "number",
+"min": -100,
+"max": 100,
+"runtimeDefault": 50
+},
+"MetaNota": {
+"type": "number",
+"min": 1,
+"max": 5,
+"runtimeDefault": 4
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+}
+}

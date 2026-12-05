@@ -1,0 +1,724 @@
+{
+"UTIIndicadores": {
+"xml": "CustomItem",
+"displayName": "UTI & Indicadores Críticos",
+"group": "IAHospitalarGroup",
+"bindings": {
+"Leito": {
+"type": "Dimension",
+"array": false,
+"label": "Leito UTI"
+},
+"Complicacao": {
+"type": "Dimension",
+"array": false,
+"label": "Complicação"
+},
+"Ventilacao": {
+"type": "Dimension",
+"array": false,
+"label": "Ventilação Mecânica"
+},
+"ScoreSAPS": {
+"type": "Measure",
+"array": false,
+"label": "Score SAPS II"
+},
+"ScoreSOFA": {
+"type": "Measure",
+"array": false,
+"label": "Score SOFA"
+},
+"DiasInternacao": {
+"type": "Measure",
+"array": false,
+"label": "Dias de Internação"
+},
+"DiaVentilacao": {
+"type": "Measure",
+"array": false,
+"label": "Dias de VM"
+},
+"PressaoMedia": {
+"type": "Measure",
+"array": false,
+"label": "PAM (mmHg)"
+},
+"SPO2": {
+"type": "Measure",
+"array": false,
+"label": "SpO2 (%)"
+},
+"Temperatura": {
+"type": "Measure",
+"array": false,
+"label": "Temperatura (°C)"
+}
+},
+"required": [],
+"properties": {
+"MetaDiasVM": {
+"type": "number",
+"min": 1,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b1fa2"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"InadimplenciaRepresentante": {
+"xml": "CustomItem",
+"displayName": "Inadimplência do Representante",
+"group": "IARepresentantesGroup",
+"bindings": {
+"Vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Vencimento"
+},
+"RazaoSocial": {
+"type": "Dimension",
+"array": false,
+"label": "Razão Social"
+},
+"Titulo": {
+"type": "Dimension",
+"array": false,
+"label": "Título"
+},
+"Parcela": {
+"type": "Dimension",
+"array": false,
+"label": "Parcela"
+},
+"ValorParcela": {
+"type": "Measure",
+"array": false,
+"label": "Valor Parcela"
+},
+"InadimplenciaTotal": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência Total %"
+},
+"InadimplenciaRecente": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência Recente %"
+},
+"MetaInadimplencia": {
+"type": "Measure",
+"array": false,
+"label": "Meta Inadimplência %"
+}
+},
+"required": [],
+"properties": {
+"DiasAlertaVencido": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 30
+},
+"DiasAlertaAtencao": {
+"type": "number",
+"min": 1,
+"max": 90,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c04828"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoCompliance": {
+"xml": "CustomItem",
+"displayName": "Compliance & Riscos",
+"group": "IAJuridicoGroup",
+"bindings": {
+"Area": {
+"type": "Dimension",
+"array": false,
+"label": "Área"
+},
+"TipoRisco": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Risco"
+},
+"TipoObrigacao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Obrigação"
+},
+"NivelRisco": {
+"type": "Dimension",
+"array": false,
+"label": "Nível de Risco"
+},
+"DescRisco": {
+"type": "Dimension",
+"array": false,
+"label": "Descrição"
+},
+"ScoreCompliance": {
+"type": "Measure",
+"array": false,
+"label": "Score Compliance"
+},
+"DiasVencObrig": {
+"type": "Measure",
+"array": false,
+"label": "Dias p/ Vencimento"
+}
+},
+"required": [],
+"properties": {
+"AlertaScore": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"AlertaObrig": {
+"type": "number",
+"min": 0,
+"max": 90,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoContratos": {
+"xml": "CustomItem",
+"displayName": "Dashboard de Contratos",
+"group": "IAContratosGroup",
+"bindings": {
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Contrato": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Contrato"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"DataVencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Vencimento"
+},
+"DataInicio": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Início (opcl)"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor (R$) (opcl)"
+},
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria (opcl)"
+},
+"Responsavel": {
+"type": "Dimension",
+"array": false,
+"label": "Responsável (opcl)"
+},
+"SituacaoRenovacao": {
+"type": "Dimension",
+"array": false,
+"label": "Situação da Renovação (opcl)"
+},
+"TipoContrato": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Contrato (opcl)"
+},
+"CentroCusto": {
+"type": "Dimension",
+"array": false,
+"label": "Centro de Custo (opcl)"
+},
+"EmpresaFilial": {
+"type": "Dimension",
+"array": false,
+"label": "Empresa / Filial (opcl)"
+},
+"DocumentoLink": {
+"type": "Dimension",
+"array": false,
+"label": "Documento / Link (opcl)"
+},
+"DiasParaVencer": {
+"type": "Measure",
+"array": false,
+"label": "Dias para Vencer (opcl)"
+}
+},
+"required": [],
+"properties": {
+"TituloRelatorio": {
+"type": "string",
+"runtimeDefault": "Dashboard de Contratos"
+},
+"DiasAlertaVencimento": {
+"type": "number",
+"min": 1,
+"max": 180,
+"runtimeDefault": 30
+},
+"ExibirValor": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"ExibirContratosCriticos": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"QtdContratosCriticos": {
+"type": "number",
+"min": 1,
+"max": 20,
+"runtimeDefault": 5
+},
+"ExibirRenovacoes": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"ExibirLinhaTempo": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Não"
+},
+"ExibirResponsavelTabela": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"ExibirResumoAutomatico": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Não"
+},
+"StatusVisualUrgencia": {
+"type": "string",
+"enum": [
+"Sim",
+"Não"
+],
+"runtimeDefault": "Sim"
+},
+"BackgroundStyle": {
+"type": "string",
+"enum": [
+"Suave",
+"Claro"
+],
+"runtimeDefault": "Suave"
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#2c5f7c"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1e8449"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#c0392b"
+},
+"WarningColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#d4a017"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoHonorarios": {
+"xml": "CustomItem",
+"displayName": "Honorários & Financeiro",
+"group": "IAJuridicoGroup",
+"bindings": {
+"Socio": {
+"type": "Dimension",
+"array": false,
+"label": "Sócio / Advogado"
+},
+"TipoHonorario": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Honorário"
+},
+"Cliente": {
+"type": "Dimension",
+"array": false,
+"label": "Cliente"
+},
+"Competencia": {
+"type": "Dimension",
+"array": false,
+"label": "Competência"
+},
+"ReceitaMes": {
+"type": "Measure",
+"array": false,
+"label": "Receita Faturada"
+},
+"ValorRecebido": {
+"type": "Measure",
+"array": false,
+"label": "Valor Recebido"
+},
+"ValorInadimplente": {
+"type": "Measure",
+"array": false,
+"label": "Inadimplência"
+},
+"ProvisaoExito": {
+"type": "Measure",
+"array": false,
+"label": "Provisão Êxito"
+}
+},
+"required": [],
+"properties": {
+"AlertaInadimp": {
+"type": "number",
+"min": 0,
+"max": 500000,
+"runtimeDefault": 10000
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoPrazos": {
+"xml": "CustomItem",
+"displayName": "Prazos & Agenda",
+"group": "IAJuridicoGroup",
+"bindings": {
+"NumProcesso": {
+"type": "Dimension",
+"array": false,
+"label": "Processo"
+},
+"TipoPrazo": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Prazo"
+},
+"Advogado": {
+"type": "Dimension",
+"array": false,
+"label": "Advogado"
+},
+"TipoAudiencia": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Audiência"
+},
+"DiasRestantes": {
+"type": "Measure",
+"array": false,
+"label": "Dias Restantes"
+}
+},
+"required": [],
+"properties": {
+"AlertaUrgente": {
+"type": "number",
+"min": 0,
+"max": 7,
+"runtimeDefault": 1
+},
+"AlertaAtencao": {
+"type": "number",
+"min": 0,
+"max": 30,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoProcessos": {
+"xml": "CustomItem",
+"displayName": "Processos & Litígios",
+"group": "IAJuridicoGroup",
+"bindings": {
+"NumProcesso": {
+"type": "Dimension",
+"array": false,
+"label": "Nº Processo"
+},
+"AreaDireito": {
+"type": "Dimension",
+"array": false,
+"label": "Área do Direito"
+},
+"Instancia": {
+"type": "Dimension",
+"array": false,
+"label": "Instância"
+},
+"Advogado": {
+"type": "Dimension",
+"array": false,
+"label": "Advogado Responsável"
+},
+"StatusProc": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"ValorRisco": {
+"type": "Measure",
+"array": false,
+"label": "Valor em Risco"
+},
+"ProbPerda": {
+"type": "Measure",
+"array": false,
+"label": "Prob. Perda %"
+},
+"DiasJulgamento": {
+"type": "Measure",
+"array": false,
+"label": "Dias p/ Julgamento"
+},
+"TaxaExito": {
+"type": "Measure",
+"array": false,
+"label": "Taxa de Êxito %"
+}
+},
+"required": [],
+"properties": {
+"AlertaValor": {
+"type": "number",
+"min": 0,
+"max": 10000000,
+"runtimeDefault": 500000
+},
+"AlertaProb": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 60
+},
+"AlertaDias": {
+"type": "number",
+"min": 0,
+"max": 90,
+"runtimeDefault": 7
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#6b1a2a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAJuridicoProdutividade": {
+"xml": "CustomItem",
+"displayName": "Produtividade da Equipe",
+"group": "IAJuridicoGroup",
+"bindings": {
+"Advogado": {
+"type": "Dimension",
+"array": false,
+"label": "Advogado"
+},
+"AreaDireito": {
+"type": "Dimension",
+"array": false,
+"label": "Área do Direito"
+},
+"CasosAtivos": {
+"type": "Measure",
+"array": false,
+"label": "Casos Ativos"
+},
+"HorasMes": {
+"type": "Measure",
+"array": false,
+"label": "Horas/Mês"
+},
+"TaxaExito": {
+"type": "Measure",
+"array": false,
+"label": "Taxa Êxito %"
+},
+"SLACumprido": {
+"type": "Measure",
+"array": false,
+"label": "SLA Cumprido %"
+}
+},
+"required": [],
+"properties": {
+"AlertaCasos": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 40
+},
+"AlertaHoras": {
+"type": "number",
+"min": 0,
+"max": 300,
+"runtimeDefault": 200
+},
+"MetaExito": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 65
+},
+"MetaSLA": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 90
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7c3aed"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+}
+},
+"contract": "runtime-metadata"
+}
+}

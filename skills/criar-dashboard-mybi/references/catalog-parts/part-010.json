@@ -1,0 +1,645 @@
+{
+"IAPatrimonioPublicoObras": {
+"xml": "CustomItem",
+"displayName": "Obras e Engenharia",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"Obra": {
+"type": "Dimension",
+"array": false,
+"label": "Nome da Obra"
+},
+"TipoObra": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Obra"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"TemAditivo": {
+"type": "Dimension",
+"array": false,
+"label": "Tem Aditivo (Sim/Não)"
+},
+"ValorContratado": {
+"type": "Measure",
+"array": false,
+"label": "Valor Contratado (R$)"
+},
+"PercFisico": {
+"type": "Measure",
+"array": false,
+"label": "% Execução Física"
+},
+"PercFinanceiro": {
+"type": "Measure",
+"array": false,
+"label": "% Execução Financeira"
+},
+"DiasAtraso": {
+"type": "Measure",
+"array": false,
+"label": "Dias de Atraso"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e65100"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoObrigacoes": {
+"xml": "CustomItem",
+"displayName": "Controle de Obrigações",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"TipoObrigacao": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Obrigação"
+},
+"Imovel": {
+"type": "Dimension",
+"array": false,
+"label": "Imóvel"
+},
+"Vencimento": {
+"type": "Dimension",
+"array": false,
+"label": "Data de Vencimento"
+},
+"Status": {
+"type": "Dimension",
+"array": false,
+"label": "Status"
+},
+"Valor": {
+"type": "Measure",
+"array": false,
+"label": "Valor (R$)"
+},
+"DiasRestantes": {
+"type": "Measure",
+"array": false,
+"label": "Dias p/ Vencimento"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPatrimonioPublicoRelatoriosGerenciais": {
+"xml": "CustomItem",
+"displayName": "Relatórios Gerenciais",
+"group": "IAPatrimonioPublicoGroup",
+"bindings": {
+"TotalImoveis": {
+"type": "Measure",
+"array": false,
+"label": "Total de Imóveis"
+},
+"ValorPatrimonio": {
+"type": "Measure",
+"array": false,
+"label": "Valor Patrimonial (R$)"
+},
+"ObrasAtivas": {
+"type": "Measure",
+"array": false,
+"label": "Obras Ativas"
+},
+"ObrigacoesVencendo": {
+"type": "Measure",
+"array": false,
+"label": "Obrigações Vencendo 30d"
+},
+"Contratos": {
+"type": "Measure",
+"array": false,
+"label": "Contratos Ativos"
+},
+"Irregulares": {
+"type": "Measure",
+"array": false,
+"label": "Imóveis Irregulares"
+},
+"Reavaliacao": {
+"type": "Measure",
+"array": false,
+"label": "Imóveis p/ Reavaliação"
+},
+"FornecedoresBaixoScore": {
+"type": "Measure",
+"array": false,
+"label": "Fornecedores Score Baixo"
+},
+"TipoAlerta": {
+"type": "Dimension",
+"array": false,
+"label": "Alerta — Tipo"
+},
+"DescricaoAlerta": {
+"type": "Dimension",
+"array": false,
+"label": "Alerta — Descrição"
+},
+"PrioridadeAlerta": {
+"type": "Dimension",
+"array": false,
+"label": "Alerta — Prioridade"
+},
+"ValorAlerta": {
+"type": "Measure",
+"array": false,
+"label": "Alerta — Valor (R$)"
+},
+"PeriodoEvolucao": {
+"type": "Dimension",
+"array": false,
+"label": "Evolução — Período"
+},
+"ValorEvolucao": {
+"type": "Measure",
+"array": false,
+"label": "Evolução — Valor (R$)"
+},
+"Finalidade": {
+"type": "Dimension",
+"array": false,
+"label": "Distribuição — Finalidade"
+},
+"ValorFinalidade": {
+"type": "Measure",
+"array": false,
+"label": "Distribuição — Valor"
+},
+"PercentualFinalidade": {
+"type": "Measure",
+"array": false,
+"label": "Distribuição — Percentual"
+}
+},
+"required": [],
+"properties": {
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a2a3a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#B07D00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPostosCombustiveis": {
+"xml": "CustomItem",
+"displayName": "Combustíveis",
+"group": "IAPostosGroup",
+"bindings": {
+"Combustivel": {
+"type": "Dimension",
+"array": false,
+"label": "Combustível"
+},
+"Bomba": {
+"type": "Dimension",
+"array": false,
+"label": "Bomba / Bico"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"FormaPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Forma de Pagamento"
+},
+"VolumeLitros": {
+"type": "Measure",
+"array": false,
+"label": "Volume (Litros)"
+},
+"ValorVendas": {
+"type": "Measure",
+"array": false,
+"label": "Valor de Vendas (R$)"
+},
+"QtdAbastecimentos": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Abastecimentos"
+},
+"CustoCombustivel": {
+"type": "Measure",
+"array": false,
+"label": "Custo Combustível (R$)"
+},
+"PrecoMedio": {
+"type": "Measure",
+"array": false,
+"label": "Preço Médio (R$/L)"
+},
+"CapacidadeTanque": {
+"type": "Measure",
+"array": false,
+"label": "Capacidade Tanque (L)"
+},
+"EstoqueAtual": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Atual (L)"
+}
+},
+"required": [],
+"properties": {
+"MetaVolumeDay": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 50000
+},
+"MetaMargemBruta": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 8
+},
+"ShowBombas": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"ShowEstoque": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e05c00"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPostosConveniencia": {
+"xml": "CustomItem",
+"displayName": "Loja de Conveniência",
+"group": "IAPostosGroup",
+"bindings": {
+"Categoria": {
+"type": "Dimension",
+"array": false,
+"label": "Categoria"
+},
+"Produto": {
+"type": "Dimension",
+"array": false,
+"label": "Produto"
+},
+"Turno": {
+"type": "Dimension",
+"array": false,
+"label": "Turno"
+},
+"FormaPagamento": {
+"type": "Dimension",
+"array": false,
+"label": "Forma de Pagamento"
+},
+"ValorVendas": {
+"type": "Measure",
+"array": false,
+"label": "Valor de Vendas (R$)"
+},
+"QtdVendas": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Vendas"
+},
+"CustoProduto": {
+"type": "Measure",
+"array": false,
+"label": "Custo do Produto"
+},
+"EstoqueAtual": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Atual"
+},
+"EstoqueMinimo": {
+"type": "Measure",
+"array": false,
+"label": "Estoque Mínimo"
+},
+"QtdClientes": {
+"type": "Measure",
+"array": false,
+"label": "Qtd. Clientes"
+}
+},
+"required": [],
+"properties": {
+"MetaMargemLoja": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 30
+},
+"MetaTicketMedio": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 25
+},
+"ShowTopProdutos": {
+"type": "boolean",
+"enum": [
+true,
+false
+],
+"runtimeDefault": true
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#7b3fa0"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPostosFidelizacao": {
+"xml": "CustomItem",
+"displayName": "Fidelização",
+"group": "IAPostosGroup",
+"bindings": {
+"SegmentoCliente": {
+"type": "Dimension",
+"array": false,
+"label": "Segmento do Cliente"
+},
+"TipoResgate": {
+"type": "Dimension",
+"array": false,
+"label": "Tipo de Resgate"
+},
+"MesAno": {
+"type": "Dimension",
+"array": false,
+"label": "Mês/Ano"
+},
+"ClientesAtivos": {
+"type": "Measure",
+"array": false,
+"label": "Clientes Ativos"
+},
+"ClientesNovos": {
+"type": "Measure",
+"array": false,
+"label": "Clientes Novos"
+},
+"PontosEmitidos": {
+"type": "Measure",
+"array": false,
+"label": "Pontos Emitidos"
+},
+"PontosResgatados": {
+"type": "Measure",
+"array": false,
+"label": "Pontos Resgatados"
+},
+"ValorResgates": {
+"type": "Measure",
+"array": false,
+"label": "Valor Resgates (R$)"
+},
+"TicketFidelizado": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Fidelizado (R$)"
+},
+"TicketNaoFidelizado": {
+"type": "Measure",
+"array": false,
+"label": "Ticket Não Fidelizado"
+},
+"FrequenciaVisitas": {
+"type": "Measure",
+"array": false,
+"label": "Frequência Visitas/mês"
+},
+"TaxaRetencao": {
+"type": "Measure",
+"array": false,
+"label": "Taxa de Retenção (%)"
+}
+},
+"required": [],
+"properties": {
+"MetaRetencao": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 70
+},
+"MetaTaxaResgate": {
+"type": "number",
+"min": 0,
+"max": 100,
+"runtimeDefault": 40
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#185FA5"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+},
+"IAPostosFinanceiro": {
+"xml": "CustomItem",
+"displayName": "Financeiro — Posto",
+"group": "IAPostosGroup",
+"bindings": {
+"ReceitaPista": {
+"type": "Measure",
+"array": false,
+"label": "Receita Pista (R$)"
+},
+"ReceitaLoja": {
+"type": "Measure",
+"array": false,
+"label": "Receita Loja (R$)"
+},
+"ReceitaServicos": {
+"type": "Measure",
+"array": false,
+"label": "Receita Serviços (R$)"
+},
+"CustoCombustivel": {
+"type": "Measure",
+"array": false,
+"label": "Custo Combustível (R$)"
+},
+"CustoProdutos": {
+"type": "Measure",
+"array": false,
+"label": "Custo Produtos (R$)"
+},
+"DespesasFixas": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Fixas (R$)"
+},
+"DespesasVariaveis": {
+"type": "Measure",
+"array": false,
+"label": "Despesas Variáveis (R$)"
+},
+"Impostos": {
+"type": "Measure",
+"array": false,
+"label": "Impostos (R$)"
+}
+},
+"required": [],
+"properties": {
+"MetaEBITDA": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 10
+},
+"MetaMargemBruta": {
+"type": "number",
+"min": 0,
+"runtimeDefault": 15
+},
+"PrimaryColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a4f8a"
+},
+"NegativeColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#C04828"
+},
+"PositiveColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#1a6b3c"
+},
+"WarnColor": {
+"type": "string",
+"format": "color",
+"runtimeDefault": "#e07b00"
+}
+},
+"contract": "runtime-metadata"
+}
+}
